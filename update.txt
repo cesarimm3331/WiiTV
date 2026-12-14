@@ -2,10 +2,10 @@
 
 
 # --- App ---
-app_version=1.1
-app_url=https://github.com/cesarimm3331/WiiTV/releases/download/v1.1/wiitv.wuhb
-app_size=1933212
-app_sha256=b59a4e4f2f7ad7fe5aaa0415c8278073cb8bafc88324bd0d89561d6a745d8cc7
+app_version=1.2
+app_url=https://github.com/cesarimm3331/WiiTV/releases/download/v1.2/wiitv.wuhb
+app_size=1933196
+app_sha256=afaf24f867a8012a26c172e8a0ab5bbd24035e162ef0f8d3c2aabb5d78b07fc3
 
 # --- Lista de canales ---
 channels_version=2026.12.13
@@ -14,5 +14,5 @@ channels_size=166098
 channels_sha256=0eebefdaaf460e95ceab666c154f52444ec2e0acd7f4c8b10562fe1bfc063e75
 
 # --- Notas de la version ---
-notes_es=Actualizacion desde Ajustes y 751 canales, con Cinecanal HD y Cinemax SD
-notes_en=In-app updates from Settings and 751 channels, including Cinecanal HD and Cinemax SD
+notes_es=Correccion del borde izquierdo de la pantalla
+notes_en=Left screen edge fix
