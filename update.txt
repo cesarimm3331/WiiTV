@@ -8,11 +8,11 @@ app_size=2824656
 app_sha256=07ea8dc8f62b132ce18888e32091048c60978a1b378dd736987f9026413d2617
 
 # --- Lista de canales ---
-channels_version=2026.12.13
+channels_version=2026.12.14
 channels_url=https://raw.githubusercontent.com/cesarimm3331/WiiTV/main/channels.m3u
-channels_size=166019
-channels_sha256=76f1ceca89ab3776bc5ead86974e813621f3dae5737982864df3861c63591028
+channels_size=179688
+channels_sha256=1bbb4eb79aa192c084ca190bdcdce1dce8ab0dc945becf25409749cc7f94abad
 
 # --- Notas de la version ---
-notes_es=Nueva imagen de inicio e icono, y correccion de acentos en la interfaz
-notes_en=New splash screen and app icon, and accent fixes in the interface
+notes_es=Nuevo grupo Brasil con 85 canales; 836 canales en total
+notes_en=New Brazil group with 85 channels; 836 channels in total
