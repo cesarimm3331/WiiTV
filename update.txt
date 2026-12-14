@@ -8,11 +8,11 @@ app_size=2829712
 app_sha256=347670b4a282f06e0ba1a34e123028730d4a5f4904dad5efa52cf80fe7fd462d
 
 # --- Lista de canales ---
-channels_version=2026.12.14
+channels_version=2026.12.14.1
 channels_url=https://raw.githubusercontent.com/cesarimm3331/WiiTV/main/channels.m3u
-channels_size=179688
-channels_sha256=1bbb4eb79aa192c084ca190bdcdce1dce8ab0dc945becf25409749cc7f94abad
+channels_size=185836
+channels_sha256=c7e42ba3260621195bc54f30087fc276e96f98cb1b0805dcd795970218f96dda
 
 # --- Notas de la version ---
-notes_es=Portugues en la interfaz, barra tactil en el GamePad y actualizacion con renombrado guiado
-notes_en=Portuguese interface, touch scrollbar on the GamePad and guided rename update flow
+notes_es=Guia de programacion Ahora/Sigue en 252 canales
+notes_en=Now/Next programme guide on 252 channels
