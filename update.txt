@@ -3,13 +3,13 @@
 
 # --- App ---
 app_version=1.1
-app_url=https://github.com/TU_USUARIO/TU_REPO/releases/download/v1.1/wiitv.wuhb
-app_size=0
-app_sha256=0000000000000000000000000000000000000000000000000000000000000000
+app_url=https://github.com/cesarimm3331/WiiTV/releases/download/v1.1/wiitv.wuhb
+app_size=1933212
+app_sha256=b59a4e4f2f7ad7fe5aaa0415c8278073cb8bafc88324bd0d89561d6a745d8cc7
 
 # --- Lista de canales ---
 channels_version=2026.12.13
-channels_url=https://raw.githubusercontent.com/TU_USUARIO/TU_REPO/main/channels.m3u
+channels_url=https://raw.githubusercontent.com/cesarimm3331/WiiTV/main/channels.m3u
 channels_size=166098
 channels_sha256=0eebefdaaf460e95ceab666c154f52444ec2e0acd7f4c8b10562fe1bfc063e75
 
