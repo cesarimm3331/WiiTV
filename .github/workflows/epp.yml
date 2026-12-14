@@ -1,0 +1,92 @@
+name: Guía EPG diaria
+
+# Regenera epg.json.gz (ventana 48 h) cada día y lo commitea si cambió.
+# La app WiiTV lo descarga de la raíz del repo. Ver epg/README.md.
+on:
+  schedule:
+    # 09:00 UTC = 03:00 en México (CST). La guía cubre 48 h, así que
+    # aunque un día falle, la anterior sigue sirviendo un día más.
+    - cron: '0 9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: epg
+  cancel-in-progress: false
+
+jobs:
+  generar-guia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - name: Descargar el repo
+        uses: actions/checkout@v4
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Node (grabber de iptv-org)
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Instalar el grabber de iptv-org/epg
+        run: |
+          git clone --depth 1 https://github.com/iptv-org/epg.git "$RUNNER_TEMP/epg-grabber"
+          cd "$RUNNER_TEMP/epg-grabber"
+          npm install --ignore-scripts --no-audit --no-fund
+
+      - name: Listas reducidas y refresco de ids de i.mjh.nz
+        working-directory: epg
+        env:
+          GRABBER: ${{ runner.temp }}/epg-grabber
+        run: |
+          python3 generar_canales_grabber.py
+          # Los site_id de Plex/Pluto rotan; si el refresco falla se
+          # conserva la lista canales/i.mjh.nz.channels.xml del repo.
+          python3 refrescar_mjh.py || echo "refresco i.mjh.nz falló; se usa la lista del repo"
+
+      - name: Grabber por sitios (un sitio que falla no detiene a los demás)
+        working-directory: epg
+        env:
+          GRABBER: ${{ runner.temp }}/epg-grabber
+        run: bash correr_grabber.sh
+
+      - name: Resumen del grabber
+        if: always()
+        run: cat epg/logs/resumen.txt || true
+
+      - name: Generar la guía compacta en la raíz del repo
+        working-directory: epg
+        run: python3 generar_epg.py --salida "$GITHUB_WORKSPACE/epg.json.gz"
+
+      - name: Guardia de cobertura (no publicar una guía rota)
+        run: |
+          python3 - <<'EOF'
+          import json, sys
+          cob = json.load(open('epg/cobertura.json'))
+          con_guia = cob['con_guia']
+          print(f"canales con guía: {con_guia}/{cob['total_canales']}")
+          # Referencia 2026-12-14: 252 canales. Si cae a menos de la
+          # mitad, algo se rompió: job en rojo y se conserva la guía
+          # anterior publicada.
+          if con_guia < 126:
+              print('::error::Cobertura demasiado baja; no se publica la guía nueva.')
+              sys.exit(1)
+          EOF
+
+      - name: Commitear epg.json.gz si cambió
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add epg.json.gz
+          if git diff --cached --quiet; then
+            echo "La guía no cambió; nada que commitear."
+          else
+            git commit -m "Guía EPG diaria $(date -u +%F)"
+            git push
+          fi
