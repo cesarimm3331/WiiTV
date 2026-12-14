@@ -2,10 +2,10 @@
 
 
 # --- App ---
-app_version=1.4
-app_url=https://github.com/cesarimm3331/WiiTV/releases/download/v1.4/wiitv.wuhb
-app_size=2824656
-app_sha256=07ea8dc8f62b132ce18888e32091048c60978a1b378dd736987f9026413d2617
+app_version=1.7
+app_url=https://github.com/cesarimm3331/WiiTV/releases/download/v1.7/wiitv.wuhb
+app_size=2829712
+app_sha256=347670b4a282f06e0ba1a34e123028730d4a5f4904dad5efa52cf80fe7fd462d
 
 # --- Lista de canales ---
 channels_version=2026.12.14
@@ -14,5 +14,5 @@ channels_size=179688
 channels_sha256=1bbb4eb79aa192c084ca190bdcdce1dce8ab0dc945becf25409749cc7f94abad
 
 # --- Notas de la version ---
-notes_es=Nuevo grupo Brasil con 85 canales; 836 canales en total
-notes_en=New Brazil group with 85 channels; 836 channels in total
+notes_es=Portugues en la interfaz, barra tactil en el GamePad y actualizacion con renombrado guiado
+notes_en=Portuguese interface, touch scrollbar on the GamePad and guided rename update flow
