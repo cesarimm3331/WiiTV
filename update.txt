@@ -1,0 +1,18 @@
+# WiiTV - manifiesto de actualizacion
+
+
+# --- App ---
+app_version=1.1
+app_url=https://github.com/TU_USUARIO/TU_REPO/releases/download/v1.1/wiitv.wuhb
+app_size=0
+app_sha256=0000000000000000000000000000000000000000000000000000000000000000
+
+# --- Lista de canales ---
+channels_version=2026.12.13
+channels_url=https://raw.githubusercontent.com/TU_USUARIO/TU_REPO/main/channels.m3u
+channels_size=166098
+channels_sha256=0eebefdaaf460e95ceab666c154f52444ec2e0acd7f4c8b10562fe1bfc063e75
+
+# --- Notas de la version ---
+notes_es=Actualizacion desde Ajustes y 751 canales, con Cinecanal HD y Cinemax SD
+notes_en=In-app updates from Settings and 751 channels, including Cinecanal HD and Cinemax SD
