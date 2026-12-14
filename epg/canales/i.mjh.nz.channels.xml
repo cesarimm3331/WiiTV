@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="beINSPORTSXTRAenEspanol.us" site_id="Plex/us#6a1610bebdf296985fd95603-64a8903d273b89c4e7396553">beIN SPORTS XTRA en Español</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="ESPN2LatinAmerica.us" site_id="SkyGo/epg#sky.61">ESPN 2 HD</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="ITVDeportes.mx" site_id="Plex/es#643054b1fc3be59477853717-688d3402a6fe30698ab42007">ITV Deportes</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="WorldPokerTour.us" site_id="PlutoTV/es#6080381ab7c9ea00074ec64c">World Poker Tour</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="EstrellaTV.us" site_id="Plex/us#6a1610bebdf296985fd95603-60089d98f682a3002c34829f">Estrella TV</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="TeleFormula.mx" site_id="PlutoTV/mx#63d2c140c111bc0008cb890b">TeleFórmula</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="CNNenEspanol.us" site_id="SamsungTVPlus/es#ES34000039I">CNN en Español</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="EstrellaNews.us" site_id="Plex/us#6a1610bebdf296985fd95603-60089d97f682a3002c34829b">Estrella News</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="24HourFreeMovies.us" site_id="Plex/us#6a1610bebdf296985fd95603-5fd115bab7ef8d002dcf181d">24 Hour Free Movies</channel>
+  <channel site="i.mjh.nz" lang="fr" xmltv_id="AlloCine.cm" site_id="PlutoTV/fr#6618e3037bcd8600089b62a8">Allo Cine</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="AMCThrillers.us" site_id="Plex/us#6a1610bebdf296985fd95603-5fc705e2a2236e002d69f36d">AMC Thrillers</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="CINDIETV.br" site_id="Plex/mx#608049aefa2b8ae93c2c3a63-6685abbe59703916799193a7">CINDIE TV</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="Cineenespanol.us" site_id="Plex/mx#608049aefa2b8ae93c2c3a63-64e6e46f27a915f9b5184e9a">Cine en Español</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="CineFriki.es" site_id="Plex/es#643054b1fc3be59477853717-6490e17c18a55242eea95991">Cine Friki</channel>
+  <channel site="i.mjh.nz" lang="fr" xmltv_id="CineNanar.fr" site_id="Plex/fr#6430aa45fc3be5947780904e-6490e44818a55242eea95993">Cine Nanar</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="CineRomantico.us" site_id="Plex/mx#608049aefa2b8ae93c2c3a63-67db0a3892cb453db28ab020">Cine Romantico</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="CineWestern.fr" site_id="Plex/es#643054b1fc3be59477853717-66ea174c9502c5778b828d47">Cine Western (France)</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="CineWestern.es" site_id="Plex/es#643054b1fc3be59477853717-66ea174c9502c5778b828d47">Cine Western (Spain)</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="CinemaxLatinAmerica.us" site_id="Singtel/epg#6424">Cinemax SD</channel>
+  <channel site="i.mjh.nz" lang="fr" xmltv_id="EmotionL.fr" site_id="Plex/fr#6430aa45fc3be5947780904e-6490e06718a55242eea9598f">Emotion L</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="Filmex.mx" site_id="Roku/all#1e2a4ec82eb65f729ad7484337c0bcd4">Filmex</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="FilmexClasico.mx" site_id="Roku/all#50cd4d6c632d5172834eb5b77fa395c6">Filmex Clasico</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="GravitasMovies.us" site_id="Plex/us#6a1610bebdf296985fd95603-5efe1de7e0b3f5003f5d9f8e">Gravitas Movies</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="GREATmovies.uk" site_id="Plex/gb#64305451fc3be5947773c339-664e9d95e8824b0c34762787">GREAT! movies</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="GrjngoWesternMovies.de" site_id="Plex/es#643054b1fc3be59477853717-63489a771159f6a5ce819b7b">Grjngo Western Movies</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="HerSphere.us" site_id="Roku/all#1b5062d4ed345baeaceb0f0777057d2e">HerSphere</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="KidsFlix.us" site_id="Plex/us#6a1610bebdf296985fd95603-5eea605574085f0040ddc797">KidsFlix</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="MadeInHollywood.us" site_id="Plex/es#643054b1fc3be59477853717-60db63d29ec966002c9ea6f0">Made In Hollywood</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="MaverickBlackCinema.us" site_id="Plex/es#643054b1fc3be59477853717-5ef4e1b40d9ad000423c4430">Maverick Black Cinema</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="MoviesAction.sa" site_id="Foxtel/epg#SHA">Movies Action</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="MovieSphere.us" site_id="Plex/es#643054b1fc3be59477853717-695d5d279caacd2e64b7a00c">MovieSphere</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="MyTimeMovieNetwork.br" site_id="Plex/es#643054b1fc3be59477853717-64487696af92c31f4a190bc4">MyTime Movie Network (Brazil)</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="MyTimeMovieNetwork.es" site_id="Plex/es#643054b1fc3be59477853717-64487696af92c31f4a190bc4">MyTime Movie Network (Spain)</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="MyTimeMovieNetwork.uk" site_id="Plex/es#643054b1fc3be59477853717-64487696af92c31f4a190bc4">MyTime Movie Network (United Kingdom)</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="NEWKMOVIES.us" site_id="SamsungTVPlus/es#ES170000433">NEW K.MOVIES</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="NollyAfrica.uk" site_id="Plex/es#643054b1fc3be59477853717-64b1e1217d4037206787f384">Nolly Africa</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="OuterSphere.us" site_id="Roku/all#e6d36fc89adf1de07aa090ec5669e0ca">OuterSphere</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="PopcornCentral.mx" site_id="Roku/all#a208207740dabd5e846e107b84db9123">Popcorn Central</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="RuntimeEspanol.us" site_id="Plex/us#6a1610bebdf296985fd95603-5f5132e362fe160040f26c15">Runtime Español</channel>
+  <channel site="i.mjh.nz" lang="fr" xmltv_id="ScreamIN.fr" site_id="Plex/fr#6430aa45fc3be5947780904e-65028a4bec4e38daa56e9c76">ScreamIN</channel>
+  <channel site="i.mjh.nz" lang="fr" xmltv_id="SonyOneFavoris.fr" site_id="Plex/fr#6430aa45fc3be5947780904e-692229df50fe592fd6d5b7e2">Sony One Favoris</channel>
+  <channel site="i.mjh.nz" lang="fr" xmltv_id="SonyOneHitsAction.fr" site_id="Plex/fr#6430aa45fc3be5947780904e-692227f850fe592fd6d5b7e0">Sony One Hits Action</channel>
+  <channel site="i.mjh.nz" lang="fr" xmltv_id="SonyOneHitsComedie.fr" site_id="Plex/fr#6430aa45fc3be5947780904e-692228985cbe620c1f9b6bb9">Sony One Hits Comedie</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="WuTangCollection.us" site_id="Plex/us#6a1610bebdf296985fd95603-5eea605474085f0040ddc770">Wu Tang Collection</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="AnimeVision.es" site_id="SamsungTVPlus/es#ES300029LP">Anime Visión</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="AnimeVisionClassics.es" site_id="SamsungTVPlus/es#ES3000288I">Anime Visión Classics</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="Naruto.us" site_id="PlutoTV/mx#5ee92e72fb286e0007285fec">Naruto (Películas)</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="RetroCrush.us" site_id="Plex/us#6a1610bebdf296985fd95603-5ef4e1b40d9ad000423c442a">RetroCrush</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="YuGiOh.us" site_id="Plex/es#643054b1fc3be59477853717-64b1dd6046d96b0c91bb1a42">Yu-Gi-Oh!</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="TVCosmos.pe" site_id="SamsungTVPlus/us#US2900025U8">Cosmos</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="VenevisionInternacional.ve" site_id="Roku/all#cc04d77fd589a818cd036c850b6be867">Venevisión Internacional</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="24Horas.es" site_id="SamsungTVPlus/es#ESBC4100004J1">24h</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="BloombergOriginals.us" site_id="Plex/es#643054b1fc3be59477853717-61d73c3ca7b7c7f703418518">Bloomberg Originals</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="CanalSurAndalucia.es" site_id="SamsungTVPlus/es#ESBD3000002GP">Canal Sur Andalucía</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="CanalSurAndalucia.es" site_id="SamsungTVPlus/es#ESBD3000002GP">Canal Sur Andalucía</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="Clan.es" site_id="SamsungTVPlus/es#ESBC4100003WE">Clan</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="ElPaisTV.es" site_id="SamsungTVPlus/es#ESBC39000033J">El País</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="La1.es" site_id="SamsungTVPlus/es#ESBC4100001NZ">La 1</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="La2.es" site_id="SamsungTVPlus/es#ESBC4100002AG">La 2</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="NegociosTV.es" site_id="SamsungTVPlus/es#ESBD3400001AA">Negocios TV</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="RealMadridTV.es" site_id="PlutoTV/es#65f96cd34e01740008ef1c97">Real Madrid TV</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="RealMadridTV.es" site_id="PlutoTV/es#65f96cd34e01740008ef1c97">Real Madrid TV</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="RedBullTV.at" site_id="PlutoTV/mx#67813f893886aa863497733d">Red Bull TV</channel>
+  <channel site="i.mjh.nz" lang="it" xmltv_id="Sportitalia.it" site_id="SamsungTVPlus/it#IT1000002TG">Sportitalia</channel>
+  <channel site="i.mjh.nz" lang="it" xmltv_id="Sportitalia.it" site_id="SamsungTVPlus/it#IT1000002TG">Sportitalia</channel>
+  <channel site="i.mjh.nz" lang="it" xmltv_id="Sportitalia.it" site_id="SamsungTVPlus/it#IT1000002TG">Sportitalia</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="Tastemade.us" site_id="Plex/us#6a1610bebdf296985fd95603-5ef51c802ddee5003f1c0225">Tastemade</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="Tastemade.us" site_id="Plex/us#6a1610bebdf296985fd95603-5ef51c802ddee5003f1c0225">Tastemade</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="Teledeporte.es" site_id="SamsungTVPlus/es#ESBC410000577">Teledeporte</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="48Hours.us" site_id="PlutoTV/cl#62e925bc68d18a00077bb990">48 Hours</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="AllWeddingsWEtv.us" site_id="Plex/us#6a1610bebdf296985fd95603-60de0520281b17002cd1d4c4">All Weddings WE tv</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="AlwaysFunnyVideos.us" site_id="Roku/all#86c08261fc015a58866210bea63eb8f4">Always Funny Videos</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="AntiquesRoadshowUK.us" site_id="PlutoTV/cl#638e10de75c3a30007092693">Antiques Roadshow UK</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="AreWeThereYet.us" site_id="PlutoTV/cl#65cf8b9328730900087c5324">Are We There Yet?</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="AtHomewithFamilyHandyman.us" site_id="Plex/us#6a1610bebdf296985fd95603-632270e3e67cf9cd9011fce1">At Home with Family Handyman</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="CelebrityNameGame.us" site_id="Plex/us#6a1610bebdf296985fd95603-640205c40e1daf16b299567e">Celebrity Name Game</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="DealorNoDeal.us" site_id="Plex/mx#608049aefa2b8ae93c2c3a63-6a3b12103c90c489ea1f17e0">Deal or No Deal</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="DesignatedSurvivor.us" site_id="Plex/us#6a1610bebdf296985fd95603-66aa9b7fd8fc59729226073e">Designated Survivor</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="DoctorWhoClassic.us" site_id="PlutoTV/cl#62bdad934d73d50007a82472">Doctor Who Classic</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="DogWhisperer.us" site_id="Plex/es#643054b1fc3be59477853717-652a8b001b5c74bc83cf727c">Dog Whisperer</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="DontTellTheBride.uk" site_id="Plex/us#6a1610bebdf296985fd95603-635847d0d3a668f1cafc1f9d">Don't Tell The Bride</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="DuckDynasty.us" site_id="PlutoTV/cl#6540fe6fbfbaec0008a583ae">Duck Dynasty</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="FearFactor.us" site_id="Plex/us#6a1610bebdf296985fd95603-651600fb2ff655e77635c62a">Fear Factor</channel>
+  <channel site="i.mjh.nz" lang="fr" xmltv_id="FrequenceNovelas.fr" site_id="Plex/fr#6430aa45fc3be5947780904e-6490e6ae18a55242eea95997">Frequence Novelas</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="GhostHunters.us" site_id="PlutoTV/cl#65cf8ace332fec00081e7ea2">Ghost Hunters</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="HauntTV.ca" site_id="PlutoTV/cl#63934c218ef524000757b122">HauntTV</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="HellsKitchen.us" site_id="PlutoTV/mx#6095ad97351eb0000754c1e6">Hell's Kitchen</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="HomeMadeNation.us" site_id="Plex/us#6a1610bebdf296985fd95603-5f74cf82ffbe690040689f47">Home.Made.Nation</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="HomesUnderHammer.us" site_id="PlutoTV/gb#5c5c2e9d8002db3c3e0b1c72">Homes Under Hammer</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="ImpossibleQuizShow.us" site_id="Plex/us#6a1610bebdf296985fd95603-6308fa9c0417b7074a4ad959">Impossible Quiz Show</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="InsideCrime.us" site_id="Plex/gb#64305451fc3be5947773c339-66c3d1abd263903b4c6d991e">Inside Crime</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="JohnnyCarsonTV.us" site_id="Plex/es#643054b1fc3be59477853717-60d4edd6b2fdec002c141123">Johnny Carson TV</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="JudgeFaith.us" site_id="Plex/us#6a1610bebdf296985fd95603-5f5132da62fe160040f26b5b">Judge Faith</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="JudgeNosey.us" site_id="Plex/es#643054b1fc3be59477853717-5f0ff262d71dcb00449ec018">Judge Nosey</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="LoveThyNeighbor.us" site_id="Plex/us#6a1610bebdf296985fd95603-685f0e1fa7111a932d28f1a6">Love Thy Neighbor</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="McLeodsDaughters.us" site_id="Plex/us#6a1610bebdf296985fd95603-6515fd4f2ff655e77635c628">McLeod's Daughters</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="MidsomerMurders.us" site_id="PlutoTV/cl#62e92447ea1e2a000735ed33">Midsomer Murders</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="MostHaunted.uk" site_id="Plex/ca#647f8d22a2fc3fadb4721685-692719bf5d6063fc5b96b699">Most Haunted</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="Mythbusters.us" site_id="Plex/us#6a1610bebdf296985fd95603-66b133a8a9ef8c41ec0841aa">Mythbusters</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="Nosey.us" site_id="Plex/es#643054b1fc3be59477853717-5f0ff262d71dcb00449ec015">Nosey</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="OnPatrolLive.us" site_id="Plex/us#6a1610bebdf296985fd95603-69d80ed5db43551137a2ff86">On Patrol: Live</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="PBSAntiquesRoadshow.us" site_id="Plex/us#6a1610bebdf296985fd95603-6348ac7090b96ef5e0eb3288">PBS Antiques Roadshow</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="PBSNature.us" site_id="Plex/us#6a1610bebdf296985fd95603-63506e7747b2355a27e76e7f">PBS Nature</channel>
+  <channel site="i.mjh.nz" lang="fr" xmltv_id="SonyOneBlacklist.fr" site_id="SamsungTVPlus/fr#FR300010HD">Sony One Blacklist</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="Survivor.us" site_id="PlutoTV/cl#6874ac742704ca31d815b8ed">Survivor</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="TheAsylum.us" site_id="Plex/us#6a1610bebdf296985fd95603-6627ab12580825e8a7bc4f04">The Asylum</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="TheWalkingDeadUniverse.us" site_id="Plex/us#6a1610bebdf296985fd95603-5fc705ff2f220e002d5e6bce">The Walking Dead Universe</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="ThisOldHouse.us" site_id="Plex/us#6a1610bebdf296985fd95603-62e3232ca105dea9c400e9fe">This Old House</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="TinyHouseNation.us" site_id="PlutoTV/cl#6540ff4f7312a40008297b59">Tiny House Nation</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="TodoNovelas.es" site_id="Plex/es#643054b1fc3be59477853717-6490e59918a55242eea95995">Todo Novelas</channel>
+  <channel site="i.mjh.nz" lang="it" xmltv_id="TrueCrime.uk" site_id="SamsungTVPlus/it#ITBD1000006RD">True Crime</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="UnsolvedMysteries.us" site_id="PlutoTV/cl#62e924f2be69bc0007b7d53d">Unsolved Mysteries</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="AnimationPlus.us" site_id="Plex/es#643054b1fc3be59477853717-674f6a6cf44561420465f9f3">Animation+</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="HasbroLegends.us" site_id="Plex/us#6a1610bebdf296985fd95603-69153a4be449c6fdde65a65d">Hasbro Legends</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="MrBeanAnimated.uk" site_id="PlutoTV/mx#69fca9f9b9c0f0d444f631ca">Mr Bean Animated</channel>
+  <channel site="i.mjh.nz" lang="es" xmltv_id="ToonGogglesenEspanol.us" site_id="Plex/mx#608049aefa2b8ae93c2c3a63-6041643175c115002dc51259">Toon Goggles en Español (Latam)</channel>
+</channels>

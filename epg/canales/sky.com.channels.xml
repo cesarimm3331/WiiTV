@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="sky.com" lang="en" xmltv_id="GREATmovies.uk" site_id="GB#1318">GREAT! movies</channel>
+  <channel site="sky.com" lang="en" xmltv_id="GREATromance.uk" site_id="GB#1133">GREAT! romance</channel>
+  <channel site="sky.com" lang="en" xmltv_id="AlJazeera.qa" site_id="GB#1023">Al Jazeera Catar</channel>
+  <channel site="sky.com" lang="en" xmltv_id="BloombergTV.us" site_id="GB#1074">Bloomberg USA</channel>
+  <channel site="sky.com" lang="it" xmltv_id="RDSSocialTV.it" site_id="IT#5480">RDS Social TV Italia</channel>
+  <channel site="sky.com" lang="it" xmltv_id="RTL1025Caliente.it" site_id="IT#5416">RTL 102.5 Caliente Italia</channel>
+  <channel site="sky.com" lang="it" xmltv_id="RTL1025TV.it" site_id="IT#812">RTL 102.5 Italia</channel>
+  <channel site="sky.com" lang="en" xmltv_id="TrueCrime.uk" site_id="GB#3602">True Crime</channel>
+</channels>

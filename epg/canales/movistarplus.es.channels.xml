@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="movistarplus.es" lang="es" xmltv_id="24Horas.es" site_id="24H">24h</channel>
+  <channel site="movistarplus.es" lang="es" xmltv_id="AlJazeera.qa" site_id="ALJAZE">Al Jazeera Catar</channel>
+  <channel site="movistarplus.es" lang="es" xmltv_id="CanalSurAndalucia.es" site_id="ANTV">Canal Sur Andalucía</channel>
+  <channel site="movistarplus.es" lang="es" xmltv_id="ETB1On.es" site_id="ETB3">ETB 1 On</channel>
+  <channel site="movistarplus.es" lang="es" xmltv_id="ETB2On.es" site_id="ETB">ETB 2 On</channel>
+  <channel site="movistarplus.es" lang="es" xmltv_id="La1.es" site_id="TVE">La 1</channel>
+  <channel site="movistarplus.es" lang="es" xmltv_id="La2.es" site_id="LA2">La 2</channel>
+  <channel site="movistarplus.es" lang="es" xmltv_id="NegociosTV.es" site_id="NEGOTV">Negocios TV</channel>
+  <channel site="movistarplus.es" lang="es" xmltv_id="RealMadridTV.es" site_id="REALM">Real Madrid TV</channel>
+  <channel site="movistarplus.es" lang="es" xmltv_id="Squirrel.es" site_id="SQUI">Squirrel</channel>
+  <channel site="movistarplus.es" lang="es" xmltv_id="Teledeporte.es" site_id="TDEP">Teledeporte</channel>
+  <channel site="movistarplus.es" lang="es" xmltv_id="Trece.es" site_id="13TV">TRECE</channel>
+</channels>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="LasEstrellas.mx" site_id="588">Las Estrellas</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="RotanaCinemaKSA.sa" site_id="795">Rotana Cinema KSA</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="TF1SeriesFilms.fr" site_id="1404">TF1 Series Films</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="24Horas.es" site_id="713">24h</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="AlJazeera.qa" site_id="345">Al Jazeera Catar</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="BFMTV.fr" site_id="481">BFM TV Francia</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="BloombergTV.us" site_id="410">Bloomberg USA</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="ETBBasque.es" site_id="592">EITB Basque</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="ETB1.es" site_id="71">ETB 1</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="ETB2.es" site_id="72">ETB 2</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="RealMadridTV.es" site_id="3600">Real Madrid TV</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="UnionTV.py" site_id="2376">Union TV</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="CrimeDistrict.fr" site_id="2037">Crime District</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="Mangas.fr" site_id="6">Mangas</channel>
+</channels>

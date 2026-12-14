@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="canalplus.com" lang="fr" xmltv_id="TF1SeriesFilms.fr" site_id="#526">TF1 Series Films</channel>
+  <channel site="canalplus.com" lang="en" xmltv_id="AlJazeera.qa" site_id="#675">Al Jazeera Catar</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="BFMTV.fr" site_id="#633">BFM TV Francia</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="BloombergTV.us" site_id="#47">Bloomberg USA</channel>
+  <channel site="canalplus.com" lang="fr" xmltv_id="Mangas.fr" site_id="#613">Mangas</channel>
+</channels>

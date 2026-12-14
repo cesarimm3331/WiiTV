@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="orangetv.orange.es" lang="es" xmltv_id="24Horas.es" site_id="12051">24h</channel>
+  <channel site="orangetv.orange.es" lang="es" xmltv_id="AlJazeera.qa" site_id="11025">Al Jazeera Catar</channel>
+  <channel site="orangetv.orange.es" lang="es" xmltv_id="Clan.es" site_id="1064">Clan</channel>
+  <channel site="orangetv.orange.es" lang="es" xmltv_id="ETBBasque.es" site_id="1037">EITB Basque</channel>
+  <channel site="orangetv.orange.es" lang="es" xmltv_id="La1.es" site_id="1010">La 1</channel>
+  <channel site="orangetv.orange.es" lang="es" xmltv_id="La2.es" site_id="1062">La 2</channel>
+  <channel site="orangetv.orange.es" lang="es" xmltv_id="NauticalChannel.it" site_id="11128">Nautical Channel</channel>
+  <channel site="orangetv.orange.es" lang="es" xmltv_id="RealMadridTV.es" site_id="12052">Real Madrid TV</channel>
+  <channel site="orangetv.orange.es" lang="es" xmltv_id="SolMusica.es" site_id="11119">Sol Música España</channel>
+  <channel site="orangetv.orange.es" lang="es" xmltv_id="Teledeporte.es" site_id="1063">Teledeporte</channel>
+  <channel site="orangetv.orange.es" lang="es" xmltv_id="Trece.es" site_id="1017">TRECE</channel>
+  <channel site="orangetv.orange.es" lang="es" xmltv_id="ToonGogglesenEspanol.us" site_id="11100">Toon Goggles en Español (Latam)</channel>
+</channels>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="24Horas.es" site_id="8">24h</channel>
+  <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="AlJazeera.qa" site_id="539">Al Jazeera Catar</channel>
+  <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="CanalSurAndalucia.es" site_id="31">Canal Sur Andalucía</channel>
+  <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="Clan.es" site_id="505">Clan</channel>
+  <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="ETB1.es" site_id="33">ETB 1</channel>
+  <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="La1.es" site_id="3">La 1</channel>
+  <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="La2.es" site_id="4">La 2</channel>
+  <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="RealMadridTV.es" site_id="158">Real Madrid TV</channel>
+  <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="SolMusica.es" site_id="171">Sol Música España</channel>
+  <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="Teledeporte.es" site_id="9">Teledeporte</channel>
+</channels>

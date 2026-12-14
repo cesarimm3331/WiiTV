@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="tv-programme.telecablesat.fr" lang="fr" xmltv_id="TF1SeriesFilms.fr" site_id="1404">TF1 Series Films</channel>
+  <channel site="tv-programme.telecablesat.fr" lang="fr" xmltv_id="AlJazeera.qa" site_id="525">Al Jazeera Catar</channel>
+  <channel site="tv-programme.telecablesat.fr" lang="fr" xmltv_id="BFMTV.fr" site_id="481">BFM TV Francia</channel>
+  <channel site="tv-programme.telecablesat.fr" lang="fr" xmltv_id="La1.es" site_id="206">La 1</channel>
+  <channel site="tv-programme.telecablesat.fr" lang="fr" xmltv_id="La2.es" site_id="207">La 2</channel>
+  <channel site="tv-programme.telecablesat.fr" lang="fr" xmltv_id="NauticalChannel.it" site_id="415">Nautical Channel</channel>
+  <channel site="tv-programme.telecablesat.fr" lang="fr" xmltv_id="CrimeDistrict.fr" site_id="2037">Crime District</channel>
+  <channel site="tv-programme.telecablesat.fr" lang="fr" xmltv_id="Mangas.fr" site_id="6">Mangas</channel>
+</channels>

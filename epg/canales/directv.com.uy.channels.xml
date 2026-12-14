@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="directv.com.uy" lang="es" xmltv_id="CNNenEspanol.us" site_id="704#CNNE">CNN en Español</channel>
+  <channel site="directv.com.uy" lang="es" xmltv_id="DisneyChannelLatinAmerica.ar" site_id="312#DSNY">Disney Channel México (inestable)</channel>
+  <channel site="directv.com.uy" lang="es" xmltv_id="DisneyJrLatinAmerica.ar" site_id="315#DSJR">Disney Jr. (inestable)</channel>
+  <channel site="directv.com.uy" lang="es" xmltv_id="Cinecanal.us" site_id="507#CC">Cinecanal HD</channel>
+  <channel site="directv.com.uy" lang="es" xmltv_id="CineLatino.mx" site_id="514#CL">CineLatino (inestable)</channel>
+  <channel site="directv.com.uy" lang="es" xmltv_id="DePeliculaLatinAmerica.mx" site_id="516#DPEL">De Pelicula Latin America</channel>
+  <channel site="directv.com.uy" lang="es" xmltv_id="StarChannelLatinAmerica.us" site_id="204#STAR">Star Channel Latin America</channel>
+  <channel site="directv.com.uy" lang="es" xmltv_id="TN.ar" site_id="716#TNOT">TN (Buenos Aires)</channel>
+  <channel site="directv.com.uy" lang="es" xmltv_id="BloombergTV.us" site_id="710#BTV">Bloomberg USA</channel>
+  <channel site="directv.com.uy" lang="es" xmltv_id="TlnovelasLatinAmerica.mx" site_id="227#NVLA">Tlnovelas Latin America</channel>
+</channels>

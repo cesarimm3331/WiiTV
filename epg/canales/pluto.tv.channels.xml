@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="pluto.tv" lang="en" xmltv_id="WorldPokerTour.us" site_id="5ad8d796e738977e2c31094a">World Poker Tour</channel>
+  <channel site="pluto.tv" lang="es" xmltv_id="EstrellaTV.us" site_id="5cf0622da00ca1e2f6fac712">Estrella TV</channel>
+  <channel site="pluto.tv" lang="es" xmltv_id="EstrellaNews.us" site_id="60492e6d7f3f560007ab0f62">Estrella News</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="HallmarkMoviesMore.us" site_id="628e685ba3811100070551a8">Hallmark Movies &amp; More</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="MovieSphere.us" site_id="6401d85a49839300087b116c">MovieSphere</channel>
+  <channel site="pluto.tv" lang="pt" xmltv_id="Naruto.us" site_id="5f6df5a173d7340007c559f7">Naruto (Películas)</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="YuGiOh.us" site_id="5f4ec10ed9636f00089b8c89">Yu-Gi-Oh!</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="BloombergTV.us" site_id="61559552dd585f0007321eca">Bloomberg USA</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="Newsmax2.us" site_id="55b179af994403942f3061d6">Newsmax2 USA</channel>
+  <channel site="pluto.tv" lang="pt" xmltv_id="RealMadridTV.es" site_id="63dac28760bc8f0008a7654b">Real Madrid TV</channel>
+  <channel site="pluto.tv" lang="de" xmltv_id="RedBullTV.at" site_id="5e7cb84a172a0f0007da69e4">Red Bull TV</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="WeatherNation.us" site_id="5d2cb7ac552e3773bc48982e">WeatherNation USA</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="48Hours.us" site_id="6299e5afdd5833000727e795">48 Hours</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="AllRealitybyWEtv.us" site_id="5e82530945600e0007ca076c">All Reality by WE tv</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="AntiquesRoadshowUK.us" site_id="5ce44810b421747ae467b7cd">Antiques Roadshow UK</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="DealorNoDeal.us" site_id="5e9debf8c881310007d7bde1">Deal or No Deal</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="DoctorWhoClassic.us" site_id="5ce4475cd43850831ca91ce7">Doctor Who Classic</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="DuckDynasty.us" site_id="5f6b54b9e67cf60007d4cef1">Duck Dynasty</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="GhostHunters.us" site_id="5f27bbe4779de70007a6d1c1">Ghost Hunters</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="HellsKitchen.us" site_id="5e6f38792075160007d85823">Hell's Kitchen</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="HomesUnderHammer.us" site_id="5c5c2e9d8002db3c3e0b1c72">Homes Under Hammer</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="InsideCrime.us" site_id="61c49f1495f417000731cef0">Inside Crime</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="JudgeNosey.us" site_id="5e9decb953e157000752321c">Judge Nosey</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="MidsomerMurders.us" site_id="5cbf6a868a1bce4a3d52a5e9">Midsomer Murders</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="MostHaunted.uk" site_id="6081648340382e0007f73d45">Most Haunted</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="Mythbusters.us" site_id="5bd833b41843b56328bac189">Mythbusters</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="PBSAntiquesRoadshow.us" site_id="636c2b3c55d2e700074105c4">PBS Antiques Roadshow</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="PBSNature.us" site_id="640a64bd73e013000893d4e0">PBS Nature</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="Survivor.us" site_id="5f21e7b24744c60007c1f6fc">Survivor</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="TheWalkingDeadUniverse.us" site_id="62fa8176b9884200074ef5ae">The Walking Dead Universe</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="ThisOldHouse.us" site_id="5d51e791b7dba3b2ae990ab2">This Old House</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="TinyHouseNation.us" site_id="601a0342dcf4370007566891">Tiny House Nation</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="TrueCrime.uk" site_id="6304fb268bd95300072d2198">True Crime</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="UnsolvedMysteries.us" site_id="5bd05b4694d45d266bc951f2">Unsolved Mysteries</channel>
+</channels>

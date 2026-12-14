@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="reportv.com.ar" lang="es" xmltv_id="DisneyJrLatinAmerica.ar" site_id="1102">Disney Jr. (inestable)</channel>
+  <channel site="reportv.com.ar" lang="es" xmltv_id="GoldenPlus.mx" site_id="4993">Golden Plus (inestable)</channel>
+  <channel site="reportv.com.ar" lang="es" xmltv_id="LifetimeLatinAmerica.us" site_id="2790">Lifetime México</channel>
+  <channel site="reportv.com.ar" lang="es" xmltv_id="CinemaxLatinAmerica.us" site_id="2293">Cinemax SD</channel>
+  <channel site="reportv.com.ar" lang="es" xmltv_id="MultiPremier.mx" site_id="106">MultiPremier</channel>
+  <channel site="reportv.com.ar" lang="es" xmltv_id="WarnerChannel.us" site_id="466">Warner Channel Colombia</channel>
+  <channel site="reportv.com.ar" lang="es" xmltv_id="Globovision.ve" site_id="309">Globo Vision</channel>
+  <channel site="reportv.com.ar" lang="es" xmltv_id="TlnovelasLatinAmerica.mx" site_id="2835">Tlnovelas Latin America</channel>
+  <channel site="reportv.com.ar" lang="es" xmltv_id="NickJrLatinAmerica.us" site_id="1226">Nick Jr. Latin America</channel>
+</channels>

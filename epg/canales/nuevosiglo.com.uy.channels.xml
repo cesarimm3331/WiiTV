@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="nuevosiglo.com.uy" lang="es" xmltv_id="CNNenEspanol.us" site_id="CNN EN ESPAÑOL">CNN en Español</channel>
+  <channel site="nuevosiglo.com.uy" lang="es" xmltv_id="GoldenPlus.mx" site_id="GOLDEN PLUS">Golden Plus (inestable)</channel>
+  <channel site="nuevosiglo.com.uy" lang="es" xmltv_id="TN.ar" site_id="TN">TN (Buenos Aires)</channel>
+  <channel site="nuevosiglo.com.uy" lang="es" xmltv_id="BloombergTV.us" site_id="BLOOMBERG">Bloomberg USA</channel>
+  <channel site="nuevosiglo.com.uy" lang="es" xmltv_id="ETBBasque.es" site_id="CANAL VASCO">EITB Basque</channel>
+</channels>

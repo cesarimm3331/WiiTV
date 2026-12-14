@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="mi.tv" lang="es" xmltv_id="TeletrakTV.cl" site_id="cl#teletrak">Teletrak TV</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="Azteca7.mx" site_id="mx#azteca-7">Azteca 7 (iptv-org) (inestable)</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="Canal5.mx" site_id="mx#xh-gc-canal-5">Canal 5 (inestable)</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="LasEstrellas.mx" site_id="mx#canal-de-las-estrellas-xew">Las Estrellas</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="DisneyChannelLatinAmerica.ar" site_id="ar#disney">Disney Channel México (inestable)</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="CineMexicano.mx" site_id="mx#tvc-cine-mexicano-cmc">CINE MEXICANO HD</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="DePeliculaLatinAmerica.mx" site_id="mx#de-pelicula-hd">De Pelicula Latin America</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="ArgentinisimaSatelital.ar" site_id="ar#argentinisima-satelital">Argentinisima Satelital</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="ElNueve.ar" site_id="ar#canal-9">El Nueve</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="NETTV.ar" site_id="ar#net-tv">Net TV (Buenos Aires)</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="TN.ar" site_id="ar#tn">TN (Buenos Aires)</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="Guatevision.gt" site_id="gt#guatevision">Guatevisión</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="Latina.pe" site_id="pe#frecuencia-latina">Latina</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="Canal11.hn" site_id="hn#canal-11-sotel">Canal 11 Honduras</channel>
+  <channel site="mi.tv" lang="pt" xmltv_id="RedeVida.br" site_id="br#rede-vida">Redevida Brasil</channel>
+  <channel site="mi.tv" lang="pt" xmltv_id="ESPN.br" site_id="br#espn">ESPN Brasil</channel>
+  <channel site="mi.tv" lang="pt" xmltv_id="FishTV.br" site_id="br#fishtv">Fish TV</channel>
+  <channel site="mi.tv" lang="pt" xmltv_id="Loading.br" site_id="br#loading">Loading</channel>
+  <channel site="mi.tv" lang="pt" xmltv_id="Nickelodeon.br" site_id="br#nickelodeon">Nickelodeon Brasil</channel>
+  <channel site="mi.tv" lang="pt" xmltv_id="RBATV.br" site_id="br#rba-tv-hd">RBA TV</channel>
+  <channel site="mi.tv" lang="pt" xmltv_id="RedeBrasil.br" site_id="br#rede-brasil">Rede Brasil</channel>
+  <channel site="mi.tv" lang="pt" xmltv_id="RedeFamilia.br" site_id="br#rede-familia">Rede Família</channel>
+  <channel site="mi.tv" lang="pt" xmltv_id="RedeMeioNorte.br" site_id="br#meio-norte">Rede Meio Norte</channel>
+  <channel site="mi.tv" lang="pt" xmltv_id="RedeMinas.br" site_id="br#rede-minas">Rede Minas</channel>
+  <channel site="mi.tv" lang="pt" xmltv_id="RedeSeculo21.br" site_id="br#rede-seculo-21">Rede Século 21</channel>
+  <channel site="mi.tv" lang="pt" xmltv_id="RedeTV.br" site_id="br#rede-tv">RedeTV! SD</channel>
+  <channel site="mi.tv" lang="pt" xmltv_id="SICTV.br" site_id="br#sic-tv">SIC TV</channel>
+  <channel site="mi.tv" lang="pt" xmltv_id="SonyChannel.br" site_id="br#sony">Sony Channel Brasil</channel>
+  <channel site="mi.tv" lang="pt" xmltv_id="TVCancaoNova.br" site_id="br#canc-o-nova">TV Canção Nova</channel>
+  <channel site="mi.tv" lang="pt" xmltv_id="TVCidadeVerdeCuiaba.br" site_id="br#tv-cidade-verde-hd">TV Cidade Verde Cuiabá</channel>
+  <channel site="mi.tv" lang="pt" xmltv_id="TVClube.br" site_id="br#tv-clube">TV Clube</channel>
+  <channel site="mi.tv" lang="pt" xmltv_id="TVGuara.br" site_id="br#tv-guara-hd">TV Guará</channel>
+  <channel site="mi.tv" lang="pt" xmltv_id="TVJustica.br" site_id="br#tv-justica-1">TV Justiça</channel>
+  <channel site="mi.tv" lang="pt" xmltv_id="TVSenado.br" site_id="br#tv-senado">TV Senado</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="VTV.hn" site_id="hn#vica-vtv">VTV SD (Nacional)</channel>
+</channels>

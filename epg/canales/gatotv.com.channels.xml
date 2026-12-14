@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="gatotv.com" lang="es" xmltv_id="AyMSports.mx" site_id="aym_sports">AYM Sports</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="ESPN2LatinAmerica.us" site_id="espn_2_colombia">ESPN 2 HD</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="FUTV.cr" site_id="futv">FUTV</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Azteca7.mx" site_id="azteca_7">Azteca 7 (iptv-org) (inestable)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="AztecaUno.mx" site_id="azteca_uno">Azteca Uno</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="EstrellaTV.us" site_id="estrella_tv">Estrella TV</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="LasEstrellas.mx" site_id="de_las_estrellas_mexico">Las Estrellas</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="TeleFormula.mx" site_id="teleformula">TeleFórmula</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="CNNenEspanol.us" site_id="cnn_en_espanol">CNN en Español</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="DisneyChannelLatinAmerica.ar" site_id="disney_channel_centro">Disney Channel México (inestable)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="DisneyJrLatinAmerica.ar" site_id="disney_junior_norte">Disney Jr. (inestable)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="GoldenPlus.mx" site_id="golden_plus">Golden Plus (inestable)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="LifetimeLatinAmerica.us" site_id="lifetime_mexico">Lifetime México</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="MC.mx" site_id="mc">MC (inestable)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="CineMexicano.mx" site_id="cine_mexicano">CINE MEXICANO HD</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Cinecanal.us" site_id="cinecanal_mexico">Cinecanal HD</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="CineLatino.mx" site_id="cinelatino">CineLatino (inestable)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="CinemaxLatinAmerica.us" site_id="cinemax_chile">Cinemax SD</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="DePeliculaLatinAmerica.mx" site_id="de_pelicula">De Pelicula Latin America</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="UniversalCinema.us" site_id="universal_cinema">Universal Cinema HD</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="WarnerChannel.us" site_id="warner_tv_panregional">Warner Channel Colombia</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Teleamazonas.ec" site_id="teleamazonas">Teleamazonas</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Guatevision.gt" site_id="guatevision">Guatevisión</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Latina.pe" site_id="frecuencia_latina">Latina</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="24Horas.es" site_id="24_horas_tve">24h</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="CanalSurAndalucia.es" site_id="sur_andalucia">Canal Sur Andalucía</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Clan.es" site_id="clan_tve">Clan</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="ETB1.es" site_id="etb_1">ETB 1</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="ETB2.es" site_id="etb_2">ETB 2</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="La1.es" site_id="la_1">La 1</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="La2.es" site_id="la_2">La 2</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="RealMadridTV.es" site_id="real_madrid_tv">Real Madrid TV</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="SenalColombia.co" site_id="senal_colombia">Señal Colombia</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Teledeporte.es" site_id="teledeporte">Teledeporte</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Telepacifico.co" site_id="telepacifico">Telepacífico Colombia</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="CanalInstitucional.co" site_id="institucional_colombia">Canal Institucional (Nacional)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="VTV.hn" site_id="vtv_honduras_vica_tv">VTV SD (Nacional)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="C9N.py" site_id="canal_9_noticias_paraguay">C9N HD</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="SNT.py" site_id="snt">SNT Paraguay HD</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="TlnovelasLatinAmerica.mx" site_id="tlnovelas_latinoamerica">Tlnovelas Latin America</channel>
+</channels>

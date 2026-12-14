@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="meuguia.tv" lang="pt" xmltv_id="LifetimeLatinAmerica.us" site_id="ANX">Lifetime México</channel>
+  <channel site="meuguia.tv" lang="pt" xmltv_id="WarnerChannel.us" site_id="WBT">Warner Channel Colombia</channel>
+  <channel site="meuguia.tv" lang="pt" xmltv_id="BloombergTV.us" site_id="BIT">Bloomberg USA</channel>
+  <channel site="meuguia.tv" lang="pt" xmltv_id="RedeVida.br" site_id="VDA">Redevida Brasil</channel>
+  <channel site="meuguia.tv" lang="pt" xmltv_id="ESPN.br" site_id="ESB">ESPN Brasil</channel>
+  <channel site="meuguia.tv" lang="pt" xmltv_id="Nickelodeon.br" site_id="NIC">Nickelodeon Brasil</channel>
+  <channel site="meuguia.tv" lang="pt" xmltv_id="RedeTV.br" site_id="RTV">RedeTV! SD</channel>
+  <channel site="meuguia.tv" lang="pt" xmltv_id="SonyChannel.br" site_id="SET">Sony Channel Brasil</channel>
+  <channel site="meuguia.tv" lang="pt" xmltv_id="TVCancaoNova.br" site_id="CNV">TV Canção Nova</channel>
+  <channel site="meuguia.tv" lang="pt" xmltv_id="TVJustica.br" site_id="JUS">TV Justiça</channel>
+  <channel site="meuguia.tv" lang="pt" xmltv_id="TVSenado.br" site_id="SEN">TV Senado</channel>
+</channels>

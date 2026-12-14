@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="teleboy.ch" lang="fr" xmltv_id="TF1SeriesFilms.fr" site_id="372">TF1 Series Films</channel>
+  <channel site="teleboy.ch" lang="de" xmltv_id="Naruto.us" site_id="611">Naruto (Películas)</channel>
+  <channel site="teleboy.ch" lang="es" xmltv_id="24Horas.es" site_id="392">24h</channel>
+  <channel site="teleboy.ch" lang="en" xmltv_id="AlJazeera.qa" site_id="148">Al Jazeera Catar</channel>
+  <channel site="teleboy.ch" lang="fr" xmltv_id="BFMTV.fr" site_id="368">BFM TV Francia</channel>
+  <channel site="teleboy.ch" lang="en" xmltv_id="BloombergTV.us" site_id="150">Bloomberg USA</channel>
+  <channel site="teleboy.ch" lang="en" xmltv_id="RedBullTV.at" site_id="621">Red Bull TV</channel>
+  <channel site="teleboy.ch" lang="it" xmltv_id="RTL1025TV.it" site_id="282">RTL 102.5 Italia</channel>
+  <channel site="teleboy.ch" lang="it" xmltv_id="Sportitalia.it" site_id="577">Sportitalia</channel>
+</channels>

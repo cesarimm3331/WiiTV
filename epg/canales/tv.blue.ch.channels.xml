@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="tv.blue.ch" lang="en" xmltv_id="GREATmovies.uk" site_id="1809">GREAT! movies</channel>
+  <channel site="tv.blue.ch" lang="en" xmltv_id="GREATromance.uk" site_id="1805">GREAT! romance</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="TF1SeriesFilms.fr" site_id="199">TF1 Series Films</channel>
+  <channel site="tv.blue.ch" lang="es" xmltv_id="24Horas.es" site_id="71">24h</channel>
+  <channel site="tv.blue.ch" lang="en" xmltv_id="AlJazeera.qa" site_id="14">Al Jazeera Catar</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="BFMTV.fr" site_id="43">BFM TV Francia</channel>
+  <channel site="tv.blue.ch" lang="en" xmltv_id="BloombergTV.us" site_id="46">Bloomberg USA</channel>
+  <channel site="tv.blue.ch" lang="es" xmltv_id="BomCine.es" site_id="2058">BOM Cine</channel>
+  <channel site="tv.blue.ch" lang="es" xmltv_id="CanalSurAndalucia.es" site_id="19">Canal Sur Andalucía</channel>
+  <channel site="tv.blue.ch" lang="ar" xmltv_id="OmanTV.om" site_id="1698">Oman TV</channel>
+  <channel site="tv.blue.ch" lang="it" xmltv_id="RTL1025TV.it" site_id="1489">RTL 102.5 Italia</channel>
+  <channel site="tv.blue.ch" lang="it" xmltv_id="Sportitalia.it" site_id="1387">Sportitalia</channel>
+  <channel site="tv.blue.ch" lang="es" xmltv_id="Teledeporte.es" site_id="1696">Teledeporte</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="CrimeDistrict.fr" site_id="1128">Crime District</channel>
+  <channel site="tv.blue.ch" lang="fr" xmltv_id="Mangas.fr" site_id="252">Mangas</channel>
+</channels>

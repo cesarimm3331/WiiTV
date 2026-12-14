@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="HBO2.pl" site_id="hbo2-hd">HBO 2 (Poland)</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="NauticalChannel.it" site_id="nautical-channel">Nautical Channel</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="RealMadridTV.es" site_id="real-madrid-tv">Real Madrid TV</channel>
+</channels>

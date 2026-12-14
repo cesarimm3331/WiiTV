@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="tvtv.us" lang="en" xmltv_id="AyMSports.mx" site_id="34863">AYM Sports</channel>
+  <channel site="tvtv.us" lang="en" xmltv_id="beINSPORTSXTRAenEspanol.us" site_id="122816">beIN SPORTS XTRA en Español</channel>
+  <channel site="tvtv.us" lang="en" xmltv_id="WorldPokerTour.us" site_id="113372">World Poker Tour</channel>
+  <channel site="tvtv.us" lang="en" xmltv_id="Azteca7.mx" site_id="116154">Azteca 7 (iptv-org) (inestable)</channel>
+  <channel site="tvtv.us" lang="en" xmltv_id="EstrellaTV.us" site_id="65064">Estrella TV</channel>
+  <channel site="tvtv.us" lang="en" xmltv_id="CNNenEspanol.us" site_id="58631">CNN en Español</channel>
+  <channel site="tvtv.us" lang="en" xmltv_id="Charge.us" site_id="102148">Charge!</channel>
+  <channel site="tvtv.us" lang="en" xmltv_id="DUST.us" site_id="112881">DUST</channel>
+  <channel site="tvtv.us" lang="en" xmltv_id="BloombergTV.us" site_id="71799">Bloomberg USA</channel>
+  <channel site="tvtv.us" lang="en" xmltv_id="ClassicArtsShowcase.us" site_id="16325">Classic Arts Showcase</channel>
+  <channel site="tvtv.us" lang="en" xmltv_id="Stadium.us" site_id="104950">Stadium USA</channel>
+  <channel site="tvtv.us" lang="en" xmltv_id="Tastemade.us" site_id="107076">Tastemade</channel>
+  <channel site="tvtv.us" lang="en" xmltv_id="WeatherNation.us" site_id="72413">WeatherNation USA</channel>
+  <channel site="tvtv.us" lang="en" xmltv_id="JohnnyCarsonTV.us" site_id="115370">Johnny Carson TV</channel>
+  <channel site="tvtv.us" lang="en" xmltv_id="TrueCrimeNetwork.us" site_id="91496">True Crime Network</channel>
+</channels>

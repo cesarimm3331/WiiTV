@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="cgates.lt" lang="uk" xmltv_id="FilmUADrama.ua" site_id="film-ua-drama">FilmUADrama</channel>
+  <channel site="cgates.lt" lang="ru" xmltv_id="StarFamily.ru" site_id="star-family">Star Family</channel>
+  <channel site="cgates.lt" lang="lt" xmltv_id="CurrentTimeTV.cz" site_id="nastojashcheje-vremya">Current Time TV</channel>
+</channels>

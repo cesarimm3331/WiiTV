@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="plex.tv" lang="es" xmltv_id="beINSPORTSXTRAenEspanol.us" site_id="64a8903d273b89c4e7396553">beIN SPORTS XTRA en Español</channel>
+  <channel site="plex.tv" lang="es" xmltv_id="ITVDeportes.mx" site_id="688d3402a6fe30698ab42007">ITV Deportes</channel>
+  <channel site="plex.tv" lang="es" xmltv_id="EstrellaTV.us" site_id="60089d98f682a3002c34829f">Estrella TV</channel>
+  <channel site="plex.tv" lang="es" xmltv_id="EstrellaNews.us" site_id="60089d97f682a3002c34829b">Estrella News</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="24HourFreeMovies.us" site_id="5fd115bab7ef8d002dcf181d">24 Hour Free Movies</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="AMCThrillers.us" site_id="5fc705e2a2236e002d69f36d">AMC Thrillers</channel>
+  <channel site="plex.tv" lang="es" xmltv_id="CineFriki.es" site_id="6490e17c18a55242eea95991">Cine Friki</channel>
+  <channel site="plex.tv" lang="fr" xmltv_id="CineNanar.fr" site_id="6490e44818a55242eea95993">Cine Nanar</channel>
+  <channel site="plex.tv" lang="es" xmltv_id="CineRomantico.us" site_id="67db0a3892cb453db28ab020">Cine Romantico</channel>
+  <channel site="plex.tv" lang="fr" xmltv_id="CineWestern.fr" site_id="65847f56d60830ce4d4f303c">Cine Western (France)</channel>
+  <channel site="plex.tv" lang="es" xmltv_id="CineWestern.es" site_id="66ea174c9502c5778b828d47">Cine Western (Spain)</channel>
+  <channel site="plex.tv" lang="fr" xmltv_id="EmotionL.fr" site_id="6490e06718a55242eea9598f">Emotion L</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="GravitasMovies.us" site_id="5efe1de7e0b3f5003f5d9f8e">Gravitas Movies</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="GREATmovies.uk" site_id="664e9d95e8824b0c34762787">GREAT! movies</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="GREATromance.uk" site_id="6648d6f0a16b3a50177f4dc0">GREAT! romance</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="GrjngoWesternMovies.de" site_id="63489a771159f6a5ce819b7b">Grjngo Western Movies</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="HallmarkMoviesMore.us" site_id="6244cf3c742b0d58cd4f2514">Hallmark Movies &amp; More</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="HerSphere.us" site_id="644c4bc17472b186783f35a0">HerSphere</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="KidsFlix.us" site_id="5eea605574085f0040ddc797">KidsFlix</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="MadeInHollywood.us" site_id="60db63d29ec966002c9ea6f0">Made In Hollywood</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="MaverickBlackCinema.us" site_id="5ef4e1b40d9ad000423c4430">Maverick Black Cinema</channel>
+  <channel site="plex.tv" lang="es" xmltv_id="MovieSphere.us" site_id="695d5d279caacd2e64b7a00c">MovieSphere</channel>
+  <channel site="plex.tv" lang="pt" xmltv_id="MyTimeMovieNetwork.br" site_id="644874236e1dc0bf5664a674">MyTime Movie Network (Brazil)</channel>
+  <channel site="plex.tv" lang="es" xmltv_id="MyTimeMovieNetwork.es" site_id="64487696af92c31f4a190bc4">MyTime Movie Network (Spain)</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="MyTimeMovieNetwork.uk" site_id="6448b4e8af92c31f4a190c25">MyTime Movie Network (United Kingdom)</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="MyTimeMovieNetworkEast.us" site_id="644875d7af92c31f4a190bc2">MyTime Movie Network East</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="NEWKMOVIES.us" site_id="60d4eddab2fdec002c141131">NEW K.MOVIES</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="NollyAfrica.uk" site_id="64b1e1217d4037206787f384">Nolly Africa</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="OuterSphere.us" site_id="641496bf238e21f260e7844a">OuterSphere</channel>
+  <channel site="plex.tv" lang="es" xmltv_id="RuntimeEspanol.us" site_id="5f5132e362fe160040f26c15">Runtime Español</channel>
+  <channel site="plex.tv" lang="fr" xmltv_id="SonyOneFavoris.fr" site_id="692229df50fe592fd6d5b7e2">Sony One Favoris</channel>
+  <channel site="plex.tv" lang="fr" xmltv_id="SonyOneHitsAction.fr" site_id="692227f850fe592fd6d5b7e0">Sony One Hits Action</channel>
+  <channel site="plex.tv" lang="fr" xmltv_id="SonyOneHitsComedie.fr" site_id="692228985cbe620c1f9b6bb9">Sony One Hits Comedie</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="WuTangCollection.us" site_id="5eea605474085f0040ddc770">Wu Tang Collection</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="RetroCrush.us" site_id="5ef4e1b40d9ad000423c442a">RetroCrush</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="YuGiOh.us" site_id="6617f52f0049fcb8e2b0d5b8">Yu-Gi-Oh!</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="BloombergOriginals.us" site_id="6598b92d3c32e5b40440d6c2">Bloomberg Originals</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="BloombergTV.us" site_id="6598baa010cb8b7793c6b3f8">Bloomberg USA</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="Newsmax2.us" site_id="5fb81660b7ad2d002dcb7335">Newsmax2 USA</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="Stadium.us" site_id="5f6142d2fc6ce20041ec3c92">Stadium USA</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="Tastemade.us" site_id="65cd52e626388de8e0b08273">Tastemade</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="AllRealitybyWEtv.us" site_id="5fc705ff2f220e002d5e6bec">All Reality by WE tv</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="AllWeddingsWEtv.us" site_id="60de0520281b17002cd1d4c4">All Weddings WE tv</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="AngerManagementChannel.us" site_id="6303ca568a01b5d4dae57d0e">Anger Management Channel</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="AntiquesRoadshowUK.us" site_id="630902bf0417b7074a4ad95c">Antiques Roadshow UK</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="AreWeThereYet.us" site_id="612919784f53e1002c9aa219">Are We There Yet?</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="AtHomewithFamilyHandyman.us" site_id="632270e3e67cf9cd9011fce1">At Home with Family Handyman</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="CelebrityNameGame.us" site_id="640205c40e1daf16b299567e">Celebrity Name Game</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="Choppertown.us" site_id="5ef11487d33ab9004048a1d3">Choppertown</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="DealorNoDeal.us" site_id="66855a2a714fe577eb7db920">Deal or No Deal</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="DesignatedSurvivor.us" site_id="66aa9b7fd8fc59729226073e">Designated Survivor</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="DogWhisperer.us" site_id="652a8b001b5c74bc83cf727c">Dog Whisperer</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="DontTellTheBride.uk" site_id="635847d0d3a668f1cafc1f9d">Don't Tell The Bride</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="DuckDynasty.us" site_id="67291bde7f55143b23b66c4f">Duck Dynasty</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="FearFactor.us" site_id="651600fb2ff655e77635c62a">Fear Factor</channel>
+  <channel site="plex.tv" lang="fr" xmltv_id="FrequenceNovelas.fr" site_id="6490e6ae18a55242eea95997">Frequence Novelas</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="GhostHunters.us" site_id="64e405b42b16ff56feb98444">Ghost Hunters</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="HauntTV.ca" site_id="646c0794fb58444e4e1e2629">HauntTV</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="HellsKitchen.us" site_id="65829d90a90606db3c841b19">Hell's Kitchen</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="HomeMadeNation.us" site_id="5f74cf82ffbe690040689f47">Home.Made.Nation</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="HomesUnderHammer.us" site_id="66e8d5d20a1c525933947790">Homes Under Hammer</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="ImpossibleQuizShow.us" site_id="6308fa9c0417b7074a4ad959">Impossible Quiz Show</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="InsideCrime.us" site_id="66c3d1abd263903b4c6d991e">Inside Crime</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="JohnnyCarsonTV.us" site_id="60d4edd6b2fdec002c141123">Johnny Carson TV</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="JudgeFaith.us" site_id="5f5132da62fe160040f26b5b">Judge Faith</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="JudgeNosey.us" site_id="5f0ff262d71dcb00449ec018">Judge Nosey</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="LoveThyNeighbor.us" site_id="685f0e1fa7111a932d28f1a6">Love Thy Neighbor</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="McLeodsDaughters.us" site_id="6515fd4f2ff655e77635c628">McLeod's Daughters</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="MidsomerMurders.us" site_id="63d6fc71a9e88ee909e7ee23">Midsomer Murders</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="MostHaunted.uk" site_id="692719bf5d6063fc5b96b699">Most Haunted</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="Mythbusters.us" site_id="65cd278697fb4731f54ecae5">Mythbusters</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="Nosey.us" site_id="5f0ff262d71dcb00449ec015">Nosey</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="PBSAntiquesRoadshow.us" site_id="6348ac7090b96ef5e0eb3288">PBS Antiques Roadshow</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="PBSNature.us" site_id="63506e7747b2355a27e76e7f">PBS Nature</channel>
+  <channel site="plex.tv" lang="fr" xmltv_id="SonyOneBlacklist.fr" site_id="69222c105cbe620c1f9b6bbf">Sony One Blacklist</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="TheWalkingDeadUniverse.us" site_id="5fc705ff2f220e002d5e6bce">The Walking Dead Universe</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="ThisOldHouse.us" site_id="62e3232ca105dea9c400e9fe">This Old House</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="TinyHouseNation.us" site_id="671bedfa128bc4121f80aeec">Tiny House Nation</channel>
+  <channel site="plex.tv" lang="es" xmltv_id="TodoNovelas.es" site_id="6490e59918a55242eea95995">Todo Novelas</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="TrueCrime.uk" site_id="6888e72c053adc1e3a34e40e">True Crime</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="UnsolvedMysteries.us" site_id="6449369eb3ff17382cae5816">Unsolved Mysteries</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="AnimationPlus.us" site_id="674f6a6cf44561420465f9f3">Animation+</channel>
+  <channel site="plex.tv" lang="es" xmltv_id="MrBeanAnimated.uk" site_id="66a2e90994b6a49cb5054d7d">Mr Bean Animated</channel>
+  <channel site="plex.tv" lang="pt" xmltv_id="ToonGogglesenEspanol.us" site_id="675a401b67838c2b166105d8">Toon Goggles en Español (Latam)</channel>
+</channels>

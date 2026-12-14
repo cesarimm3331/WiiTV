@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="siba.com.co" lang="es" xmltv_id="CNNenEspanol.us" site_id="413">CNN en Español</channel>
+  <channel site="siba.com.co" lang="es" xmltv_id="DisneyChannelLatinAmerica.ar" site_id="430">Disney Channel México (inestable)</channel>
+  <channel site="siba.com.co" lang="es" xmltv_id="LifetimeLatinAmerica.us" site_id="893">Lifetime México</channel>
+  <channel site="siba.com.co" lang="es" xmltv_id="Cinecanal.us" site_id="407">Cinecanal HD</channel>
+  <channel site="siba.com.co" lang="es" xmltv_id="CineLatino.mx" site_id="408">CineLatino (inestable)</channel>
+  <channel site="siba.com.co" lang="es" xmltv_id="CinemaxLatinAmerica.us" site_id="839">Cinemax SD</channel>
+  <channel site="siba.com.co" lang="es" xmltv_id="ClaroCinema.mx" site_id="985">Claro Cinema</channel>
+  <channel site="siba.com.co" lang="es" xmltv_id="MultiPremier.mx" site_id="547">MultiPremier</channel>
+  <channel site="siba.com.co" lang="es" xmltv_id="WarnerChannel.us" site_id="608">Warner Channel Colombia</channel>
+  <channel site="siba.com.co" lang="es" xmltv_id="SenalColombia.co" site_id="570">Señal Colombia</channel>
+  <channel site="siba.com.co" lang="es" xmltv_id="Telepacifico.co" site_id="585">Telepacífico Colombia</channel>
+  <channel site="siba.com.co" lang="es" xmltv_id="CanalInstitucional.co" site_id="398">Canal Institucional (Nacional)</channel>
+  <channel site="siba.com.co" lang="es" xmltv_id="RedPlus.co" site_id="421">Red+ HD (Nacional)</channel>
+  <channel site="siba.com.co" lang="es" xmltv_id="TlnovelasLatinAmerica.mx" site_id="584">Tlnovelas Latin America</channel>
+  <channel site="siba.com.co" lang="es" xmltv_id="NickJrLatinAmerica.us" site_id="551">Nick Jr. Latin America</channel>
+</channels>

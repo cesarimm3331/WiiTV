@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="meo.pt" lang="pt" xmltv_id="24Horas.es" site_id="TVE24HD">24h</channel>
+  <channel site="meo.pt" lang="pt" xmltv_id="AlJazeera.qa" site_id="ALJAZHD">Al Jazeera Catar</channel>
+  <channel site="meo.pt" lang="pt" xmltv_id="BFMTV.fr" site_id="BFM">BFM TV Francia</channel>
+  <channel site="meo.pt" lang="pt" xmltv_id="BloombergTV.us" site_id="BLOOM">Bloomberg USA</channel>
+  <channel site="meo.pt" lang="pt" xmltv_id="TVMaanaim.br" site_id="MAANAIM">TV Maanaim</channel>
+</channels>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="programme-tv.net" lang="fr" xmltv_id="TF1SeriesFilms.fr" site_id="tf1-series-films-201">TF1 Series Films</channel>
+  <channel site="programme-tv.net" lang="fr" xmltv_id="AlJazeera.qa" site_id="al-jazeera-english-196">Al Jazeera Catar</channel>
+  <channel site="programme-tv.net" lang="fr" xmltv_id="NauticalChannel.it" site_id="nautical-channel-109">Nautical Channel</channel>
+  <channel site="programme-tv.net" lang="fr" xmltv_id="CrimeDistrict.fr" site_id="crime-district-363">Crime District</channel>
+  <channel site="programme-tv.net" lang="fr" xmltv_id="Mangas.fr" site_id="mangas-82">Mangas</channel>
+</channels>

@@ -1,0 +1,10 @@
+# Salidas de la generación (las crea el workflow en el runner;
+# solo epg.json.gz de la raíz se commitea)
+guias-grabber/
+guias-publicas/
+logs/
+mjh-cache/
+cobertura.json
+mapeo-final.json
+epg.json.gz
+__pycache__/
