@@ -2197,7 +2197,7 @@ https://envivo.cncity.live/hls/envivo.m3u8
 https://jmp2.uk/stvp-ES4400005EJ
 #EXTINF:-1 tvg-name="Dodo Tv 24/7" tvg-logo="https://www.chiletvapp.com/admin/uploads/mobile_69d30a4bb93e8.jpg" group-title="Animación",Dodo Tv 24/7
 https://cloud5.streaminglivehd.com:3651/hybrid/play.m3u8?ChileTv
-#WiiTV-MAX:1750000
+#WiiTV-MAX:1880000
 #EXTINF:-1 tvg-name="Dreiko TV" tvg-logo="https://i.imgur.com/k8U0e0b.png" group-title="Animación",Dreiko TV
 https://cloudvideo.servers10.com:8081/8020/index.m3u8
 #EXTINF:-1 tvg-logo="https://lge-static.ottera.tv/prod/mmm/linear_channel/anamorphic-logo/ducktv-name-white_transp_200x400.png" group-title="Animación",duckTV
