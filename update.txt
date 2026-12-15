@@ -2,10 +2,10 @@
 
 
 # --- App ---
-app_version=1.7
-app_url=https://github.com/cesarimm3331/WiiTV/releases/download/v1.7/wiitv.wuhb
-app_size=2829712
-app_sha256=347670b4a282f06e0ba1a34e123028730d4a5f4904dad5efa52cf80fe7fd462d
+app_version=1.12
+app_url=https://github.com/cesarimm3331/WiiTV/releases/download/v1.12/wiitv.wuhb
+app_size=2879472
+app_sha256=cef701bb6f6208babe55676fcc3605ef3f63c2ab6f6aed3e2de3f24561742c95
 
 # --- Lista de canales ---
 channels_version=2026.12.15
@@ -14,5 +14,5 @@ channels_size=219816
 channels_sha256=e366c48807f7b998ec7e507e8c65e07e47cccca47b74fd21152017735b05b706
 
 # --- Notas de la version ---
-notes_es=944 canales: topes en la seccion Nuevo
-notes_en=944 channels: caps in the Nuevo section
+notes_es=1.12: la carga espera hasta 30 segundos
+notes_en=1.12: loading now waits up to 30 seconds
