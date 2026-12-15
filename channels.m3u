@@ -2407,9 +2407,3 @@ https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
 https://8d4a17fe54c04f04bb010a8d291c7d41.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-mx_SonyOneNovelas/playlist.m3u8
 #EXTINF:-1 tvg-id="TNTNovelas.us" tvg-name="TNT Novelas HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Telenovelas",TNT Novelas HD
 http://186.148.175.138:8000/playlist.m3u8
-# ---- Nuevo ----
-#WiiTV-MAX:3329040
-#EXTINF:-1 tvg-name="Inazuma Eleven" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2100003VE_20260818T050632SQUARE.png" group-title="Nuevo",Inazuma Eleven
-https://jmp2.uk/stvp-ES2100003VE
-#EXTINF:-1 tvg-name="Shin-chan" tvg-logo="https://image.tmdb.org/t/p/original/fIYWvHIeqc1A9D4PyayFkgjRxCh.png" group-title="Nuevo",Shin-chan
-https://183.giatvcdn.com/giatvplayout7/giatv-210780/playlist.m3u8
