@@ -8,11 +8,11 @@ app_size=2879472
 app_sha256=cef701bb6f6208babe55676fcc3605ef3f63c2ab6f6aed3e2de3f24561742c95
 
 # --- Lista de canales ---
-channels_version=2026.12.15.1
+channels_version=2026.12.15.2
 channels_url=https://raw.githubusercontent.com/cesarimm3331/WiiTV/main/channels.m3u
-channels_size=217141
-channels_sha256=146a06cc1a3e9f95b66c96463ac20d3d6b517ed414366bd514e8c0542b8ea22d
+channels_size=217613
+channels_sha256=63a1a0d5228cfda6ea4fe36b973a8d5f343af288f2eae45b6e25eab132196634
 
 # --- Notas de la version ---
-notes_es=929 canales: peliculas en espanol integradas
-notes_en=929 channels: Spanish movies merged in
+notes_es=931 canales: anime en espanol en Nuevo
+notes_en=931 channels: Spanish anime in Nuevo
