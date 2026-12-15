@@ -2331,3 +2331,116 @@ https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
 https://8d4a17fe54c04f04bb010a8d291c7d41.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-mx_SonyOneNovelas/playlist.m3u8
 #EXTINF:-1 tvg-id="TNTNovelas.us" tvg-name="TNT Novelas HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Telenovelas",TNT Novelas HD
 http://186.148.175.138:8000/playlist.m3u8
+
+# ---- Nuevo ----
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC40000248_20250107T024921SQUARE.png" group-title="Nuevo",Action Movie Channel
+https://jmp2.uk/stvp-ESBC40000248
+#WiiTV-MAX:2081040
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/AdrenalinaLogo700x200.png" group-title="Nuevo",Adrenalina Pura TV
+https://amg00740-sofa-amg00740c11-lg-mx-8923.playouts.now.amagi.tv/playlist/amg00740-addigitalinternationalcorp-freezonespanish-lgmx/playlist.m3u8
+#WiiTV-MAX:2048000
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/qBZbx9Ts/artflix-es.png" group-title="Nuevo",Artflix - Películas Clásicas
+https://90f79c4ea0dc44b783cdb19b0f10fc2c.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/LG-es_ARTFLIXPeliculasClasicas/playlist.m3u8
+#WiiTV-MAX:2048000
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700003T8_20241022T050457SQUARE.png" group-title="Nuevo",Bigtime - Películas Gratis
+https://jmp2.uk/stvp-ESBC2700003T8
+#WiiTV-MAX:2961200
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC39000080S_20241228T011434SQUARE.png" group-title="Nuevo",Canela.TV
+https://jmp2.uk/stvp-USBC39000080S
+#WiiTV-MAX:2081040
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/canelatv/CTV-LG-Logo-clasicos-800x200.png" group-title="Nuevo",Canela.TV Clasicos
+https://amg00658-amg00658c9-lg-mx-8441.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-clasicosuslt-lgmx/playlist.m3u8
+#WiiTV-MAX:2657600
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/cine_friki_latino_resized.png" group-title="Nuevo",Cinefriki Latino
+https://amg00711-zylo-amg00711c13-lg-mx-8935.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinefrikilatino-lgmx/playlist.m3u8
+#WiiTV-MAX:1782040
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/epg/sofa/cinepo/lgartwork/Logo.png" group-title="Nuevo",Cinepolis Channel
+https://amg00740-sofa-amg00740c21-lg-mx-9398.playouts.now.amagi.tv/playlist/amg00740-addigitalinternationalcorp-cinepolislt-lgmx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://lge-static.ottera.tv/prod/run/linear_channel/thumbnails/poster/280x400/cinespanto_latam_1400x2000.png" group-title="Nuevo",CinEspanto
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=11786
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xDrc5MD/CORALTv.png" group-title="Nuevo",Coral TV
+https://tv.mediacp.eu:8081/coraltv/index.m3u8
+#WiiTV-MAX:3329040
+#EXTINF:-1 group-title="Nuevo",Electric Now En Espanol
+https://amg01705-amg01705c2-amgplt0020.playout.now3.amagi.tv/playlist/amg01705-amg01705c2-amgplt0020/playlist.m3u8
+#WiiTV-MAX:2081040
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/FILMELIER_400x200_DARK_TRANSPARENTE.png" group-title="Nuevo",Filmelier TV
+https://amg00740-sofa-amg00740c10-lg-mx-8915.playouts.now.amagi.tv/playlist/amg00740-addigitalinternationalcorp-filmelierspanish-lgmx/playlist.m3u8
+#WiiTV-MAX:1782040
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/esperanzaLogo700x200.png" group-title="Nuevo",Filmelier TV Esperanza
+https://amg00740-sofa-amg00740c14-lg-mx-8914.playouts.now.amagi.tv/playlist/amg00740-addigitalinternationalcorp-filmeliertvesperanza-lgmx/playlist.m3u8
+#WiiTV-MAX:2081040
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/pasionLogo700x200.png" group-title="Nuevo",Filmelier TV Pasión
+https://amg00740-sofa-amg00740c19-lg-mx-8924.playouts.now.amagi.tv/playlist/amg00740-addigitalinternationalcorp-filmeliertvpasion-lgmx/playlist.m3u8
+#WiiTV-MAX:1782040
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/vidarealLogo700x200.png" group-title="Nuevo",Filmelier TV Vida Real
+https://amg00740-sofa-amg00740c20-lg-mx-8976.playouts.now.amagi.tv/playlist/amg00740-addigitalinternationalcorp-filmeliertvvidarealspanish-lgmx/playlist.m3u8
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/versatile_4fangs/4fangs_Log0.png" group-title="Nuevo",Four Fangs
+https://amg27045-amg27045c1-lg-latam-9858.playouts.now.amagi.tv/playlist/amg27045-versatilecommunications-4fangs-lglatam/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="Nuevo",FX
+http://45.5.117.188:8000/play/a06d/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NNd1lYl.png" group-title="Nuevo",Golden
+http://186.33.1.71:8000/play/a0jv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/JMa7jws.png" group-title="Nuevo",Golden Premiere 2
+http://45.5.117.188:8000/play/a00m/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" group-title="Nuevo",HBO Plus
+http://186.33.1.71:8000/play/a0l4/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png" group-title="Nuevo",HBO Xtreme
+http://186.33.1.71:8000/play/a0l6/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DP6HmDV.png" group-title="Nuevo",Imagen Universal TV
+https://imagenuniversaltv.net:3771/live/iutvlive.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/484_Infinita_TV_Premium.png" group-title="Nuevo",Infinita TV Premium
+https://s2.tvdatta.com:3753/hybrid/play.m3u8
+#WiiTV-MAX:2560800
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US19000247F_20260707T035852SQUARE.png" group-title="Nuevo",Lifetime Cine Selecto
+https://jmp2.uk/stvp-US19000247F
+#EXTINF:-1 tvg-logo="https://i.imgur.com/wMl1fNZ.png" group-title="Nuevo",Microvision 10
+https://streaming.telecablecentral.com.do/live/MicroHD/playlist.m3u8
+#WiiTV-MAX:2081040
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/canelatv/CTV-LG-Logo-Mood+Blockbuster-400x200.png" group-title="Nuevo",Mood de Temporada
+https://amg00658-amg00658c110-amgplt0025.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg00658-amg00658c110-amgplt0025/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/897_Oli_TV.png" group-title="Nuevo",Oli TV
+https://v4.tustreaming.cl/retroplaytv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/XOJzlfS.png" group-title="Nuevo",Panico TV
+http://181.78.8.199:8000/play/a0bt/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mhbERF9.jpg" group-title="Nuevo",Pantalla Clásica
+https://183.giatvcdn.com/ssh101/ssh101/pantallaclasics/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://primired.vercel.app/imgs/primired-logo.png" group-title="Nuevo",Primired
+https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/4_Retro_Plus_TV.png" group-title="Nuevo",Retro Plus TV
+https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/5_Retro_Plus_TV_Senal_2.png" group-title="Nuevo",Retro Plus TV Señal 2
+https://video06.logicahost.com.br/aretroplustv02/aretroplustv02/playlist.m3u8
+#WiiTV-MAX:2179072
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES33000058B_20260915T035838SQUARE.png" group-title="Nuevo",RTVE Somos Cine
+https://jmp2.uk/stvp-ES33000058B
+#EXTINF:-1 tvg-logo="https://lge-static.ottera.tv/prod/run/linear_channel/thumbnails/poster/280x400/runtime_mexico_latam_1400x2000.png" group-title="Nuevo",Runtime
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=13231
+#EXTINF:-1 tvg-logo="https://lge-static.ottera.tv/prod/run/linear_channel/thumbnails/poster/280x400/runtime_action_latam_1400x2000.png" group-title="Nuevo",Runtime Acción
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=13232
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES700004C8_20261208T061026SQUARE.png" group-title="Nuevo",Runtime Christmas
+https://jmp2.uk/stvp-ES700004C8
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2200003DA_20261110T043528SQUARE.png" group-title="Nuevo",Runtime Clásicos
+https://jmp2.uk/stvp-ES2200003DA
+#EXTINF:-1 tvg-logo="https://lge-static.ottera.tv/prod/run/linear_channel/thumbnails/poster/280x400/runtime_comedy_latam_1400x2000.png" group-title="Nuevo",Runtime Comedia
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=13529
+#EXTINF:-1 tvg-logo="https://lge-static.ottera.tv/prod/run/linear_channel/thumbnails/poster/280x400/runtime_crime_latam_1400x2000.png" group-title="Nuevo",Runtime Crimen
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=11825
+#EXTINF:-1 tvg-logo="https://lge-static.ottera.tv/prod/run/linear_channel/thumbnails/poster/280x400/runtime_family_latam_1400x2000.png" group-title="Nuevo",Runtime Familia
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=13228
+#WiiTV-MAX:1927200
+#EXTINF:-1 tvg-logo="https://lge-static.ottera.tv/prod/run/linear_channel/thumbnails/poster/280x400/runtime_romance_latam_1400x2000.png" group-title="Nuevo",Runtime Romance
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=11833
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/288_Sicardi_TV.png" group-title="Nuevo",Sicardi TV
+https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8
+#WiiTV-MAX:2048000
+#EXTINF:-1 tvg-logo="http://img.platform.wurl.dev/channel/1003/lg/003d48/LG-Logo-PNG-100x100_v2.png" group-title="Nuevo",Sony One Cinema
+https://55a8e146e2a14a0288735149357b44c0.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-mx_SonyOneCinema/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png" group-title="Nuevo",Space
+http://45.228.234.62:8000/play/a06x/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KdFk80C.png" group-title="Nuevo",Universal Premiere
+http://45.130.161.15:8000/play/a03f/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KdFk80C.png" group-title="Nuevo",Universal Premiere West
+http://45.130.161.15:8000/play/a03g/index.m3u8
