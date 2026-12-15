@@ -2409,7 +2409,7 @@ https://8d4a17fe54c04f04bb010a8d291c7d41.mediatailor.us-east-1.amazonaws.com/v1/
 http://186.148.175.138:8000/playlist.m3u8
 
 # ---- Nuevo ----
-#EXTINF:-1 tvg-name="Adult Swim (Argentina)" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/adult-swim-ca.png?raw=true" group-title="Nuevo",Adult Swim (Argentina)
+#EXTINF:-1 tvg-name="Adult Swim (Argentina)" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/adult-swim-ca.png?raw=true" group-title="Nuevo",Adult Swim (Argentina) (inestable)
 http://45.188.229.33:8000/play/a1dp/index.m3u8?hls
 #EXTINF:-1 tvg-name="Bitme HD (México)" tvg-logo="https://i.imgur.com/79hrcx8.png" group-title="Nuevo",Bitme HD (México)
 http://181.78.8.199:8000/play/a0ga/index.m3u8
