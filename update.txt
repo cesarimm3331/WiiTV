@@ -8,11 +8,11 @@ app_size=2829712
 app_sha256=347670b4a282f06e0ba1a34e123028730d4a5f4904dad5efa52cf80fe7fd462d
 
 # --- Lista de canales ---
-channels_version=2026.12.14.5
+channels_version=2026.12.14.6
 channels_url=https://raw.githubusercontent.com/cesarimm3331/WiiTV/main/channels.m3u
-channels_size=278483
-channels_sha256=6d5cc3c3c6dd3fd5d16c2a6e5312017394cff88a1ce24fdcda32ff59dd53d663
+channels_size=277999
+channels_sha256=a4a1dd9a11decd3a6e55ddef9b400e9c487f07d907fa091f85bd677a674cfec2
 
 # --- Notas de la version ---
-notes_es=1200 canales: 173 de deportes
-notes_en=1200 channels: 173 sports channels
+notes_es=1196 canales: limpieza de animacion
+notes_en=1196 channels: animation cleanup
