@@ -8,11 +8,11 @@ app_size=2879472
 app_sha256=cef701bb6f6208babe55676fcc3605ef3f63c2ab6f6aed3e2de3f24561742c95
 
 # --- Lista de canales ---
-channels_version=2026.12.15.6
+channels_version=2026.12.15.7
 channels_url=https://raw.githubusercontent.com/cesarimm3331/WiiTV/main/channels.m3u
-channels_size=249664
-channels_sha256=75f4e222cb693507b45d447714eab443b318959ef39b2de1628dfde571bcf44d
+channels_size=237845
+channels_sha256=d83dee3ad7861aa1c0627c5b36f893063b9cafce8703df0e2c16b1382a2ac588
 
 # --- Notas de la version ---
-notes_es=1081 canales: musica en Nuevo
-notes_en=1081 channels: music in Nuevo
+notes_es=1022 canales: grupo Musica
+notes_en=1022 channels: Music group
