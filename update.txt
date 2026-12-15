@@ -8,11 +8,11 @@ app_size=2829712
 app_sha256=347670b4a282f06e0ba1a34e123028730d4a5f4904dad5efa52cf80fe7fd462d
 
 # --- Lista de canales ---
-channels_version=2026.12.14.10
+channels_version=2026.12.14.11
 channels_url=https://raw.githubusercontent.com/cesarimm3331/WiiTV/main/channels.m3u
-channels_size=209669
-channels_sha256=684f78e2a7455a061873fdfd5ee8c14d4f90fcf9109413f3ccd21f059e3c7634
+channels_size=219757
+channels_sha256=5de703fb437d77cadf7cf260dff87c7533293f834f4be588409ca350a861904e
 
 # --- Notas de la version ---
-notes_es=898 canales: peliculas limpia
-notes_en=898 channels: movies cleaned up
+notes_es=944 canales: seccion Nuevo con peliculas en espanol
+notes_en=944 channels: Nuevo section with Spanish movies
