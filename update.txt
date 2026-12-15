@@ -8,11 +8,11 @@ app_size=2879472
 app_sha256=cef701bb6f6208babe55676fcc3605ef3f63c2ab6f6aed3e2de3f24561742c95
 
 # --- Lista de canales ---
-channels_version=2026.12.15
+channels_version=2026.12.15.1
 channels_url=https://raw.githubusercontent.com/cesarimm3331/WiiTV/main/channels.m3u
-channels_size=219816
-channels_sha256=e366c48807f7b998ec7e507e8c65e07e47cccca47b74fd21152017735b05b706
+channels_size=217141
+channels_sha256=146a06cc1a3e9f95b66c96463ac20d3d6b517ed414366bd514e8c0542b8ea22d
 
 # --- Notas de la version ---
-notes_es=1.12: la carga espera hasta 30 segundos
-notes_en=1.12: loading now waits up to 30 seconds
+notes_es=929 canales: peliculas en espanol integradas
+notes_en=929 channels: Spanish movies merged in
