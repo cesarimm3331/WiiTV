@@ -8,11 +8,11 @@ app_size=2879472
 app_sha256=cef701bb6f6208babe55676fcc3605ef3f63c2ab6f6aed3e2de3f24561742c95
 
 # --- Lista de canales ---
-channels_version=2026.12.15.3
+channels_version=2026.12.15.4
 channels_url=https://raw.githubusercontent.com/cesarimm3331/WiiTV/main/channels.m3u
-channels_size=217141
-channels_sha256=146a06cc1a3e9f95b66c96463ac20d3d6b517ed414366bd514e8c0542b8ea22d
+channels_size=218831
+channels_sha256=37cc777f649272317910383aacb87518c11f0b3c2feb37cdb9ed4b7ece6925fe
 
 # --- Notas de la version ---
-notes_es=929 canales
-notes_en=929 channels
+notes_es=936 canales: caricaturas en espanol en Nuevo
+notes_en=936 channels: Spanish cartoons in Nuevo
