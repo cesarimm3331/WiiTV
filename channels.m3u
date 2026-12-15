@@ -7,12 +7,35 @@
 # Series y Películas agregados 2026-12-14 (86 canales nuevos verificados: 44 Series, 42 Películas)
 
 # ---- Deportes ----
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Lv53nh4.png" group-title="Deportes",30A Golf Kingdom
+https://30a-tv.com/feeds/vidaa/golf.m3u8
+#WiiTV-MAX:2433860
+#EXTINF:-1 tvg-logo="https://i.imgur.com/V6Kaqha.png" group-title="Deportes",ACC Digital Network
+https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
+#WiiTV-MAX:2200000
+#EXTINF:-1 tvg-logo="https://i.imgur.com/lBIq2ZD.png" group-title="Deportes",ACL Cornhole TV
+https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
+#WiiTV-MAX:2851200
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RoqueDJ/iptv-svg/main/1792421696158.png" group-title="Deportes",American Ninja Warrior
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
 #WiiTV-MAX:1354936
 #EXTINF:-1 tvg-id="AyMSports.mx" tvg-logo="https://i.imgur.com/yu3Bpbd.png" group-title="Deportes",AYM Sports
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=5106
+#WiiTV-MAX:3000800
+#EXTINF:-1 tvg-logo="https://canvas-lb.tubitv.com/opts/MPS2aN2-BeVSwg==/2af69a6e-29ec-4543-842a-50650368d973/CHgQeDoFMS4xLjlAAQ==" group-title="Deportes",Azteca Deportes Network 3 HD
+https://b.tubi1.apollo.adrise.io/live/azteca-deportes-network-98sbso.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/resized_images/bbctgsf/resized_8fec4633ca11a543f8c8b99a5400dcd3cec5030f83bc0ad3f009f82d46f995a5_bbcstopgears002ep004epid53879snapshotepisodelangnonenxrsn5oa9vjpg_400_225.png" group-title="Deportes",BBC Top Gear
+https://amg00793-bbcstudios-amg00793c4-lg-us-2527.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbctopgear8min-lgus/playlist.m3u8
+#WiiTV-MAX:2199524
+#EXTINF:-1 tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="Deportes",beIN SPORTS XTRA
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
 #WiiTV-MAX:1249336
 #EXTINF:-1 tvg-id="beINSPORTSXTRAenEspanol.us" tvg-logo="https://i.imgur.com/V562tpO.png" group-title="Deportes",beIN SPORTS XTRA en Español
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
+#WiiTV-MAX:1596000
+#EXTINF:-1 tvg-logo="https://i.imgur.com/1l3t5jd.png" group-title="Deportes",BEK Sports West
+https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8
 #WiiTV-MAX:1511427
 #EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790182833200/6a8e1eb7f5d6_640_360.png" group-title="Deportes",Bicolor+
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8
@@ -20,56 +43,386 @@ https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_720p/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194132371/1e57475a9a6b_640_360.png" group-title="Deportes",Bicolor+ Premium 2
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8
+#WiiTV-MAX:2200000
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BZijfKh.png" group-title="Deportes",Billiard TV
+https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8
+#WiiTV-MAX:2200000
+#EXTINF:-1 tvg-logo="http://img.platform.wurl.dev/channel/2195/lg/c55840/LG-768x432_v2.png" group-title="Deportes",Bowling TV
+https://wurltripleb.global.transmit.live/hls/695eb4986d2aa32b698bbf81/v1/eleven_bowlingtv_1/lg_us/latest/main/hls/bowl.m3u8
+#WiiTV-MAX:2081040
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/resized_images/AMG00658C11ENG/resized_828c56afba710d6a0e7767ae6a4e5d3124760539e84a3cfc3abec13e6499b326_586525c6236a5b55b5c0e938b0de74859240b66916x9png_400_225.png" group-title="Deportes",Canela.TV Deportes
+https://amg00658-amg00658c11-lg-us-7531.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-deportesus-lgus/playlist.m3u8
+#WiiTV-MAX:2372800
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4600005ST_20260421T141742SQUARE.png" group-title="Deportes",CG MMA En Español
+https://pb-1wwo1f1fafp72.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-1wwo1f1fafp72/zuvPJYoOOdEMDNF2j2mvmg.u11pIHHxg4zn_J5_7NMwCvbxoAihWCJsSeWRKxhEKeoFgynWSWKVB3Jj4tTtIZWWQ272IxV1AVA7236Re_eo71eLBAnnv995vJFbZyuYPqzfE2ZlogsREQAyD12lJ_hIe5q8XoCVuB_N9PsQoRC8ZnvXlinL9_n36omWaAp4VD80AO1xTq9WXHFFvT0__3yBgz86cJg3ih5hjJHM2wsDWw/manifest.m3u8
 #EXTINF:-1 tvg-id="ClaroSports.mx" tvg-logo="https://i.imgur.com/n0kd17r.png" group-title="Deportes",Claro Sports (inestable)
 http://45.171.64.30:6060/play/a00w/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/kXRFKVGz/unnamed.png" group-title="Deportes",Claro Sports 2 HD (México)
+http://181.119.177.253:8000/play/a00u/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ZeUgLCa.png" group-title="Deportes",Colimdo TV
 https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8
+#WiiTV-MAX:2372800
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4600006R8_20260421T143045SQUARE.png" group-title="Deportes",Combate Global MMA
+https://pb-06rg8mwf6ydr0.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-06rg8mwf6ydr0/server/distrib/QDLoJT9yeWXS4WJP6/zuvPJYoOOdEMDNF2j2mvmg.u11pIHHxg4zn_J5_7NMwCvbxoAihWCJsSeWRKxhEKeoFgynWSWKVB3Jj4tTtIZWWcoaFPXDCjGvkNCD5r3qc8iuea_TCCOedUj2PegrO6kozyyjPsrlkz2DJ_dCfvxqdTxvlzkjhMHtTFaBoYlyZQf7MVggFEv4XSUNSJIBMujHhn5guG50Cdd9mIqIzFjbAxl4RiWCqeweKVNSQFxI-PA/manifest.m3u8
 #WiiTV-MAX:1126188
 #EXTINF:-1 tvg-name="CombaTV" tvg-logo="https://i.ibb.co/B5x7Vq43/Combatv.png" group-title="Deportes",CombaTV
 https://aym-cbtv.otteravision.com/aym/cbtv/cbtv.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-logo="" group-title="Deportes",Cowboy+ Sports
+https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8
+#WiiTV-MAX:2400000
+#EXTINF:-1 tvg-logo="https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2025/07/25/836eddae-4329-4542-ad17-dcd37e9d951a/Cricket-Gold-1920x1080_noBG.png" group-title="Deportes",Cricket Gold
+https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
 #EXTINF:-1 tvg-name="CRTV" group-title="Deportes",CRTV
 https://stmv2.voxtvhd.com.br/crtvchile/crtvchile/playlist.m3u8
+#WiiTV-MAX:2560800
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2200003ZN_20240910T003743SQUARE.png" group-title="Deportes",Curiosity Motores
+https://pb-c3ehp3ju3rwow.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-c3ehp3ju3rwow/CuriosityMotores.m3u8
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-logo="" group-title="Deportes",CW Presents WWE NXT
+https://amg00347-amg00347c2-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00347-amg00347c2-amgplt0022/playlist.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/resized_images/DZNRS/resized_4459773c8d59ff96a20597c0a81cf9b5f36feb8d5872f086ca1b6db1d3d191e2_dfapm0603007jpeg_400_225.png" group-title="Deportes",DAZN Ringside
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00451-dazn-daznringside-lgus/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Y1t8xkL.png" group-title="Deportes",Deportes TVC SD
+http://190.61.101.11:7050/play/a06t/index.m3u8?hls
 #WiiTV-MAX:467643
 #EXTINF:-1 tvg-name="Deportes13" tvg-logo="https://i.imgur.com/GRpxoPf.png" group-title="Deportes",Deportes13
 https://origin.dpsgo.com/ssai/event/uFiYkh4CQPCPgbs7WPKhXw/master.m3u8
+#WiiTV-MAX:2199524
+#EXTINF:-1 tvg-logo="" group-title="Deportes",Discovery Turbo TV
+https://amg00136-wbd-amg00136c57-vizio-us-8927.playouts.now.amagi.tv/playlist/amg00136-warnerbrothersdiscovery-motortrendfasttv-vizious/playlist.m3u8
+#WiiTV-MAX:1821204
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/resized_images/DPWTG/resized_238363a53f9106468465135e507a8a6cef9da460509b860ab3e4c4c4dbcabbf2_genpng_400_225.png" group-title="Deportes",DP World Tour
+https://amg12058-c15studio-amg12058c6-lg-us-5876.playouts.now.amagi.tv/playlist/amg12058-c15medianetworkslimitedfast-dpworldtourgolf-lgus/playlist.m3u8
+#WiiTV-MAX:2280960
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SFYhgrt.png" group-title="Deportes",DraftKings Network
+https://na.linear.zype.com/e0bd0e23-a958-4e43-8164-4f2fef8876a8/fd3614bd-90bf-4530-a277-65ae3a1720c8-zype/live.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="Deportes",DSports 2
+http://45.188.229.33:8000/play/a1ix/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/d2ZVpVo.png" group-title="Deportes",DSports Uruguay Premium
+http://186.33.57.100:8000/play/a2o3/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Deportes",Entel Gol+
 http://186.33.57.100:8000/play/a2il/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes",ESPN (Brazil) HD
+https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd_c.png" group-title="Deportes",ESPN (United States) HD
+http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Deportes",ESPN 2 (US)
+http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 #WiiTV-MAX:2911000
 #EXTINF:-1 tvg-id="ESPN2LatinAmerica.us" tvg-name="ESPN 2 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="Deportes",ESPN 2 HD
 http://190.61.101.11:7050/play/a05c/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-title="Deportes",ESPN 3 Brasil
+https://streaming.sattvgo.com.br/ESPN3_HD/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="Deportes",ESPN 4 HD
+https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes",ESPN 6 HD
+http://45.130.161.15:8000/play/a02z/index.m3u8
+#WiiTV-MAX:3000140
+#EXTINF:-1 tvg-logo="https://d31l2nn7dlh4li.cloudfront.net/amg00497/resized_images/resized_3444ee6990f2ad0992592e8d7aac7793d680529866ab71c3775a432014080cfe_959d6dc56e1344c3bacfb5650d9e9e0epng_400_225.png" group-title="Deportes",ESPN 8: The Ocho
+https://amg00497-amg00497c24-amgplt0023.playout.now3.amagi.tv/playlist/amg00497-amg00497c24-amgplt0023/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HiBrysh.png" group-title="Deportes",ESPNU HD
+http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
+#WiiTV-MAX:1157520
+#EXTINF:-1 tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/b1bd7823-b714-4dca-8357-84eb361d2d4e.png" group-title="Deportes",Eurovision Sport
+https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8?ads_amagi_channel_id=1121&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB17&ads_content_genre=sports&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=eurovision-sport_uk&ads_rtv_content_id=7783&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=9cc1fbaf-1cc1-40d3-a5d6-87c6d768056b&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
+#WiiTV-MAX:1821204
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/resized_images/FRLA1/resized_d768195d331882e9fd9bff4a486e7c7a0ce7d6a77e6dee319296a43b0970c1bb_1000003967landscapewebjpg_400_225.png" group-title="Deportes",F1 Channel
+https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist/amg12058-c15medianetworkslimitedfast-formula1tv-lgus/playlist.m3u8
+#WiiTV-MAX:2035016
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Deportes",FIFA+ English
+https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8
 #WiiTV-MAX:2035016
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Deportes",FIFA+ Hispanic America
 https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
 #WiiTV-MAX:2035016
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Deportes",FIFA+ Spain
 https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0ZJRkFQbHVzU3BhbmlzaF9ITFM/playlist.m3u8
+#WiiTV-MAX:2035016
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Deportes",FIFA+ United States
+https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
+#WiiTV-MAX:3046884
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB3800009F0_20251028T010335SQUARE.png" group-title="Deportes",FIFA+ Women
+https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8
+#WiiTV-MAX:2400000
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ESV6qgH.png" group-title="Deportes",FITE 24/7
+https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/flohockey-white.png" group-title="Deportes",FloHockey
+https://amg02278-amg02278c2-flosports-worldwide-9916.playouts.now.amagi.tv/playlist.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-logo="https://d31l2nn7dlh4li.cloudfront.net/amg02278/resized_images/resized_80c9ff49eccd21320fe5201a8f256b7745bc5391ba682209ca8fe790faf6b386_hockeyheronet2jpg_400_225.png" group-title="Deportes",FloHockey 24/7
+https://amg02278-amg02278c6-amgplt0023.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg02278-amg02278c6-amgplt0023/playlist.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/floracing-white.png" group-title="Deportes",FloRacing
+https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-logo="" group-title="Deportes",FloRacing 24/7
+https://amg02278-amg02278c1-distrotv-us-7534.playouts.now.amagi.tv/playlist/amg02278-flosports-floracing24x7-distrotvus/playlist.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-logo="https://d31l2nn7dlh4li.cloudfront.net/amg02278/resized_images/resized_eb8d3e04c32b574f51fe87eb3fabfdf04e99bb96236d4ffdd1ac8fdb6fc10c41_soccerhero26png_400_225.png" group-title="Deportes",FloSports Channel
+https://amg02278-amg02278c7-amgplt0023.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg02278-amg02278c7-amgplt0023/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="Deportes",FOX Sports
+http://177.53.153.207:8000/play/a008/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/O9BapV9.png" group-title="Deportes",Fox Sports 1
+http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oG7HzEf.png" group-title="Deportes",FOX Sports 2
+http://177.53.153.207:8000/play/a006/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Fox_sports_3_logo.svg/960px-Fox_sports_3_logo.svg.png" group-title="Deportes",FOX Sports 3
+http://181.115.239.66:8000/play/a012/index.m3u8
+#WiiTV-MAX:3000000
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yvUjOI3.png" group-title="Deportes",FTF Sports
+https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8
+#WiiTV-MAX:2411116
+#EXTINF:-1 tvg-logo="http://img.platform.wurl.dev/channel/1358/lg/2b0c5b/LG-400x225_v2.png" group-title="Deportes",Fubo Sports
+https://wurlfubo.global.transmit.live/hls/67f42332d3dd98936978f581/v1/fubotv_fubo_sports_network_1/lg_us/latest/main/hls/playlist.m3u8
+#WiiTV-MAX:2819820
+#EXTINF:-1 tvg-logo="https://i.imgur.com/qFNRJLb.png" group-title="Deportes",Fubo Sports Network
+https://dnf08l6u6uxnz.cloudfront.net/master.m3u8
+#WiiTV-MAX:2886400
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qSQMWcF/fuel-tv-mx.png" group-title="Deportes",FUEL TV
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvuses-lgmx/playlist.m3u8
+#WiiTV-MAX:2657600
+#EXTINF:-1 tvg-logo="" group-title="Deportes",Fuel TV MX
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvusmexico-tcl/playlist.m3u8
+#WiiTV-MAX:1530000
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/futsalmafer.tv/picture?width=200&height=200" group-title="Deportes",Futsalmafer.tv
+https://play.agenciastreaming.com:8081/futsalmafertv/index.m3u8
 #WiiTV-MAX:1452000
 #EXTINF:-1 tvg-id="FUTV.cr" tvg-name="FUTV" tvg-logo="https://i.imgur.com/f8BkLql.png" group-title="Deportes",FUTV
 http://190.61.101.11:7050/play/a05o/index.m3u8?hls
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-logo="" group-title="Deportes",Game & Fish TV
+https://amg00436-osg-amg00436c7-vizio-us-8353.playouts.now.amagi.tv/playlist/amg00436-ksemotvholdingsfast-gameandfishtv-vizious/playlist.m3u8
+#WiiTV-MAX:2499200
+#EXTINF:-1 tvg-logo="http://img.platform.wurl.dev/channel/2387/lg/870ac1/LG-768x432_v1.png" group-title="Deportes",German Soccer Network
+https://wurlcineverse.global.transmit.live/hls/6aba96b79afc09639fc3a719/v1/cinedigm_entertainment_corp_germansoccerleague_1/lg_us/latest/main/hls/dfbtv.m3u8
+#WiiTV-MAX:3046884
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/xd5ZksTZ/glory-kickboxing-es.png" group-title="Deportes",Glory Kickboxing
+https://9baf5bf3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZXNfR2xvcnlLaWNrYm94aW5nX0hMUw/playlist.m3u8
+#WiiTV-MAX:2035016
+#EXTINF:-1 tvg-logo="https://i.imgur.com/tS7Ub7i.png" group-title="Deportes",Glory Kickboxing Poland
+https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/TY6sx5W.png" group-title="Deportes",HBCU-GO Sports
+https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
+#WiiTV-MAX:2199524
+#EXTINF:-1 tvg-logo="" group-title="Deportes",HBO Boxing
+https://amg00136-amg00136c41-amgplt0022.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg00136-amg00136c41-amgplt0022/playlist.m3u8
+#WiiTV-MAX:1200000
+#EXTINF:-1 tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork-negative/9863bd8c-3eec-475f-a4de-ff079eb1f771.png" group-title="Deportes",INTER 24/7
+https://amg27604-amg27604c1-amgplt0165.playout.now3.amagi.tv/playlist/amg27604-amg27604c1-amgplt0165/playlist.m3u8?ads_amagi_channel_id=1044&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB17&ads_content_genre=sports&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=inter-24-7-eng_uk&ads_rtv_content_id=7046&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=5a65553e-893a-47ff-b351-e51f6f1a6c4a&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
+#WiiTV-MAX:2428800
+#EXTINF:-1 tvg-logo="https://i.imgur.com/a40chFI.png" group-title="Deportes",InTrouble
+https://amg00861-amg00861c6-stirr-us-8229.playouts.now.amagi.tv/playlist.m3u8
 #WiiTV-MAX:1240562
 #EXTINF:-1 tvg-id="ITVDeportes.mx" tvg-logo="https://iili.io/J1kV1Bn.png" group-title="Deportes",ITV Deportes
 https://thm-it-roku.otteravision.com/thm/it/it.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m_xSJFydxZ9QBU-85OuchjmzS0Bo0_Tukmk7to8hBfyl8=s512-c-k-c0x00ffffff-no-rj" group-title="Deportes",Lacrosse TV
+https://a-cdn.klowdtv.com/live2/lsn_720p/playlist.m3u8
 #WiiTV-MAX:411840
 #EXTINF:-1 tvg-name="Lucha Plus" tvg-logo="https://i.ibb.co/HD1vwSR2/aab84e3a60f3c340d20f688f4d796069.png" group-title="Deportes",Lucha Plus
 https://amg17334-amg17334c1-plex-us-6729.playouts.now.amagi.tv/playlist/amg17334-luchalibrefast-luchalibre-plexus/playlist.m3u8
+#WiiTV-MAX:3046884
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700007B1_20261208T061004SQUARE.png" group-title="Deportes",Manchester City
+https://6cdac979.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1lc19NYW5DaXR5MjQ3X0hMUw/playlist.m3u8
+#WiiTV-MAX:3075600
+#EXTINF:-1 tvg-logo="" group-title="Deportes",MeatEater
+https://linear-934.frequency.stream/dist/vizio/934/hls/master/playlist.m3u8
+#WiiTV-MAX:3075600
+#EXTINF:-1 tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=225&url=https://images.frequency.com/video/1bg0ij7df4nrx1l29z1j595ti/w1280_h720/1bg0ij7df4nrx1l29z1j595ti.jpg" group-title="Deportes",MLB
+https://linear-847.frequency.stream/dist/lg-us/847/hls/master/playlist.m3u8
+#WiiTV-MAX:2128000
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QhdxNsB.png" group-title="Deportes",MMA-TV.com
+https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
+#WiiTV-MAX:2035016
+#EXTINF:-1 tvg-logo="http://img.platform.wurl.dev/channel/1693/lg/b8ed98/LG-960x540_v1.png" group-title="Deportes",Monster Jam
+https://wurlspacemob.global.transmit.live/hls/6866cf7dd9fb5876ff1673c8/v1/answermedia_monsterjam_1/lg_us/latest/main/hls/playlist.m3u8
 #WiiTV-MAX:564000
 #EXTINF:-1 tvg-name="Monterrico TV" tvg-logo="https://i.imgur.com/SuVO9T7.png" group-title="Deportes",Monterrico TV
 https://www.opencaster.com/resources/hls_stream/hipodromojcp2.m3u8
+#WiiTV-MAX:2560800
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3500007C4_20260421T143306SQUARE.png" group-title="Deportes",MotoGP Channel
+https://pb-4b4a04z5s3yyo.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-4b4a04z5s3yyo/MotoGP.m3u8
 #WiiTV-MAX:1091200
 #EXTINF:-1 tvg-name="Motorvision TV" tvg-logo="https://i.postimg.cc/PNnH6pjK/Diseno-sin-titulo(13).png" group-title="Deportes",Motorvision TV
 https://d23obwy8cjdxix.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-w27b5ewgr6d28/mv_es.m3u8
+#WiiTV-MAX:2657019
+#EXTINF:-1 tvg-logo="" group-title="Deportes",MTRSPT1
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02873-kravemedia-mtrspt1-lges/playlist.m3u8
+#WiiTV-MAX:2187900
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES30000091V_20241022T050555SQUARE.png" group-title="Deportes",MyPadel TV
+https://pb-enmri2g3o8ywb.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-enmri2g3o8ywb/master.m3u8
+#WiiTV-MAX:2616415
+#EXTINF:-1 tvg-logo="" group-title="Deportes",N Sports
+https://cdn4.skygo.mn/live/disk1/ONTV/HLSv3-FTA/ONTV.m3u8
+#WiiTV-MAX:1513283
+#EXTINF:-1 tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/ca0d2254-81fc-4dc1-996c-4c9c228d7ec9.png" group-title="Deportes",NASCAR
+https://amg26268-amg26268c35-amgplt0018.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg26268-amg26268c35-amgplt0018/playlist.m3u8?ads_amagi_channel_id=1123&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB17&ads_content_genre=sports&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=nascar_uk&ads_rtv_content_id=7782&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=990c56f4-a54e-4e3b-a7df-36d8b8b212ab&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
+#WiiTV-MAX:2851200
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EzNf2Yx.png" group-title="Deportes",NBC Sports NOW
+https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
+#WiiTV-MAX:2657019
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/resized_images/NHLPCR/resized_2483f61944cd7e4b4c4c38a519721beeceaf4533e0883adda13a7aeaedf4ac88_stadiumseries2025jpg_400_225.png" group-title="Deportes",NHL
+https://amg01874-nhl-amg01874c1-lg-us-5458.playouts.now.amagi.tv/playlist/amg01874-nhlinteractivecyberenterprisesllcfast-nhl-lgus/playlist.m3u8
+#WiiTV-MAX:2657019
+#EXTINF:-1 tvg-logo="https://i.imgur.com/UNZ8bef.png" group-title="Deportes",NHL Network
+https://nhl-firetv.amagi.tv/playlist.m3u8
+#WiiTV-MAX:2041600
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jZgcm4k.png" group-title="Deportes",NHRA TV
+https://d265y4sk8257lt.cloudfront.net/nh.m3u8
+#WiiTV-MAX:3072000
+#EXTINF:-1 tvg-logo="" group-title="Deportes",Outdoor Action TV
+https://careco-outdoor-action-1-us.tcl.wurl.tv/playlist.m3u8
+#WiiTV-MAX:2560800
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3504707A_20250325T014938SQUARE.png" group-title="Deportes",Outside TV
+https://pb-0q99iw3l0i6ha.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-0q99iw3l0i6ha/Outside.m3u8
 #WiiTV-MAX:1902011
 #EXTINF:-1 tvg-name="Ovacion TV" tvg-logo="https://i.imgur.com/7Xndgxk.png" group-title="Deportes",Ovacion TV
 http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-logo="https://i.imgur.com/736QREy.png" group-title="Deportes",Pac-12 Insider
+https://pac12-firetv.amagi.tv/playlist.m3u8
+#WiiTV-MAX:3079207
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB4700003NV_20260622T064044SQUARE.png" group-title="Deportes",Padel Time TV
+https://amg01715-amg01715c1-amgplt0002.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01715-amg01715c1-amgplt0002/playlist.m3u8
+#WiiTV-MAX:2598996
+#EXTINF:-1 tvg-logo="" group-title="Deportes",PBR Ride Pass
+https://amg17573-pbr-amg17573c1-vizio-us-6909.playouts.now.amagi.tv/playlist/amg17573-professionalbullriders-professionalbullriders-vizious/playlist.m3u8
+#WiiTV-MAX:2035016
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/zXNPjZb2/pfl-mma-es.png" group-title="Deportes",PFL MMA
+https://32528224.wurl.com/TEctZXNfUEZMTU1BX0hMUw/playlist.m3u8
+#WiiTV-MAX:3193687
+#EXTINF:-1 tvg-logo="https://i.imgur.com/J0TY9dG.png" group-title="Deportes",PGA Tour
+https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8
+#WiiTV-MAX:2628000
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pickleball_Now.png" group-title="Deportes",Pickleball Now
+https://distro-timesgroup.vgcdn.net/vglive-sk-843549/playlist.m3u8
+#WiiTV-MAX:2657019
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/resized_images/PKBALL/resized_0a3a0fad61a4f8827fb56a52eb0458f6ea693091caa20a203ec1dd2c3d9b9995_mlpchampionshipseries16x9jpg_400_225.png" group-title="Deportes",Pickleball TV
+https://amg01444-amg01444c3-lg-us-3412.playouts.now.amagi.tv/playlist/amg01444-tennischannelfast-pickleball-lgus/playlist.m3u8
+#WiiTV-MAX:1478083
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BURPHzI.png" group-title="Deportes",Premier Sports
+https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8
+#WiiTV-MAX:1478083
+#EXTINF:-1 tvg-logo="https://i.imgur.com/UQeXWd2.png" group-title="Deportes",Premier Sports 2
+https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8
+#WiiTV-MAX:3075600
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD17000025J_20240520T220137SQUARE.png" group-title="Deportes",Pursuit UP
+https://pb-c7zxdnjx1pgsi.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-c7zxdnjx1pgsi/playlist.m3u8
+#WiiTV-MAX:2657019
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mrw1gJPG/racer-og-cover.png" group-title="Deportes",Racer International
+https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8
+#WiiTV-MAX:2657019
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/74/Racer_Network.jpg" group-title="Deportes",Racer Network
+https://amg00378-mavtv-amg00378c2-samsung-au-1790.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-samsungau/playlist.m3u8
+#WiiTV-MAX:2621819
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/resized_images/MAVTV/resized_04db204950413f40c75f93ac86c9dcb696ea6cf19c3852c923e0f9194e968101_racerselect768x432jpg_400_225.png" group-title="Deportes",RACER Select
+https://amg00378-mavtv-amg00378c4-lg-us-1984.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-mavtvselectdomestic-lgus/playlist.m3u8
+#WiiTV-MAX:2632960
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB4200009EC_20260421T125755SQUARE.png" group-title="Deportes",Racing TV Play
+https://dtegukwwgkrw6.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-18dlzaseeipbw/index.m3u8
+#WiiTV-MAX:3193687
+#EXTINF:-1 tvg-logo="https://i.ibb.co/svf7FZ4C/RFTV.png" group-title="Deportes",Rally TV FAST
+https://d6a3f626.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1JhbGx5VFZGQVNUUGx1c19ITFM/playlist.m3u8
+#WiiTV-MAX:3194400
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Deportes",Red Bull TV US
+https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/644/lgtv/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/u8zXUOg.png" group-title="Deportes",Right Now TV
+https://a-cdn.klowdtv.com/live2/rightnowtv_720p/playlist.m3u8
+#WiiTV-MAX:2374816
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4300004JP_20260120T031337SQUARE.png" group-title="Deportes",Rugby Challenge
+https://d2gvfv3nq3rk1e.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-w3in2b1kncy11/master.m3u8
+#WiiTV-MAX:3072000
+#EXTINF:-1 tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/7664e956-465a-41ef-ad3f-f776ae188996.png" group-title="Deportes",RugbyPass TV
+https://e659b882.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1J1Z2J5UGFzc1RWX0hMUw/playlist.m3u8
+#WiiTV-MAX:1926804
+#EXTINF:-1 tvg-logo="https://i.ibb.co/YTBsnpVv/SFT-Combat.png" group-title="Deportes",SFT Combat (BR)
+https://hrm-sftc.otteravision.com/hrm/sftc/sftc.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Hf0EiaW.png" group-title="Deportes",Sky Racing 1
+https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Sky_Sport_1_DE_Logo_2020.svg/960px-Sky_Sport_1_DE_Logo_2020.svg.png" group-title="Deportes",Sky Sports LaLiga
+http://181.119.177.253:8000/play/a0dz/index.m3u8
+#WiiTV-MAX:3075600
+#EXTINF:-1 tvg-logo="" group-title="Deportes",Speedvision
+https://linear-1683.frequency.stream/dist/vizio/1683/hls/master/playlist.m3u8
+#WiiTV-MAX:2657600
+#EXTINF:-1 tvg-logo="https://i.imgur.com/hu56Ya5.png" group-title="Deportes",Sportitalia Plus
+https://sportsitalia-samsungitaly.amagi.tv/playlist.m3u8
+#WiiTV-MAX:1200000
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Vxnwrjm.png" group-title="Deportes",Sports First TV
+https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
+#WiiTV-MAX:1636324
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ulGKX30.png" group-title="Deportes",SportsGrid
+https://sportsgrid-tribal.amagi.tv/playlist.m3u8
+#WiiTV-MAX:2459784
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SnZOiER.png" group-title="Deportes",Stadium
+https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadium_gracenote/vizio_us/latest/main/hls/playlist.m3u8
+#WiiTV-MAX:2048000
+#EXTINF:-1 tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/30ccc088-dca7-4458-ad5a-328fef06e1ca-width200-quality90.png" group-title="Deportes",Strongman Champions League
+https://rightsboosterltd-scl-1-us.xumo.wurl.tv/playlist.m3u8
+#WiiTV-MAX:3072000
+#EXTINF:-1 tvg-logo="" group-title="Deportes",Strongman Champions League US alt
+https://rightsboosterltd-scl-1-us.tcltvplus.wurl.tv/playlist.m3u8
+#WiiTV-MAX:2048000
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bVQBF6R.png" group-title="Deportes",Strongman UK
+https://rightsboosterltd-scl-1-eu.rakuten.wurl.tv/playlist.m3u8
+#WiiTV-MAX:2187900
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3400002PY_20250121T012834SQUARE.png" group-title="Deportes",Surf Channel
+https://d1kc52fp8qfeen.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-wmhtkwzj8awuy/master.m3u8
+#WiiTV-MAX:2560800
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB10000058A_20250826T234505SQUARE.png" group-title="Deportes",SURFER TV
+https://pb-v2qw0sloh41nv.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-v2qw0sloh41nv/FACB/Amagi/Fuel_TV/Surfer_TV_US/Surfer_TV.m3u8
+#WiiTV-MAX:1363709
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eFZh7aG.png" group-title="Deportes",Swerve Combat
+https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GT0Yi2T.png" group-title="Deportes",Swerve Sports
+https://a-cdn.klowdtv.com/live3/swervewomenssports_720p/playlist.m3u8
+#WiiTV-MAX:2598996
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/resized_images/TNCUS/resized_6302953fefd65aa8cfe1b518b63415ef0f299b377be1efff17befa2ea62c9035_16x9wtaadelaideont2jpg_400_225.png" group-title="Deportes",T2
+https://amg01444-tennischannel-amg01444c2-lg-us-959.playouts.now.amagi.tv/playlist/amg01444-tennischannelfast-tennischannelus-lgus/playlist.m3u8
+#WiiTV-MAX:2300392
+#EXTINF:-1 tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/80830080-5696-4a4f-ab6a-36dd4143f1d8.png" group-title="Deportes",talkSPORT
+https://85b7cbd2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1RhbGtTcG9ydFRWR2VuZXJpY0VQR19ITFM/master.m3u8
+#WiiTV-MAX:1478400
+#EXTINF:-1 tvg-logo="https://i.imgur.com/4GmuJMD.png" group-title="Deportes",TAP Sports
+https://amg19223-amg19223c2-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c2-amgplt0351/playlist.m3u8
 #WiiTV-MAX:518100
 #EXTINF:-1 tvg-name="Telemundo Deportes Ahora" tvg-logo="https://i.postimg.cc/vHXxNfTY/telemundo-deportes-ahora-horizontal-33e33301.png" group-title="Deportes",Telemundo Deportes Ahora
 https://d1rqgw5gocwo9i.cloudfront.net/10009/99951459/hls/master.m3u8?ads.xumo_channelId=99951459
 #WiiTV-MAX:385038
 #EXTINF:-1 tvg-id="TeletrakTV.cl" tvg-name="Teletrak TV" tvg-logo="https://i.imgur.com/NoJvlig.png" group-title="Deportes",Teletrak TV
 https://unlimited1-us.dps.live/sportinghd/sportinghd.smil/playlist.m3u8
+#WiiTV-MAX:1157520
+#EXTINF:-1 tvg-logo="https://i.ibb.co/yF8nfM9c/5-Tennis-Plus-Horizontal-Default-Art-3840x2160px-v4.png" group-title="Deportes",Tennis +
+https://amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv/playlist/amg01935-amg01935c1-amgplt0165/playlist.m3u8
+#WiiTV-MAX:2428800
+#EXTINF:-1 tvg-logo="https://i.imgur.com/tsljAnY.png" group-title="Deportes",Tennis Channel
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork-negative/96dab428-49a4-4f11-8209-6b3a52918b50.png" group-title="Deportes",Tennis TV
+https://amg01470-amg01470c1-rakuten-gb-11170.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01470-atpmediaoperationsltdfast-tennistvclassics-rakutengb/playlist.m3u8?ads_amagi_channel_id=1093&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB17&ads_content_genre=sports&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=7&ads_rtv_channel_name=tennis-tv_uk&ads_rtv_content_id=7409&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=5cc462a9-d4ef-460f-8c41-8e6a84558d6e&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
 #WiiTV-MAX:1135000
 #EXTINF:-1 tvg-name="Tigo Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" group-title="Deportes",Tigo Sports
 http://168.196.127.137:6001/play/a0b0/index.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-logo="" group-title="Deportes",TNA Wrestling Channel
+https://amg00966-amg00966c1-distrotv-us-7706.playouts.now.amagi.tv/playlist/amg00966-anthem-tnawrestling-distrotvus/playlist.m3u8
+#WiiTV-MAX:2199524
+#EXTINF:-1 tvg-logo="" group-title="Deportes",Top Rank Classics
+https://amg02359-amg02359c1-vizio-us-9209.playouts.now.amagi.tv/playlist/amg02359-toprankfast-toprank-vizious/playlist.m3u8
+#WiiTV-MAX:3046884
+#EXTINF:-1 tvg-logo="http://img.platform.wurl.dev/channel/1052/lg/bfedd1/LG-400x225_v2.png" group-title="Deportes",Torque
+https://aenetworks.global.transmit.live/hls/68b7814f793640e982cd6718/v1/aenetworks_torque_1/lg_us/latest/main/hls/playlist.m3u8
+#WiiTV-MAX:2728000
+#EXTINF:-1 tvg-logo="https://i.imgur.com/FabFP5A.png" group-title="Deportes",Trace Sport Stars
+https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
+#WiiTV-MAX:2728000
+#EXTINF:-1 tvg-logo="" group-title="Deportes",Trace Sports Stars
+https://trace-sportstars-tcl.amagi.tv/playlist.m3u8
+#WiiTV-MAX:2631200
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png" group-title="Deportes",TSN The Ocho
+https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
 #WiiTV-MAX:400000
 #EXTINF:-1 tvg-name="Turf Móvil" tvg-logo="https://i.imgur.com/TwIe4lK.png" group-title="Deportes",Turf Móvil
 https://tvturf4.janus.cl/playlist/stream.m3u8
@@ -79,12 +432,69 @@ https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/b08022c8-994e-468
 #WiiTV-MAX:1744161
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Deportes",TyC Sports
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
+#WiiTV-MAX:2340800
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1000012ML_20260528T041831SQUARE.png" group-title="Deportes",UEFA Champions League
+https://d3ljyuzcsv43as.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gy1wxucs6o7oa/master.m3u8
+#WiiTV-MAX:3194397
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jkxk9Bxr/ufc-PNG64.png" group-title="Deportes",UFC
+https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-logo="https://i.imgur.com/LmkNt3v.png" group-title="Deportes",Unbeaten
+https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
+#WiiTV-MAX:2048000
+#EXTINF:-1 tvg-logo="" group-title="Deportes",United Fight Alliance
+https://brawlcall-unitedfightalliance-1-ca.tcl.wurl.tv/playlist.m3u8
 #WiiTV-MAX:1460800
 #EXTINF:-1 tvg-id="VinxTV.es" tvg-name="Vinx TV" group-title="Deportes",Vinx TV
 https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
+#WiiTV-MAX:3075600
+#EXTINF:-1 tvg-logo="" group-title="Deportes",ViX Deportes 24/7
+https://linear-357.frequency.stream/dist/vizio/357/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nlHDv90.png" group-title="Deportes",VTV Plus
+http://186.33.57.100:8000/play/a1st/index.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-logo="https://d31l2nn7dlh4li.cloudfront.net/amg16221/resized_images/resized_c207f3ce2e3f352eda05e9c736f89c12e0b1ca4d4de8ec234c1a2fe8ee1c4e37_f8fc6e5f39af4378b68a73f02c2227c7jpg_400_225.png" group-title="Deportes",WatchAEW
+https://amg16221-amg16221c1-amgplt0023.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg16221-amg16221c1-amgplt0023/playlist.m3u8
+#WiiTV-MAX:2657019
+#EXTINF:-1 tvg-logo="" group-title="Deportes",Waypoint TV
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00381-waypointcommuni-waypointtv-vizious/playlist.m3u8
+#WiiTV-MAX:2657600
+#EXTINF:-1 tvg-logo="" group-title="Deportes",Wedotv Sports
+https://amg00735-amg00735c7-tcl-us-3621.playouts.now.amagi.tv/playlist.m3u8
+#WiiTV-MAX:2393072
+#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="Deportes",Willow Sports
+https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="Deportes",Win Sports HD
+http://181.78.4.253:11003/play/a0av/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="Deportes",Win+ HD
+http://181.78.21.38:8000/play/a07r/index.m3u8
+#WiiTV-MAX:2657019
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rhIwUcQ.png" group-title="Deportes",Women's Sports Network
+https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network.m3u8
+#WiiTV-MAX:2048000
+#EXTINF:-1 tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/80af06f2-a12e-4406-bd13-b932fd69fffe-width200-quality90.png" group-title="Deportes",World Billiards
+https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BilliardsTV/playlist.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/73c3dae4-bbce-491e-a838-0482d0eb106f.png" group-title="Deportes",World of Freesports
+https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-mainstreammediafreesportsintl-rakuten/CDN/master.m3u8?ads_amagi_channel_id=837&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB17%2CIAB1&ads_content_genre=sports%2Coutdoors&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=12&ads_rtv_channel_name=world-of-free-sports-en_uk&ads_rtv_content_id=4372&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=13287eea-c39f-4156-a296-cd538842ae12&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
 #WiiTV-MAX:1020588
 #EXTINF:-1 tvg-id="WorldPokerTour.us" tvg-name="World Poker Tour" tvg-logo="https://i.postimg.cc/k4ww1kPk/world-poker-tour-es.png" group-title="Deportes",World Poker Tour
 https://amg00218-wptenterprisesi-wptespanol-samsungspain-9s2tf.amagi.tv/ts-eu-w1-n2/playlist/amg00218-wptenterprisesi-wptespanol-samsungspain/playlist.m3u8
+#WiiTV-MAX:3075600
+#EXTINF:-1 tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/c56d69ab-3db1-4e0f-ac5e-aa2283deb25a.png" group-title="Deportes",World Surf League 24/7
+https://eed754f7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1dvcmxkU3VyZkxlYWd1ZTI0N19ITFM/playlist.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork-negative/861f4e0d-b6e3-4315-bcda-5e27c5ca49d8.png" group-title="Deportes",Wrestling Legends TV
+https://amg00276-amg00276c29-rakuten-gb-9302.playouts.now.amagi.tv/playlist/amg00276-aetelevisionnetworksfast-wwesuperstarcentralsubfeed-rakutengb/playlist.m3u8?ads_amagi_channel_id=1039&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB17%2CIAB1&ads_content_genre=sports%2Centertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=15&ads_rtv_channel_name=wrestling-legends-tv_uk&ads_rtv_content_id=7064&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=1e88f968-565c-4cac-a3de-6929d3ffd2bf&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
+#WiiTV-MAX:2560800
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US700005ID_20260421T142358SQUARE.png" group-title="Deportes",WWE Superstar Central
+https://pb-p3naw7i0ry02m.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-p3naw7i0ry02m/playlist.m3u8
+#WiiTV-MAX:1315600
+#EXTINF:-1 tvg-logo="" group-title="Deportes",X Games TV
+https://linear-916.frequency.stream/dist/vizio/916/hls/master/playlist.m3u8
+#WiiTV-MAX:3046884
+#EXTINF:-1 tvg-logo="http://img.platform.wurl.dev/channel/590/lg/643d04/LG-400x225_v2.png" group-title="Deportes",Xtreme Outdoor Presented by HISTORY
+https://aenetworks.global.transmit.live/hls/68b77e2b2119c010f1166488/v1/aenetworks_skills_thrills_1/lg_us/latest/main/hls/playlist.m3u8
 # ---- México ----
 #EXTINF:-1 tvg-id="ADN40.mx" tvg-logo="https://i.imgur.com/Og17U9N.png" group-title="México",ADN 40
 https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
