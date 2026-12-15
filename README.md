@@ -55,16 +55,6 @@ Abre un issue o manda el archivo `live_log.txt` de `SD:/wiiTV/` junto con el nom
 
 Manda nombre, país y el enlace `.m3u8` si lo tienes. Para que funcione en WiiTV debe ser TV en vivo en **H.264 + AAC**, sin DRM, sin token de sesión y de unos **3 Mbps o menos**.
 
-## Compilar desde el código fuente
-
-Con Docker y devkitPro/WUT:
-
-```bash
-docker run --rm -v "${PWD}:/project" wiitv-build bash scripts/build.sh
-```
-
-El resultado es `build/wiitv.wuhb`, que va en `SD:/wiiu/apps/`.
-
 ---
 
 Hecho por César.
