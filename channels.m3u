@@ -2423,339 +2423,201 @@ https://8d4a17fe54c04f04bb010a8d291c7d41.mediatailor.us-east-1.amazonaws.com/v1/
 #EXTINF:-1 tvg-id="TNTNovelas.us" tvg-name="TNT Novelas HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Telenovelas",TNT Novelas HD
 http://186.148.175.138:8000/playlist.m3u8
 
-# ---- Nuevo ----
-#EXTINF:-1 tvg-name="4 Music" tvg-logo="" group-title="Nuevo",4 Music
+# ---- Música ----
+#EXTINF:-1 tvg-name="4 Music" tvg-logo="" group-title="Música",4 Music
 https://musichls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-name="A2i Music" tvg-logo="https://i.imgur.com/Fykhzxh.jpg" group-title="Nuevo",A2i Music
-https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8
-#EXTINF:-1 tvg-name="ACE Country Radio" tvg-logo="https://i.imgur.com/iPtuku6.png" group-title="Nuevo",ACE Country Radio
+#EXTINF:-1 tvg-name="ACE Country Radio" tvg-logo="https://i.imgur.com/iPtuku6.png" group-title="Música",ACE Country Radio
 https://2-fss-1.streamhoster.com/pl_122/206858-4412960-1/playlist.m3u8
-#EXTINF:-1 tvg-name="Air Connect TV" tvg-logo="https://airconnectradio.com/img/ac-grand-rouge.png" group-title="Nuevo",Air Connect TV
-https://tv.airconnectradio.com/live.m3u8
-#EXTINF:-1 tvg-name="Beats Radio" tvg-logo="https://i.imgur.com/zkNUO5p.png" group-title="Nuevo",Beats Radio
+#EXTINF:-1 tvg-name="Beats Radio" tvg-logo="https://i.imgur.com/zkNUO5p.png" group-title="Música",Beats Radio
 https://videostream.shockmedia.com.ar:19360/beatsradio/beatsradio.m3u8
-#EXTINF:-1 tvg-name="Buenisima Radio TV" tvg-logo="https://i.imgur.com/URKDlOZ.png" group-title="Nuevo",Buenisima Radio TV
+#EXTINF:-1 tvg-name="Buenisima Radio TV" tvg-logo="https://i.imgur.com/URKDlOZ.png" group-title="Música",Buenisima Radio TV
 https://canal.mediaserver.com.co/live/buenisimatv.m3u8
 #WiiTV-MAX:1821204
-#EXTINF:-1 tvg-name="California Music Channel" tvg-logo="https://i.imgur.com/FyNot5W.png" group-title="Nuevo",California Music Channel
+#EXTINF:-1 tvg-name="California Music Channel" tvg-logo="https://i.imgur.com/FyNot5W.png" group-title="Música",California Music Channel
 https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Chamame TV" tvg-logo="https://i.imgur.com/JigzJck.png" group-title="Nuevo",Chamame TV
+#EXTINF:-1 tvg-name="Chamame TV" tvg-logo="https://i.imgur.com/JigzJck.png" group-title="Música",Chamame TV
 https://srv4.zcast.com.br/chamametv/chamametv/playlist.m3u8
-#EXTINF:-1 tvg-name="Chocolate FM" tvg-logo="https://cdn.m3u.cl/logo/382_ChocolateFM.png" group-title="Nuevo",Chocolate FM
+#EXTINF:-1 tvg-name="Chocolate FM" tvg-logo="https://cdn.m3u.cl/logo/382_ChocolateFM.png" group-title="Música",Chocolate FM
 https://5eaccbab48461.streamlock.net:1936/8180/8180/playlist.m3u8
-#EXTINF:-1 tvg-name="CKNO-FM" tvg-logo="https://i.imgur.com/sF2g7KE.png" group-title="Nuevo",CKNO-FM
+#EXTINF:-1 tvg-name="CKNO-FM" tvg-logo="https://i.imgur.com/sF2g7KE.png" group-title="Música",CKNO-FM
 https://videostream.jpbgdigital.com/NOWTV.m3u8
 #WiiTV-MAX:1751200
-#EXTINF:-1 tvg-name="Concert Channel (Internacional)" tvg-logo="https://images.pluto.tv/channels/6868152657543d1f8be4ece3/featuredImage_1751652185795.jpg" group-title="Nuevo",Concert Channel (Internacional)
+#EXTINF:-1 tvg-name="Concert Channel (Internacional)" tvg-logo="https://images.pluto.tv/channels/6868152657543d1f8be4ece3/featuredImage_1751652185795.jpg" group-title="Música",Concert Channel (Internacional)
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992075
-#EXTINF:-1 tvg-name="Conecta TV" tvg-logo="https://i.imgur.com/qEk0QGa.png" group-title="Nuevo",Conecta TV
+#EXTINF:-1 tvg-name="Conecta TV" tvg-logo="https://i.imgur.com/qEk0QGa.png" group-title="Música",Conecta TV
 https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8
-#EXTINF:-1 tvg-name="Dance FM" tvg-logo="" group-title="Nuevo",Dance FM
+#EXTINF:-1 tvg-name="Dance FM" tvg-logo="" group-title="Música",Dance FM
 https://5eaccbab48461.streamlock.net:1936/dancefm_1/dancefm_1/playlist.m3u8
-#EXTINF:-1 tvg-name="El Sol Network TV" tvg-logo="https://i.imgur.com/TIH3zlP.png" group-title="Nuevo",El Sol Network TV
+#EXTINF:-1 tvg-name="El Sol Network TV" tvg-logo="https://i.imgur.com/TIH3zlP.png" group-title="Música",El Sol Network TV
 https://streamtv.wnetwork.app/elsolnetworktv.m3u8
-#WiiTV-MAX:2500000
-#EXTINF:-1 tvg-name="ELEVN" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR7000053L_20261208T061339SQUARE.png" group-title="Nuevo",ELEVN
+#WiiTV-MAX:1200000
+#EXTINF:-1 tvg-name="ELEVN" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR7000053L_20261208T061339SQUARE.png" group-title="Música",ELEVN
 https://amg30785-amg30785c1-amgplt0011.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg30785-amg30785c1-amgplt0011/playlist.m3u8
-#EXTINF:-1 tvg-name="EXATV SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/da/EXATV2009.jpg" group-title="Nuevo",EXATV SD
+#EXTINF:-1 tvg-name="EXATV SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/da/EXATV2009.jpg" group-title="Música",EXATV SD
 http://181.119.177.253:8000/play/a0ef/index.m3u8
-#EXTINF:-1 tvg-name="Farra Play" tvg-logo="https://i.imgur.com/bXWzstH.png" group-title="Nuevo",Farra Play
+#EXTINF:-1 tvg-name="Farra Play" tvg-logo="https://i.imgur.com/bXWzstH.png" group-title="Música",Farra Play
 https://stream.farra.com.py/live/farra_low.m3u8
-#EXTINF:-1 tvg-name="FM Plus TV" tvg-logo="https://i.imgur.com/1UokOyN.png" group-title="Nuevo",FM Plus TV
-https://v2.tustreaming.cl/fmplus/index.m3u8
-#EXTINF:-1 tvg-name="Folklore TV" tvg-logo="https://i.imgur.com/QdOGJes.png" group-title="Nuevo",Folklore TV
-https://play.folkloretv.pe/StreamSD/index.m3u8
-#EXTINF:-1 tvg-name="Genial TV" tvg-logo="https://i.imgur.com/uBC8e96.png" group-title="Nuevo",Genial TV
-https://v1.tustreaming.cl/genialtv/index.m3u8
-#EXTINF:-1 tvg-name="HEi Now" tvg-logo="https://i.imgur.com/oMHiGRN.png" group-title="Nuevo",HEi Now
-https://copacogen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion
-#EXTINF:-1 tvg-name="HTV" tvg-logo="https://i.imgur.com/NlKFNHS.png" group-title="Nuevo",HTV
+#EXTINF:-1 tvg-name="HTV" tvg-logo="https://i.imgur.com/NlKFNHS.png" group-title="Música",HTV
 http://45.171.64.30:6060/play/a012/index.m3u8
-#EXTINF:-1 tvg-name="Ivoire Channel" tvg-logo="https://i.imgur.com/gKbNqQv.png" group-title="Nuevo",Ivoire Channel
+#EXTINF:-1 tvg-name="Ivoire Channel" tvg-logo="https://i.imgur.com/gKbNqQv.png" group-title="Música",Ivoire Channel
 https://video1.getstreamhosting.com:1936/8244/8244/playlist.m3u8
-#EXTINF:-1 tvg-name="KandelaTV" tvg-logo="https://i.imgur.com/cCFxyIp.jpg" group-title="Nuevo",KandelaTV
+#EXTINF:-1 tvg-name="KandelaTV" tvg-logo="https://i.imgur.com/cCFxyIp.jpg" group-title="Música",KandelaTV
 https://streamtv.intervenhosting.net:3718/live/kandelamedioslive.m3u8
-#WiiTV-MAX:2085600
-#EXTINF:-1 tvg-name="La 100" tvg-logo="https://cloudfront-us-east-1.images.arcpublishing.com/radiomitre/CZJMM4BJVRFANO4VGMMYWSTEVE.png" group-title="Nuevo",La 100
-https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
-#WiiTV-MAX:2474672
-#EXTINF:-1 tvg-name="La Clave" tvg-logo="https://cdn.m3u.cl/logo/1270_La_Clave.png" group-title="Nuevo",La Clave
-https://unlimited1-cl-isp.dps.live/laclavetv/laclavetv.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="La Elegida Television" tvg-logo="https://i.imgur.com/zdrbjDc.png" group-title="Nuevo",La Elegida Television
+#EXTINF:-1 tvg-name="La Elegida Television" tvg-logo="https://i.imgur.com/zdrbjDc.png" group-title="Música",La Elegida Television
 https://stmv.gmpro.top/laelegidatv/laelegidatv/playlist.m3u8
-#EXTINF:-1 tvg-name="La Granja TV" tvg-logo="https://i.imgur.com/90luGab.png" group-title="Nuevo",La Granja TV
-https://oracle.streaminghd.cl/8126/8126/playlist.m3u8
-#EXTINF:-1 tvg-name="La Kalle (Colombia)" tvg-logo="https://www.tdtparatodos.tv/sites/default/files/la_kalle.png" group-title="Nuevo",La Kalle (Colombia)
+#EXTINF:-1 tvg-name="La Kalle (Colombia)" tvg-logo="https://www.tdtparatodos.tv/sites/default/files/la_kalle.png" group-title="Música",La Kalle (Colombia)
 https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8
-#EXTINF:-1 tvg-name="La Mega Mundial USA" tvg-logo="https://graph.facebook.com/lamegaworldwide/picture?width=200&height=200" group-title="Nuevo",La Mega Mundial USA
+#EXTINF:-1 tvg-name="La Mega Mundial USA" tvg-logo="https://graph.facebook.com/lamegaworldwide/picture?width=200&height=200" group-title="Música",La Mega Mundial USA
 https://server80.servistreaming.com:3477/stream/play.m3u8
-#EXTINF:-1 tvg-name="La Morada Radio TV" tvg-logo="https://i.imgur.com/E3wDEX5.png" group-title="Nuevo",La Morada Radio TV
-https://movil.ejeserver.com/live/lamoradatv.m3u8
-#EXTINF:-1 tvg-name="La-X" tvg-logo="https://i.imgur.com/i2GnQTq.png" group-title="Nuevo",La-X
+#EXTINF:-1 tvg-name="La-X" tvg-logo="https://i.imgur.com/i2GnQTq.png" group-title="Música",La-X
 https://stream.eleden.com/livelax/ngrp:livelax_all/playlist.m3u8
-#EXTINF:-1 tvg-name="LaPuraCrema Television" tvg-logo="https://i.imgur.com/EJf1eRt.png" group-title="Nuevo",LaPuraCrema Television
+#EXTINF:-1 tvg-name="LaPuraCrema Television" tvg-logo="https://i.imgur.com/EJf1eRt.png" group-title="Música",LaPuraCrema Television
 https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8
-#EXTINF:-1 tvg-name="LibelulaChile TV" tvg-logo="https://libelulachile.cl/logoTV.png" group-title="Nuevo",LibelulaChile TV
+#EXTINF:-1 tvg-name="LibelulaChile TV" tvg-logo="https://libelulachile.cl/logoTV.png" group-title="Música",LibelulaChile TV
 https://radio.libelulachile.cl:8443/memfs/cc535559-8b6e-4149-9e93-837d8aeeb91f.m3u8
-#EXTINF:-1 tvg-name="LiraTV" tvg-logo="https://i.imgur.com/hBswXYZ.png" group-title="Nuevo",LiraTV
-https://cloud2.streaminglivehd.com:1936/liratv/liratv/playlist.m3u8
 #WiiTV-MAX:2287683
-#EXTINF:-1 tvg-name="LIVExLIVE" tvg-logo="https://i.imgur.com/KFzEoed.png" group-title="Nuevo",LIVExLIVE
+#EXTINF:-1 tvg-name="LIVExLIVE" tvg-logo="https://i.imgur.com/KFzEoed.png" group-title="Música",LIVExLIVE
 https://livestream.liveone.com/lc1/p1.m3u8
-#EXTINF:-1 tvg-name="Lobo TV" tvg-logo="https://i.imgur.com/3fA50RJ.png" group-title="Nuevo",Lobo TV
-https://5ca3e84a76d30.streamlock.net/tvlobo/videotvlobo/playlist.m3u8
 #WiiTV-MAX:1192000
-#EXTINF:-1 tvg-name="M6 Music" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/68/M6music-95cde0867d.svg/revision/latest?cb=20200412210630" group-title="Nuevo",M6 Music
+#EXTINF:-1 tvg-name="M6 Music" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/68/M6music-95cde0867d.svg/revision/latest?cb=20200412210630" group-title="Música",M6 Music
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-name="Mas FM (Argentina)" tvg-logo="https://i.imgur.com/TJ4gWQM.png" group-title="Nuevo",Mas FM (Argentina)
+#EXTINF:-1 tvg-name="Mas FM (Argentina)" tvg-logo="https://i.imgur.com/TJ4gWQM.png" group-title="Música",Mas FM (Argentina)
 https://vivo.solumedia.com:19360/masfm/masfm.m3u8
-#EXTINF:-1 tvg-name="MasMusica FM" tvg-logo="https://i.imgur.com/tCg7owd.png" group-title="Nuevo",MasMusica FM
+#EXTINF:-1 tvg-name="MasMusica FM" tvg-logo="https://i.imgur.com/tCg7owd.png" group-title="Música",MasMusica FM
 https://movil.ejeserver.com/live/masmusica.m3u8
-#EXTINF:-1 tvg-name="Mass Musica (Argentina)" tvg-logo="https://i.postimg.cc/7YLzKw2B/4-2.png" group-title="Nuevo",Mass Musica (Argentina)
+#EXTINF:-1 tvg-name="Mass Musica (Argentina)" tvg-logo="https://i.postimg.cc/7YLzKw2B/4-2.png" group-title="Música",Mass Musica (Argentina)
 https://stmv3.voxtvhd.com.br/masmusik/masmusik/playlist.m3u8
-#EXTINF:-1 tvg-name="MCM Top (France)" tvg-logo="https://i.imgur.com/EVtWQLd.png" group-title="Nuevo",MCM Top (France)
-http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
 #WiiTV-MAX:1192000
-#EXTINF:-1 tvg-name="Melody" tvg-logo="https://i.imgur.com/9GVyQ6x.png" group-title="Nuevo",Melody
+#EXTINF:-1 tvg-name="Melody" tvg-logo="https://i.imgur.com/9GVyQ6x.png" group-title="Música",Melody
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-name="Memorias TV Tropical" tvg-logo="https://i.imgur.com/Y9GFDcV.png" group-title="Nuevo",Memorias TV Tropical
-http://190.60.41.52:25000/play/a055/index.m3u8
 #WiiTV-MAX:1686360
-#EXTINF:-1 tvg-name="Metal.Rocks" tvg-logo="" group-title="Nuevo",Metal.Rocks
+#EXTINF:-1 tvg-name="Metal.Rocks" tvg-logo="" group-title="Música",Metal.Rocks
 https://amg00771-amg00771c5-rakuten-gb-9713.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00771-kochfilmsfast-metalrocks-rakutengb/playlist.m3u8
-#EXTINF:-1 tvg-name="Miel TV" tvg-logo="https://i.imgur.com/dPSFrCs.png" group-title="Nuevo",Miel TV
+#EXTINF:-1 tvg-name="Miel TV" tvg-logo="https://i.imgur.com/dPSFrCs.png" group-title="Música",Miel TV
 https://live-evg5.tv360.bitel.com.pe/bitel/mieltvSRT/playlist.m3u8
-#EXTINF:-1 tvg-name="Molahits TV" tvg-logo="https://i.imgur.com/FYcLtqT.png" group-title="Nuevo",Molahits TV
-https://ventdelnord.tv:8080/mola/directe.m3u8
-#EXTINF:-1 tvg-name="Mundo de la Música TV" tvg-logo="https://cdn.m3u.cl/logo/771_Mundo_de_la_Musica_TV.png" group-title="Nuevo",Mundo de la Música TV
-https://tv.arkeo.cl:1936/mundodelamusica/mundodelamusica/playlist.m3u8
-#WiiTV-MAX:2500000
-#EXTINF:-1 tvg-name="Nostalgie Tubes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR26000128G_20261208T061456SQUARE.png" group-title="Nuevo",Nostalgie Tubes
+#WiiTV-MAX:1200000
+#EXTINF:-1 tvg-name="Nostalgie Tubes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR26000128G_20261208T061456SQUARE.png" group-title="Música",Nostalgie Tubes
 https://amg14552-amg14552c1-amgplt0011.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg14552-amg14552c1-amgplt0011/playlist.m3u8
 #WiiTV-MAX:1249600
-#EXTINF:-1 tvg-name="Now 70s" tvg-logo="https://i.imgur.com/qiCCX5X.png" group-title="Nuevo",Now 70s
-https://lightningnow70-samsungau.amagi.tv/playlist.m3u8
-#WiiTV-MAX:1249600
-#EXTINF:-1 tvg-name="Now 80s" tvg-logo="https://i.imgur.com/YyPnMeB.png" group-title="Nuevo",Now 80s
-https://lightningnow80-samsungau.amagi.tv/playlist.m3u8
-#WiiTV-MAX:1249600
-#EXTINF:-1 tvg-name="NOW Rock" tvg-logo="https://i.imgur.com/GuM4GnX.png" group-title="Nuevo",NOW Rock
+#EXTINF:-1 tvg-name="NOW Rock" tvg-logo="https://i.imgur.com/GuM4GnX.png" group-title="Música",NOW Rock
 https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Oldies Hits SD (EN)" tvg-logo="https://i.ibb.co/wWFSQjq/OLD-HITS-HD.jpg" group-title="Nuevo",Oldies Hits SD (EN)
+#EXTINF:-1 tvg-name="Oldies Hits SD (EN)" tvg-logo="https://i.ibb.co/wWFSQjq/OLD-HITS-HD.jpg" group-title="Música",Oldies Hits SD (EN)
 https://video07.logicahost.com.br/oldieshits/oldieshits/playlist.m3u8
-#EXTINF:-1 tvg-name="P2M TV" tvg-logo="https://i.imgur.com/TrecSeG.png" group-title="Nuevo",P2M TV
-https://vdo2.pro-fhi.net:3207/stream/play.m3u8
 #WiiTV-MAX:1240800
-#EXTINF:-1 tvg-name="PalMundo FM" tvg-logo="https://cdn.m3u.cl/logo/1803_PalMundo_FM.png" group-title="Nuevo",PalMundo FM
+#EXTINF:-1 tvg-name="PalMundo FM" tvg-logo="https://cdn.m3u.cl/logo/1803_PalMundo_FM.png" group-title="Música",PalMundo FM
 https://streampanelcp.palmundofm.cl/hls/palmundofm/visual/hd.m3u8
-#EXTINF:-1 tvg-name="Parranda Vallenata" tvg-logo="https://i.imgur.com/BzBX7Qx.jpeg" group-title="Nuevo",Parranda Vallenata
-https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8
-#WiiTV-MAX:1751200
-#EXTINF:-1 tvg-name="Qello Concerts by Stingray" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500024YB_20260421T141917SQUARE.png" group-title="Nuevo",Qello Concerts by Stingray
-https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-m47odgknv2wqy.m3u8
 #WiiTV-MAX:1686360
-#EXTINF:-1 tvg-name="Qwest Jazz" tvg-logo="" group-title="Nuevo",Qwest Jazz
+#EXTINF:-1 tvg-name="Qwest Jazz" tvg-logo="" group-title="Música",Qwest Jazz
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00447-qwesttv-qwestjazz-lgmx/playlist.m3u8
 #WiiTV-MAX:1686360
-#EXTINF:-1 tvg-name="Qwest TV Jazz & Beyond" tvg-logo="https://i.imgur.com/89yWH5L.png" group-title="Nuevo",Qwest TV Jazz & Beyond
+#EXTINF:-1 tvg-name="Qwest TV Jazz & Beyond" tvg-logo="https://i.imgur.com/89yWH5L.png" group-title="Música",Qwest TV Jazz & Beyond
 https://samsungau-qwestjazz-samsungtv-zw2jc.amagi.tv/playlist/samsungau-qwestjazz-samsungtv/playlist.m3u8
-#EXTINF:-1 tvg-name="Radio Clasica TV" tvg-logo="https://radioclasicapotosi.com/players/nexoplayer/assets/logo.png" group-title="Nuevo",Radio Clasica TV
+#EXTINF:-1 tvg-name="Radio Clasica TV" tvg-logo="https://radioclasicapotosi.com/players/nexoplayer/assets/logo.png" group-title="Música",Radio Clasica TV
 https://ares.disfrutaenlared.com:1936/clasica/clasica/playlist.m3u8
-#EXTINF:-1 tvg-name="Radio Colmenar 92.5 FM" tvg-logo="https://i.imgur.com/LniNLO1.jpeg" group-title="Nuevo",Radio Colmenar 92.5 FM
+#EXTINF:-1 tvg-name="Radio Colmenar 92.5 FM" tvg-logo="https://i.imgur.com/LniNLO1.jpeg" group-title="Música",Radio Colmenar 92.5 FM
 https://tvdatta.com:3041/live/colmenarlive.m3u8
-#EXTINF:-1 tvg-name="Radio Onda Digital" tvg-logo="https://i.imgur.com/Lid5RTv.png" group-title="Nuevo",Radio Onda Digital
-https://live.ondadigitaltv.com/RADIOODTV/index.m3u8
-#EXTINF:-1 tvg-name="Radio Pudahuel" tvg-logo="https://cdn.m3u.cl/logo/429_Pudahuel_FM.png" group-title="Nuevo",Radio Pudahuel
+#EXTINF:-1 tvg-name="Radio Pudahuel" tvg-logo="https://cdn.m3u.cl/logo/429_Pudahuel_FM.png" group-title="Música",Radio Pudahuel
 https://unlimited2-cl-isp.dps.live/pudahueltv/pudahueltv.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Radio Rocafuerte TV" tvg-logo="https://i.imgur.com/GPoIN7H.png" group-title="Nuevo",Radio Rocafuerte TV
+#EXTINF:-1 tvg-name="Radio Rocafuerte TV" tvg-logo="https://i.imgur.com/GPoIN7H.png" group-title="Música",Radio Rocafuerte TV
 https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8
-#EXTINF:-1 tvg-name="Radio Rumba TV" tvg-logo="https://i.imgur.com/BYcxI03.png" group-title="Nuevo",Radio Rumba TV
+#EXTINF:-1 tvg-name="Radio Rumba TV" tvg-logo="https://i.imgur.com/BYcxI03.png" group-title="Música",Radio Rumba TV
 https://live-evg7.tv360.bitel.com.pe/bitel/rumba/playlist.m3u8
-#EXTINF:-1 tvg-name="Radio San Cristobal 88.7 FM" tvg-logo="https://i.imgur.com/zaJhBdj.png" group-title="Nuevo",Radio San Cristobal 88.7 FM
+#EXTINF:-1 tvg-name="Radio San Cristobal 88.7 FM" tvg-logo="https://i.imgur.com/zaJhBdj.png" group-title="Música",Radio San Cristobal 88.7 FM
 https://video.wilohosting.com:19360/sancristobalfm/sancristobalfm.m3u8
-#EXTINF:-1 tvg-name="Radionica" tvg-logo="https://i.imgur.com/fMThEZ2.png" group-title="Nuevo",Radionica
+#EXTINF:-1 tvg-name="Radionica" tvg-logo="https://i.imgur.com/fMThEZ2.png" group-title="Música",Radionica
 https://streaming.rtvc.gov.co/TV_Radionica_live/live-750/playlist.m3u8
-#EXTINF:-1 tvg-name="Retro Plus TV (Inglés) (Chile)" tvg-logo="https://cdn.m3u.cl/logo/4_Retro_Plus_TV.png" group-title="Nuevo",Retro Plus TV (Inglés) (Chile)
-https://srt01.logicahost.com.br/senal1/index.m3u8?ChileTv
-#EXTINF:-1 tvg-name="Retromusica Television" tvg-logo="https://cdn.m3u.cl/logo/1765_Retromusica_Television.png" group-title="Nuevo",Retromusica Television
+#EXTINF:-1 tvg-name="Retromusica Television" tvg-logo="https://cdn.m3u.cl/logo/1765_Retromusica_Television.png" group-title="Música",Retromusica Television
 https://vdochile.com:3864/stream/play.m3u8
-#EXTINF:-1 tvg-name="Ritoque TV" tvg-logo="https://i.imgur.com/nTVJcFA.png" group-title="Nuevo",Ritoque TV
-https://streaming.purum.cl/ritoquetv/index.m3u8
-#EXTINF:-1 tvg-name="Rock TV" tvg-logo="" group-title="Nuevo",Rock TV
-https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb_output_0.m3u8
 #WiiTV-MAX:2365768
-#EXTINF:-1 tvg-name="RTL Gold" tvg-logo="https://i.imgur.com/LzHQoUv.png" group-title="Nuevo",RTL Gold
+#EXTINF:-1 tvg-name="RTL Gold" tvg-logo="https://i.imgur.com/LzHQoUv.png" group-title="Música",RTL Gold
 https://stream.rtl.lu/data/live/tele/rtlgold/playlist.m3u8
-#EXTINF:-1 tvg-name="Rumba TV" tvg-logo="https://i.imgur.com/WtVpWwI.png" group-title="Nuevo",Rumba TV
+#EXTINF:-1 tvg-name="Rumba TV" tvg-logo="https://i.imgur.com/WtVpWwI.png" group-title="Música",Rumba TV
 http://38.134.250.110:8000/play/a01p/index.m3u8
-#EXTINF:-1 tvg-name="RumbaMix TV" tvg-logo="https://i.imgur.com/rwA3HIp.png" group-title="Nuevo",RumbaMix TV
+#EXTINF:-1 tvg-name="RumbaMix TV" tvg-logo="https://i.imgur.com/rwA3HIp.png" group-title="Música",RumbaMix TV
 https://live-evg5.tv360.bitel.com.pe/bitel/mixtvSRT/playlist.m3u8
-#EXTINF:-1 tvg-name="Sabor TV" tvg-logo="https://cdn.m3u.cl/logo/416_Sabor_TV.png" group-title="Nuevo",Sabor TV
-https://v1.tustreaming.cl/sabortv/index.m3u8
-#EXTINF:-1 tvg-name="Salsa Gorda Television" tvg-logo="https://i.imgur.com/3IhYd7G.jpg" group-title="Nuevo",Salsa Gorda Television
+#EXTINF:-1 tvg-name="Salsa Gorda Television" tvg-logo="https://i.imgur.com/3IhYd7G.jpg" group-title="Música",Salsa Gorda Television
 https://stmv1.voxtvhd.com.br/salsagorda/salsagorda/playlist.m3u8
-#EXTINF:-1 tvg-name="Siembra TV (República Dominicana)" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3226-294x165-FFFFFF.jpg" group-title="Nuevo",Siembra TV (República Dominicana)
+#EXTINF:-1 tvg-name="Siembra TV (República Dominicana)" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3226-294x165-FFFFFF.jpg" group-title="Música",Siembra TV (República Dominicana)
 https://streamunoapp.com:3809/live/siembratvlive.m3u8
-#WiiTV-MAX:2500000
-#EXTINF:-1 tvg-name="Skyrock" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR4000005KE_20261026T042258SQUARE.png" group-title="Nuevo",Skyrock
+#WiiTV-MAX:1200000
+#EXTINF:-1 tvg-name="Skyrock" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR4000005KE_20261026T042258SQUARE.png" group-title="Música",Skyrock
 https://amg01796-amg01796c37-amgplt0011.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01796-amg01796c37-amgplt0011/playlist.m3u8
-#EXTINF:-1 tvg-name="Solo Bailalo" tvg-logo="https://i.imgur.com/SImJE7c.png" group-title="Nuevo",Solo Bailalo
-https://5ff3d9babae13.streamlock.net/8000/8000/playlist.m3u8
-#EXTINF:-1 tvg-name="SOY Plancha TV" tvg-logo="https://i.ibb.co/P4kpMgk/1689344714578.jpg" group-title="Nuevo",SOY Plancha TV
-https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8
-#EXTINF:-1 tvg-name="Stingray Classic Rock" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000180U_20250630T232430SQUARE.png" group-title="Nuevo",Stingray Classic Rock
+#EXTINF:-1 tvg-name="Stingray Classic Rock" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000180U_20250630T232430SQUARE.png" group-title="Música",Stingray Classic Rock
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-i7g0g0vj5o2sa.m3u8
 #WiiTV-MAX:1751200
-#EXTINF:-1 tvg-name="Stingray Classica" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD350002623_20260421T141924SQUARE.png" group-title="Nuevo",Stingray Classica
-https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-u4ivbbrrwvnqk.m3u8
-#WiiTV-MAX:1751200
-#EXTINF:-1 tvg-name="Stingray DJAZZ" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500025GS_20240826T191202SQUARE.png" group-title="Nuevo",Stingray DJAZZ
+#EXTINF:-1 tvg-name="Stingray DJAZZ" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500025GS_20240826T191202SQUARE.png" group-title="Música",Stingray DJAZZ
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-7ov02m9mfpx5l.m3u8
-#EXTINF:-1 tvg-name="Stingray Euro Hits" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700002UF_20260421T143051SQUARE.png" group-title="Nuevo",Stingray Euro Hits
+#WiiTV-MAX:690800
+#EXTINF:-1 tvg-name="Stingray Euro Hits" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700002UF_20260421T143051SQUARE.png" group-title="Música",Stingray Euro Hits
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-iqhl8fjownpwz.m3u8
-#EXTINF:-1 tvg-name="Stingray Everything '80s" tvg-logo="https://i.imgur.com/6E3wYrb.png" group-title="Nuevo",Stingray Everything '80s
+#EXTINF:-1 tvg-name="Stingray Everything '80s" tvg-logo="https://i.imgur.com/6E3wYrb.png" group-title="Música",Stingray Everything '80s
 https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-name="Stingray Flashback 70's" tvg-logo="https://i.imgur.com/jf5C9QF.png" group-title="Nuevo",Stingray Flashback 70's
+#EXTINF:-1 tvg-name="Stingray Flashback 70's" tvg-logo="https://i.imgur.com/jf5C9QF.png" group-title="Música",Stingray Flashback 70's
 https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-name="Stingray Franco Pop" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA290001647_20260421T140701SQUARE.png" group-title="Nuevo",Stingray Franco Pop
+#EXTINF:-1 tvg-name="Stingray Franco Pop" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA290001647_20260421T140701SQUARE.png" group-title="Música",Stingray Franco Pop
 https://d13ft2yd0irund.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-i6do91itz7ksg/manifest/ose-013ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-name="Stingray Franco Retro" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA29000139Y_20260421T140658SQUARE.png" group-title="Nuevo",Stingray Franco Retro
+#EXTINF:-1 tvg-name="Stingray Franco Retro" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA29000139Y_20260421T140658SQUARE.png" group-title="Música",Stingray Franco Retro
 https://d2t4iduibeijk8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-psdbbijvidqqv/manifest/ose-043ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-name="Stingray Hip Hop" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500010MT_20260421T141910SQUARE.png" group-title="Nuevo",Stingray Hip Hop
+#EXTINF:-1 tvg-name="Stingray Hip Hop" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500010MT_20260421T141910SQUARE.png" group-title="Música",Stingray Hip Hop
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-999298c8o3xdy.m3u8
-#EXTINF:-1 tvg-name="Stingray Hit List" tvg-logo="https://i.imgur.com/lgpIwId.png" group-title="Nuevo",Stingray Hit List
+#EXTINF:-1 tvg-name="Stingray Hit List" tvg-logo="https://i.imgur.com/lgpIwId.png" group-title="Música",Stingray Hit List
 https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-name="Stingray Le Palmarès" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA2900015NH_20260303T094828SQUARE.png" group-title="Nuevo",Stingray Le Palmarès
+#EXTINF:-1 tvg-name="Stingray Le Palmarès" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA2900015NH_20260303T094828SQUARE.png" group-title="Música",Stingray Le Palmarès
 https://d2vqo95ggjsx7b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-qne3r035sdnz3/manifest/ose-060ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-name="Stingray Nostalgie" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA2900017MW_20250630T232945SQUARE.png" group-title="Nuevo",Stingray Nostalgie
+#EXTINF:-1 tvg-name="Stingray Nostalgie" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA2900017MW_20250630T232945SQUARE.png" group-title="Música",Stingray Nostalgie
 https://d1qpj8iys7egju.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ieu7pjepuoxhd/manifest/ose-014ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-name="Stingray Nothin' But 90s" tvg-logo="https://i.imgur.com/Tq3I0po.png" group-title="Nuevo",Stingray Nothin' But 90s
+#EXTINF:-1 tvg-name="Stingray Nothin' But 90s" tvg-logo="https://i.imgur.com/Tq3I0po.png" group-title="Música",Stingray Nothin' But 90s
 https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-name="Stingray Rock Alternative" tvg-logo="https://i.imgur.com/mt8ulVX.png" group-title="Nuevo",Stingray Rock Alternative
+#EXTINF:-1 tvg-name="Stingray Rock Alternative" tvg-logo="https://i.imgur.com/mt8ulVX.png" group-title="Música",Stingray Rock Alternative
 https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-name="Stingray Romance Latino" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500017CE_20260421T141914SQUARE.png" group-title="Nuevo",Stingray Romance Latino
+#EXTINF:-1 tvg-name="Stingray Romance Latino" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500017CE_20260421T141914SQUARE.png" group-title="Música",Stingray Romance Latino
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-nzfbgmcrc52pc.m3u8
-#EXTINF:-1 tvg-name="Stingray Smooth Jazz" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000128A_20260421T143142SQUARE.png" group-title="Nuevo",Stingray Smooth Jazz
+#EXTINF:-1 tvg-name="Stingray Smooth Jazz" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000128A_20260421T143142SQUARE.png" group-title="Música",Stingray Smooth Jazz
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-72b9ypss3z9ei.m3u8
-#EXTINF:-1 tvg-name="Stingray Souvenirs" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA29000146S_20260303T094825SQUARE.png" group-title="Nuevo",Stingray Souvenirs
+#EXTINF:-1 tvg-name="Stingray Souvenirs" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA29000146S_20260303T094825SQUARE.png" group-title="Música",Stingray Souvenirs
 https://d30hnhb4kmz4ye.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8oo65cu63e6cp/manifest/ose-012ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-name="Stingray Today's Latin Pop" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500009Y3_20260421T141859SQUARE.png" group-title="Nuevo",Stingray Today's Latin Pop
+#EXTINF:-1 tvg-name="Stingray Today's Latin Pop" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500009Y3_20260421T141859SQUARE.png" group-title="Música",Stingray Today's Latin Pop
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-3untrt956x2m8.m3u8
-#EXTINF:-1 tvg-name="Supermusica TV" tvg-logo="https://i.imgur.com/MiVs42N.jpeg" group-title="Nuevo",Supermusica TV
-https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
 #WiiTV-MAX:1249600
-#EXTINF:-1 tvg-name="That's 80s" tvg-logo="" group-title="Nuevo",That's 80s
+#EXTINF:-1 tvg-name="That's 80s" tvg-logo="" group-title="Música",That's 80s
 https://lightning-now80s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now80s-rakuten/CDN/playlist.m3u8
 #WiiTV-MAX:1249600
-#EXTINF:-1 tvg-name="That's Rock" tvg-logo="" group-title="Nuevo",That's Rock
+#EXTINF:-1 tvg-name="That's Rock" tvg-logo="" group-title="Música",That's Rock
 https://lightning-now90s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now90s-rakuten/CDN/playlist.m3u8
-#WiiTV-MAX:2657019
-#EXTINF:-1 tvg-name="The Country Network" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/dd/The_Country_Network_Logo.png" group-title="Nuevo",The Country Network
-https://amg00600-amg00600c1-thecountrynetwork-us-5497.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="The Retro Channel" tvg-logo="https://i.imgur.com/t3i1HtE.jpg" group-title="Nuevo",The Retro Channel
+#EXTINF:-1 tvg-name="The Retro Channel" tvg-logo="https://i.imgur.com/t3i1HtE.jpg" group-title="Música",The Retro Channel
 https://583ed2f226ac2.streamlock.net/theretrochannel/stream/playlist.m3u8
 #WiiTV-MAX:2365768
-#EXTINF:-1 tvg-name="Today Radio" tvg-logo="https://i.imgur.com/O1c6wpt.png" group-title="Nuevo",Today Radio
+#EXTINF:-1 tvg-name="Today Radio" tvg-logo="https://i.imgur.com/O1c6wpt.png" group-title="Música",Today Radio
 https://stream.rtl.lu/data/live/tele/rtltodayradio/playlist.m3u8
-#EXTINF:-1 tvg-name="Trace Africa" tvg-logo="https://i.imgur.com/kPUkoS7.png" group-title="Nuevo",Trace Africa
-https://channels.trace.plus/Traceprod/AFRICA_FR_hd/index.m3u8
-#EXTINF:-1 tvg-name="Trace Afrikora" tvg-logo="https://i.imgur.com/CQDdnhp.png" group-title="Nuevo",Trace Afrikora
-https://channels.trace.plus/Traceprod/TERANGA_hd/index.m3u8
-#EXTINF:-1 tvg-name="Trace Ayiti" tvg-logo="https://i.imgur.com/KkJ6fet.png" group-title="Nuevo",Trace Ayiti
-https://channels.trace.plus/Traceprod/AYITI_hd/index.m3u8
-#EXTINF:-1 tvg-name="Trace Caribbean" tvg-logo="https://i.imgur.com/ZHD7Vxy.png" group-title="Nuevo",Trace Caribbean
-https://channels.trace.plus/Traceprod/CARIBBEAN_hd/index.m3u8
-#EXTINF:-1 tvg-name="Trace Ivoire" tvg-logo="https://i.imgur.com/W2l3rVx.png" group-title="Nuevo",Trace Ivoire
-https://channels.trace.plus/Traceprod/TRACE_IVOIRE_hd/index.m3u8
-#EXTINF:-1 tvg-name="Trace Jama" tvg-logo="https://i.imgur.com/pthX34m.png" group-title="Nuevo",Trace Jama
-https://channels.trace.plus/Traceprod/JAMA_hd/index.m3u8
-#EXTINF:-1 tvg-name="Trace Kitoko" tvg-logo="https://i.imgur.com/q6vkMrU.png" group-title="Nuevo",Trace Kitoko
-https://channels.trace.plus/Traceprod/KITOKO_hd/index.m3u8
 #WiiTV-MAX:2657600
-#EXTINF:-1 tvg-name="Trace Latina" tvg-logo="" group-title="Nuevo",Trace Latina
+#EXTINF:-1 tvg-name="Trace Latina" tvg-logo="" group-title="Música",Trace Latina
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/tracetvAA-trace-latina-lg-mx/playlist.m3u8
-#EXTINF:-1 tvg-name="Trace Mboa" tvg-logo="https://i.imgur.com/cYwkCj2.png" group-title="Nuevo",Trace Mboa
-https://channels.trace.plus/Traceprod/MBOA_hd/index.m3u8
-#EXTINF:-1 tvg-name="Trace Muzika" tvg-logo="https://i.imgur.com/xsEGIXO.png" group-title="Nuevo",Trace Muzika
-https://channels.trace.plus/Traceprod/MUZIKA_hd/index.m3u8
-#EXTINF:-1 tvg-name="Trace Mziki" tvg-logo="https://i.imgur.com/l3X9Gg4.png" group-title="Nuevo",Trace Mziki
-https://channels.trace.plus/Traceprod/MZIKI_hd/index.m3u8
-#EXTINF:-1 tvg-name="Trace Naija" tvg-logo="https://i.imgur.com/Rguekcp.png" group-title="Nuevo",Trace Naija
-https://channels.trace.plus/Traceprod/NAIJA_hd/index.m3u8
-#EXTINF:-1 tvg-name="Trace Ngoma" tvg-logo="https://www.hypresslive.com/wp-content/uploads/2025/12/9cf0931b-5e1e-16da-515a-bd203ca3c928-1536x1074.png" group-title="Nuevo",Trace Ngoma
-https://channels.trace.plus/Traceprod/AFRICA_EN_hd/index.m3u8
-#WiiTV-MAX:2657600
-#EXTINF:-1 tvg-name="Trace Urban" tvg-logo="" group-title="Nuevo",Trace Urban
+#WiiTV-MAX:1249600
+#EXTINF:-1 tvg-name="Trace Urban" tvg-logo="" group-title="Música",Trace Urban
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00520-tcl-traceurban-tcl/playlist.m3u8
-#EXTINF:-1 tvg-name="Tropi Q 99.7 FM" tvg-logo="https://i.imgur.com/5rPdHhb.png" group-title="Nuevo",Tropi Q 99.7 FM
-https://www.streaming507.net:19360/videotropiq/videotropiq.m3u8
-#EXTINF:-1 tvg-name="Turbo Mix Radio TV" tvg-logo="https://i.imgur.com/AsdBQa3.png" group-title="Nuevo",Turbo Mix Radio TV
+#EXTINF:-1 tvg-name="Turbo Mix Radio TV" tvg-logo="https://i.imgur.com/AsdBQa3.png" group-title="Música",Turbo Mix Radio TV
 https://live-evg11.tv360.bitel.com.pe/bitel/turbomixSRT/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Exitos" tvg-logo="https://i.imgur.com/ahz7X7u.png" group-title="Nuevo",TV Exitos
+#EXTINF:-1 tvg-name="TV Exitos" tvg-logo="https://i.imgur.com/ahz7X7u.png" group-title="Música",TV Exitos
 https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8
-#EXTINF:-1 tvg-name="TVOMIX (Argentina)" tvg-logo="" group-title="Nuevo",TVOMIX (Argentina)
+#EXTINF:-1 tvg-name="TVOMIX (Argentina)" tvg-logo="" group-title="Música",TVOMIX (Argentina)
 https://cloud.tvomix.com/TVOMIX/index.m3u8
-#EXTINF:-1 tvg-name="Urbano TV" tvg-logo="https://i.imgur.com/KVVU9PI.png" group-title="Nuevo",Urbano TV
+#EXTINF:-1 tvg-name="Urbano TV" tvg-logo="https://i.imgur.com/KVVU9PI.png" group-title="Música",Urbano TV
 https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8
-#WiiTV-MAX:1706830
-#EXTINF:-1 tvg-name="Vevo '80s" tvg-logo="https://images.vizio.com/v4/btv/1/1645374119/1/267/150/0.jpg" group-title="Nuevo",Vevo '80s
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00056-vevotv-vevo80s-vizious/playlist.m3u8
-#WiiTV-MAX:1706830
-#EXTINF:-1 tvg-name="Vevo '90s" tvg-logo="https://images.vizio.com/v4/btv/1/1645375469/1/267/150/0.jpg" group-title="Nuevo",Vevo '90s
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00056-vevotv-vevo90s-vizious/playlist.m3u8
-#WiiTV-MAX:2400000
-#EXTINF:-1 tvg-name="Vevo 2K" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB4400015F5_20260303T094214SQUARE.png" group-title="Nuevo",Vevo 2K
-https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-72rwzaeheuc1a.m3u8
-#WiiTV-MAX:1706830
-#EXTINF:-1 tvg-name="Vevo Country" tvg-logo="https://images.vizio.com/v4/btv/1/1645376738/1/267/150/0.jpg" group-title="Nuevo",Vevo Country
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00056-vevotv-vevocountry-vizious/playlist.m3u8
-#WiiTV-MAX:1706830
-#EXTINF:-1 tvg-name="Vevo Hip-Hop" tvg-logo="https://images.vizio.com/v4/btv/1/1645377889/1/267/150/0.jpg" group-title="Nuevo",Vevo Hip-Hop
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00056-vevotv-vevohiphop-vizious/playlist.m3u8
 #WiiTV-MAX:2428272
-#EXTINF:-1 tvg-name="Vevo Hip-Hop & R&B FR" tvg-logo="" group-title="Nuevo",Vevo Hip-Hop & R&B FR
+#EXTINF:-1 tvg-name="Vevo Hip-Hop & R&B FR" tvg-logo="" group-title="Música",Vevo Hip-Hop & R&B FR
 https://amg00056-amg00056c14-rakuten-fr-3244.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevohiphopandrbfr-rakutenfr/playlist.m3u8
-#WiiTV-MAX:2400000
-#EXTINF:-1 tvg-name="Vevo Latino" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3600015GF_20260303T094222SQUARE.png" group-title="Nuevo",Vevo Latino
-https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-5m2p5zfhhugly.m3u8
-#WiiTV-MAX:2400000
-#EXTINF:-1 tvg-name="Vevo Pop" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3600008WY_20260421T141831SQUARE.png" group-title="Nuevo",Vevo Pop
-https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-3ygkexh5gylzn.m3u8
 #WiiTV-MAX:2428272
-#EXTINF:-1 tvg-name="Vevo Pop FR" tvg-logo="" group-title="Nuevo",Vevo Pop FR
-https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8
-#WiiTV-MAX:1706830
-#EXTINF:-1 tvg-name="Vevo R&B" tvg-logo="https://images.vizio.com/v4/btv/1/1645381339/1/267/150/0.jpg" group-title="Nuevo",Vevo R&B
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00056-vevotv-vevornb-vizious/playlist.m3u8
-#WiiTV-MAX:2428272
-#EXTINF:-1 tvg-name="Vevo Rétro" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD1900013CB_20250513T005804SQUARE.png" group-title="Nuevo",Vevo Rétro
+#EXTINF:-1 tvg-name="Vevo Rétro" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD1900013CB_20250513T005804SQUARE.png" group-title="Música",Vevo Rétro
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-six0lm226oood.m3u8
 #WiiTV-MAX:2340800
-#EXTINF:-1 tvg-name="VEVO Retro (Internacional)" tvg-logo="https://i.imgur.com/H1Aap4E.png" group-title="Nuevo",VEVO Retro (Internacional)
+#EXTINF:-1 tvg-name="VEVO Retro (Internacional)" tvg-logo="https://i.imgur.com/H1Aap4E.png" group-title="Música",VEVO Retro (Internacional)
 https://dh732bpen9wqx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xpcm3pisx9sj8/VevoRetro_ES.m3u8
-#WiiTV-MAX:2400000
-#EXTINF:-1 tvg-name="Vevo Rock" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3000145P_20260421T141843SQUARE.png" group-title="Nuevo",Vevo Rock
-https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-92vk0q0k7khp6.m3u8
-#EXTINF:-1 tvg-name="Video Tour Channel" tvg-logo="https://i.imgur.com/zEi8eMC.png" group-title="Nuevo",Video Tour Channel
+#EXTINF:-1 tvg-name="Video Tour Channel" tvg-logo="https://i.imgur.com/zEi8eMC.png" group-title="Música",Video Tour Channel
 https://59ef525c24caa.streamlock.net/videotour/videotour/playlist.m3u8
-#EXTINF:-1 tvg-name="Vintage Music" tvg-logo="https://i.imgur.com/KImqYnN.jpeg" group-title="Nuevo",Vintage Music
-https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
-#EXTINF:-1 tvg-name="Vision Musica TV" tvg-logo="https://cdn.m3u.cl/logo/876_Vision_Musica_TV.png" group-title="Nuevo",Vision Musica TV
+#EXTINF:-1 tvg-name="Vision Musica TV" tvg-logo="https://cdn.m3u.cl/logo/876_Vision_Musica_TV.png" group-title="Música",Vision Musica TV
 https://videoserver.tmcreativos.com:19360/visionmusica/visionmusica.m3u8
-#EXTINF:-1 tvg-name="Vision Television" tvg-logo="https://i.imgur.com/HV5tgcM.png" group-title="Nuevo",Vision Television
+#EXTINF:-1 tvg-name="Vision Television" tvg-logo="https://i.imgur.com/HV5tgcM.png" group-title="Música",Vision Television
 https://cloudvideo.servers10.com:8081/8016/index.m3u8
 #WiiTV-MAX:1686360
-#EXTINF:-1 tvg-name="XITE Hits" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300004RH_20260421T141846SQUARE.png" group-title="Nuevo",XITE Hits
-https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-s36plwmef9lzh.m3u8
-#WiiTV-MAX:1686360
-#EXTINF:-1 tvg-name="XITE HITS TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b79c1102-0a7d-4310-a0df-6cbe6fb660e2/xitehits_logo_WHITE_-_Arlette_FiranRDX2.png" group-title="Nuevo",XITE HITS TV
-https://xite-rakuten.amagi.tv/playlist.m3u8
-#WiiTV-MAX:1686360
-#EXTINF:-1 tvg-name="XITE Nuevo Latino" tvg-logo="https://images.vizio.com/v4/btv/1/1736245609/1/267/150/0.jpg" group-title="Nuevo",XITE Nuevo Latino
-https://amg01243-amg01243c41-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg01243-amg01243c41-amgplt0022/playlist.m3u8
-#WiiTV-MAX:1686360
-#EXTINF:-1 tvg-name="XITE Rock x Metal" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB2300004KV_20240716T002654SQUARE.png" group-title="Nuevo",XITE Rock x Metal
+#EXTINF:-1 tvg-name="XITE Rock x Metal" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB2300004KV_20240716T002654SQUARE.png" group-title="Música",XITE Rock x Metal
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-aymdlk6wg6qsy.m3u8
-#WiiTV-MAX:1686360
-#EXTINF:-1 tvg-name="XITE Siempre Latino" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300010L9_20260421T141854SQUARE.png" group-title="Nuevo",XITE Siempre Latino
-https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-o597wtjgt7vcj.m3u8
