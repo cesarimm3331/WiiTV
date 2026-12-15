@@ -4,6 +4,7 @@
 # Series, Películas y Animación de IPTV-ORG agregados 2026-12-05 (228 canales nuevos; 3 duplicados ya estaban)
 # Telenovelas y caricaturas en español agregados 2026-12-09 (42 canales nuevos: 2 Telenovelas, 40 Animación)
 # Entretenimiento, Series y Animación agregados 2026-12-14 (88 canales nuevos verificados)
+# Series y Películas agregados 2026-12-14 (86 canales nuevos verificados: 44 Series, 42 Películas)
 
 # ---- Deportes ----
 #WiiTV-MAX:1354936
@@ -277,6 +278,9 @@ https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8
 #WiiTV-MAX:210000
 #EXTINF:-1 tvg-name="30A TV Classic Movies" group-title="Películas",30A TV Classic Movies
 https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/resized_images/ACTION/resized_66bd6c8651a210a83f746e62bbdf9415c82a0218360203de16f0eeff20641879_3850038landscapejpg_400_225.png" group-title="Películas",50 Cent Action
+https://amg00353-amg00353c49-lg-us-7640.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-50centaction-lgus/playlist.m3u8
 #EXTINF:-1 tvg-name="A3Cine SD (inestable)" group-title="Películas",A3Cine SD (inestable)
 http://45.5.117.57:8200/play/a0hq/index.m3u8
 #EXTINF:-1 tvg-name="ABN Bible Movies Channel" tvg-logo="https://i.imgur.com/NCqZdaL.png" group-title="Películas",ABN Bible Movies Channel
@@ -284,6 +288,9 @@ https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
 #WiiTV-MAX:1192000
 #EXTINF:-1 tvg-name="Action" tvg-logo="https://i.imgur.com/Zv9VsVq.png" group-title="Películas",Action
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
+#WiiTV-MAX:2657600
+#EXTINF:-1 group-title="Películas",Action Hollywood Movies
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
 #WiiTV-MAX:2471040
 #EXTINF:-1 tvg-name="Aflam" tvg-logo="https://i.imgur.com/cTLj7Yt.png" group-title="Películas",Aflam
 https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
@@ -295,6 +302,12 @@ https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #WiiTV-MAX:2048000
 #EXTINF:-1 tvg-id="AMCThrillers.us" tvg-name="AMC Thrillers" tvg-logo="https://i.imgur.com/EVD0aIt.png" group-title="Películas",AMC Thrillers
 https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/80s/picon.png" group-title="Películas",ANTENNA 80s Movies
+https://live.antenna-tv.com/80s/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-uzhasov/picon.png" group-title="Películas",ANTENNA Horror Comedy
+https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/noir/picon.png" group-title="Películas",ANTENNA Noir
+https://live.antenna-tv.com/noir/index.m3u8
 #WiiTV-MAX:2048000
 #EXTINF:-1 tvg-name="ARTFLIX Movie Classics" tvg-logo="https://i.imgur.com/5pOZQB4.png" group-title="Películas",ARTFLIX Movie Classics
 https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8
@@ -303,18 +316,25 @@ https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8
 http://185.227.34.179:8080/axn-black/index.m3u8
 #EXTINF:-1 tvg-name="AXN Latin America Andes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="Películas",AXN Latin America Andes
 http://181.78.8.199:8000/play/a0cu/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/47IKxmt.png" group-title="Películas",AXN White Poland
+http://185.227.34.179:8080/axn-white/index.m3u8
 #EXTINF:-1 tvg-name="Boreal" tvg-logo="https://i.imgur.com/KSquHTG.png" group-title="Películas",Boreal
 https://edge.essastream.com/borealtelevision/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Cafe Film" group-title="Películas",Cafe Film
 https://cafefhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Canal Cine Dios" tvg-logo="https://i.imgur.com/S4xqZgV.png" group-title="Películas",Canal Cine Dios
 https://canal.mediaserver.com.co/live/cinedios.m3u8
+#WiiTV-MAX:2048000
+#EXTINF:-1 group-title="Películas",Canela Peli Mex
+https://amg00658-amg00658c95-canelatv-international-6696.playouts.now.amagi.tv/playlist.m3u8
 #WiiTV-MAX:2248276
 #EXTINF:-1 tvg-id="Charge.us" tvg-name="Charge!" group-title="Películas",Charge!
 https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
 #WiiTV-MAX:2400000
 #EXTINF:-1 tvg-id="CINDIETV.br" tvg-name="CINDIE TV" group-title="Películas",CINDIE TV
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
+#EXTINF:-1 tvg-logo="https://www.cine1.com.tr/img/cine1loogo.png" group-title="Películas",Cine 1
+https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
 #WiiTV-MAX:2500000
 #EXTINF:-1 tvg-name="Cine de Horror" tvg-logo="https://i.ibb.co/kV2YQv6r/Logo-cine-de-horror-Mayo5.png" group-title="Películas",Cine de Horror
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-64e6e2f04a5e9b4cedc6d52b.m3u8?x-plex-token=aodMBFfiWQ9a_wrQtBsJ
@@ -329,6 +349,9 @@ https://amg00567-estrellamedia-cineestrella-lgus-urymg.amagi.tv/playlist/amg0056
 #WiiTV-MAX:2279992
 #EXTINF:-1 tvg-id="CineFriki.es" tvg-name="Cine Friki" tvg-logo="https://i.imgur.com/b3Ospym.png" group-title="Películas",Cine Friki
 https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Cine_Jomjomat.png" group-title="Películas",Cine Jomjomat
+https://amg13779-amg13779c1-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13779-amg13779c1-amgplt0016/playlist.m3u8
 #EXTINF:-1 tvg-id="CineMexicano.mx" tvg-name="CINE MEXICANO HD" tvg-logo="https://i.imgur.com/qHtOVRO.png" group-title="Películas",CINE MEXICANO HD
 http://181.78.8.199:8000/play/a0e1/index.m3u8
 #WiiTV-MAX:1821600
@@ -347,6 +370,9 @@ https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 http://181.78.21.38:8000/play/a09o/index.m3u8
 #EXTINF:-1 tvg-id="CineLatino.mx" tvg-logo="https://i.imgur.com/2V0R0xT.png" group-title="Películas",CineLatino (inestable)
 http://168.196.127.137:6001/play/a08o/index.m3u8
+#WiiTV-MAX:2616415
+#EXTINF:-1 group-title="Películas",Cinema (Mongolia)
+https://cdn4.skygo.mn/live/disk1/CinemaTV/HLSv3-FTA/CinemaTV.m3u8
 #WiiTV-MAX:170000
 #EXTINF:-1 tvg-name="Cinemax (United States) West" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" group-title="Películas",Cinemax (United States) West
 http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
@@ -355,6 +381,12 @@ http://181.78.197.59:8000/play/a08f/index.m3u8
 #WiiTV-MAX:2048000
 #EXTINF:-1 tvg-name="Cinevault 80s" tvg-logo="https://i.imgur.com/xaCyyDd.png" group-title="Películas",Cinevault 80s
 https://gsn-cinevault-80s-2-us.roku.wurl.tv/playlist.m3u8
+#WiiTV-MAX:2035016
+#EXTINF:-1 tvg-logo="http://img.platform.wurl.dev/channel/1043/lg/374298/LG-400x225_v1.png" group-title="Películas",CINEVAULT: Classics
+https://wurlgameshownetwork.global.transmit.live/hls/68d16fc891b992ec0d46bfe0/v1/gsn_cinevault_classics_2/lg_us/latest/main/hls/playlist.m3u8
+#WiiTV-MAX:2035016
+#EXTINF:-1 tvg-logo="http://img.platform.wurl.dev/channel/690/lg/3da06a/LG-400x225_v1.png" group-title="Películas",CINEVAULT: Westerns
+https://wurlgameshownetwork.global.transmit.live/hls/68d173430531b397b61a7794/v1/gsn_cinevault_westerns_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-name="Cinevision Canal 19" tvg-logo="https://i.imgur.com/mJN2XNm.png" group-title="Películas",Cinevision Canal 19
 https://5790d294af2dc.streamlock.net/tvhdlive/tvhdlive/playlist.m3u8
 #EXTINF:-1 tvg-name="City Eden KinoAction" tvg-logo="https://i.imgur.com/uuzuvD0.png" group-title="Películas",City Eden KinoAction
@@ -386,14 +418,21 @@ https://live-evg5.tv360.bitel.com.pe/bitel/CreoLatinoSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="DePeliculaLatinAmerica.mx" tvg-name="De Pelicula Latin America" tvg-logo="https://i.imgur.com/aksM8pa.png" group-title="Películas",De Pelicula Latin America
 http://38.19.41.46:8081/DEPELICULA/index.m3u8
 #WiiTV-MAX:1363709
+#EXTINF:-1 group-title="Películas",Dove Channel
+https://linear-896.frequency.stream/dist/cineverse/896/hls/master/playlist.m3u8
+#WiiTV-MAX:1363709
 #EXTINF:-1 tvg-name="DUST" tvg-logo="https://i.imgur.com/FxYhME9.png" group-title="Películas",DUST
 https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8
 #WiiTV-MAX:1821600
 #EXTINF:-1 tvg-id="EmotionL.fr" tvg-name="Emotion L" tvg-logo="https://i.imgur.com/MP34aaj.png" group-title="Películas",Emotion L
 https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8
+#EXTINF:-1 group-title="Películas",Extrema TV
+http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 #WiiTV-MAX:1890000
 #EXTINF:-1 tvg-name="Film Now" tvg-logo="https://i.imgur.com/sSoRvGz.png" group-title="Películas",Film Now
 https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/df/usergendlg1ks0t2n.m3u8
+#EXTINF:-1 group-title="Películas",Film4 (Hungary)
+http://141.94.193.53:80/Film4_HD/index.m3u8
 #EXTINF:-1 tvg-name="FILMBOX+ Festival" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png" group-title="Películas",FILMBOX+ Festival
 https://dash3.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8
 #WiiTV-MAX:1686360
@@ -410,6 +449,9 @@ https://pb-x9qsxrudiq9d2.akamaized.net/webvtt/v1/18584c3f3a2a4df8/88886014/maste
 https://d3rciv7av2te5a.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-plex/master.m3u8?ads.xumo_channelId=88889309
 #EXTINF:-1 tvg-name="FilmUADrama" tvg-logo="https://i.imgur.com/Hnwsh5d.png" group-title="Películas",FilmUADrama
 https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-logo="https://d31l2nn7dlh4li.cloudfront.net/amg02042/resized_images/resized_471da7a7c8773737a0dcf09e11f7c54a16a8464a7c9cdd09923e4a6ecdbbe87c_fmp2212png_400_225.png" group-title="Películas",Free Movies Plus
+https://amg02042-ottstudio-amg02042c1-lg-us-833.playouts.now.amagi.tv/playlist/amg02042-ottstudiofast-freemoviesplus-lgus/playlist.m3u8
 #EXTINF:-1 tvg-name="Gold Star" group-title="Películas",Gold Star
 https://moviethls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Grand Cinema" group-title="Películas",Grand Cinema
@@ -438,6 +480,13 @@ https://stream.hrbtv.net/yspd/playlist.m3u8
 #WiiTV-MAX:2570000
 #EXTINF:-1 tvg-id="HBO2.pl" tvg-name="HBO 2 (Poland)" tvg-logo="https://i.imgur.com/2e3muOJ.png" group-title="Películas",HBO 2 (Poland)
 http://185.227.34.179:8080/hbo-2-hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" group-title="Películas",HBO 2 Latin America
+http://45.171.64.30:6060/play/a00i/index.m3u8
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3QIHh2V.png" group-title="Películas",HBO 3 (Poland)
+http://185.227.34.179:8080/hbo-3-hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" group-title="Películas",HBO Family Latin America
+http://45.171.64.30:6060/play/a00k/index.m3u8
 #EXTINF:-1 tvg-name="Hero" tvg-logo="https://i.imgur.com/4t5JQLY.png" group-title="Películas",Hero
 https://live-fi.tvkaista.net/hero/live.m3u8?hd=true
 #WiiTV-MAX:1686360
@@ -446,6 +495,12 @@ https://amg00353-lionsgatestudios-amg00353c3-vizio-us-802.playouts.now.amagi.tv/
 #WiiTV-MAX:1900000
 #EXTINF:-1 tvg-name="Horoshee Kino" tvg-logo="https://i.imgur.com/ZbOqfy4.png" group-title="Películas",Horoshee Kino
 https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
+#WiiTV-MAX:1315600
+#EXTINF:-1 tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=225&url=https://images.frequency.com/video/ggen6g07xesh1r029yxbces1r/w1920_h1080/ggen6g07xesh1r029yxbces1r.jpg" group-title="Películas",Horror by ALTER
+https://linear-874.frequency.stream/dist/lg-us/874/hls/master/playlist.m3u8
+#WiiTV-MAX:2380040
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/KCM.png" group-title="Películas",KCM
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
 #WiiTV-MAX:2300000
 #EXTINF:-1 tvg-id="KidsFlix.us" tvg-name="KidsFlix" tvg-logo="https://i.imgur.com/4Pn0ADQ.png" group-title="Películas",KidsFlix
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50
@@ -457,8 +512,14 @@ http://185.121.1.163:8083/Kinoman/index.m3u8
 #WiiTV-MAX:2500000
 #EXTINF:-1 tvg-name="Latino Classic TV" tvg-logo="https://i.ibb.co/5WLzqRXY/Latino-Classic-TV.png" group-title="Películas",Latino Classic TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4d419a88-a62c-496f-b8a1-984e746f8259/manifest.m3u8
+#WiiTV-MAX:2035016
+#EXTINF:-1 tvg-logo="http://img.platform.wurl.dev/channel/999/lg/2c7884/LG-400x225_v2.png" group-title="Películas",Lifetime Holiday Movie Favorites
+https://aenetworks.global.transmit.live/hls/68b7788c2bcf083f5d656232/v1/aenetworks_holidaymoviefavorites_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-name="Lollywood HD TV" tvg-logo="https://i.imgur.com/fQhrsdr.png" group-title="Películas",Lollywood HD TV
 https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8
+#WiiTV-MAX:2035016
+#EXTINF:-1 tvg-logo="http://img.platform.wurl.dev/channel/1846/lg/f3a4fb/LG-960x540_v1.png" group-title="Películas",Lone Star
+https://wurlcineverse.global.transmit.live/hls/68cc54bdb014467887e8f3f8/v1/cinedigm_entertainment_corp_lonestar_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-name="Maah TV" tvg-logo="https://i.imgur.com/FkyueH6.png" group-title="Películas",Maah TV
 https://hls.maahtv.live/hls/stream.m3u8
 #WiiTV-MAX:2048000
@@ -489,6 +550,9 @@ https://metafilmhls.wns.live/hls/stream.m3u8
 https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
 #EXTINF:-1 tvg-name="Movie Terror" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/06/23/1793981478762/e86edd653d89_480_270.jpeg" group-title="Películas",Movie Terror
 https://live-evg13.tv360.bitel.com.pe/bitel/movieterror/playlist.m3u8
+#WiiTV-MAX:2720423
+#EXTINF:-1 group-title="Películas",MovieBox (Mongolia)
+https://cdn4.skygo.mn/live/disk1/Moviebox/HLSv3-FTA/Moviebox.m3u8
 #WiiTV-MAX:2471040
 #EXTINF:-1 tvg-name="Movies Action" tvg-logo="https://i.imgur.com/NIVhISa.png" group-title="Películas",Movies Action
 https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
@@ -548,12 +612,16 @@ https://mediagruptv.stream:8081/opinionsur/index.m3u8?PlaylistM3UCL
 https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8
 #EXTINF:-1 tvg-name="Persiana Cinema" tvg-logo="https://i.imgur.com/hgIro9r.png" group-title="Películas",Persiana Cinema
 https://cinehls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DBZ3Pi5.png" group-title="Películas",Persiana Comedy
+https://comedyhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Persiana Family" tvg-logo="https://i.imgur.com/lMZsuWi.png" group-title="Películas",Persiana Family
 https://familyhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Persiana Iranian" tvg-logo="https://i.imgur.com/vqrrpBi.png" group-title="Películas",Persiana Iranian
 https://irhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Persiana Korea" tvg-logo="https://i.imgur.com/si2ZnIA.png" group-title="Películas",Persiana Korea
 https://korhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SWO9CKA.png" group-title="Películas",Persiana Nostalgia
+https://noshls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Persiana Plus" tvg-logo="https://i.imgur.com/0xttibX.png" group-title="Películas",Persiana Plus
 https://euhls.persiana.live/hls/stream.m3u8
 #WiiTV-MAX:1927200
@@ -562,17 +630,39 @@ https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
 #WiiTV-MAX:1686360
 #EXTINF:-1 tvg-name="Pure Flix TV" tvg-logo="https://www.tablotv.com/wp-content/uploads/2025/05/PureFlixTV_black.png" group-title="Películas",Pure Flix TV
 https://amg01884-gac-amg01884c1-vizio-us-5495.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/v93TP0W.jpg" group-title="Películas",Retro Plus TV Señal 3 - Cine
+https://srt01.logicahost.com.br/senal3/index.m3u8
+#WiiTV-MAX:1315600
+#EXTINF:-1 tvg-logo="https://i.imgur.com/XuTUaq4.png" group-title="Películas",Revry
+https://linear-43.frequency.stream/dist/24i/43/hls/master/playlist.m3u8
+#WiiTV-MAX:2048000
+#EXTINF:-1 tvg-logo="https://i.imgur.com/hM4yKMn.png" group-title="Películas",RiffTrax
+https://wurlrifftrax.global.transmit.live/hls/68222b9cbe836edbe6f39e74/playlist.m3u8
 #WiiTV-MAX:1192000
 #EXTINF:-1 tvg-id="RotanaCinemaKSA.sa" tvg-name="Rotana Cinema KSA" tvg-logo="https://i.imgur.com/pGgp38I.png" group-title="Películas",Rotana Cinema KSA
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
+#WiiTV-MAX:1192000
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pMMUvkt.png" group-title="Películas",Rotana Classic
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="rumba TV cine" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW9J1y-moi-CL2io9f_5CSDsZhNt3w4oOWrqazKULZUdL6p3LqIDmsKdJ_&s=10" group-title="Películas",rumba TV cine
 https://tv.sistemasandinos.org/rumbatv/video.m3u8
 #WiiTV-MAX:1355200
 #EXTINF:-1 tvg-id="RuntimeEspanol.us" tvg-logo="https://i.imgur.com/OMQq19N.png" group-title="Películas",Runtime Español
 https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8
+#WiiTV-MAX:2035016
+#EXTINF:-1 tvg-logo="http://img.platform.wurl.dev/channel/1566/lg/835604/LG-960x540_v1.png" group-title="Películas",Scares by Shudder
+https://wurlrainbowmedia.global.transmit.live/hls/68c49e4709574e8405506cb3/v1/amc_scaresbyshudder_1/lg_us/latest/main/hls/playlist.m3u8
+#WiiTV-MAX:2035016
+#EXTINF:-1 tvg-logo="http://img.platform.wurl.dev/channel/1845/lg/88167e/LG-960x540_v1.png" group-title="Películas",Screambox TV
+https://wurlcineverse.global.transmit.live/hls/6788648b58870f59fceabf97/v1/cinedigm_entertainment_corp_screamboxtv_1/lg_us/latest/main/hls/playlist.m3u8
 #WiiTV-MAX:1821600
 #EXTINF:-1 tvg-name="ScreamIN" tvg-logo="https://i.imgur.com/tGmKbil.png" group-title="Películas",ScreamIN
 https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8
+#WiiTV-MAX:1782040
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/resized_images/STMVS/resized_fd909da829fc7e83013b912eb55fa9db08f4724c0544dbfd9fc27cdea02335e3_gracenotedeadreckoningnologo1920x1080jpg_400_225.png" group-title="Películas",Shout! Movies
+https://amg00163-amg00163c15-lg-us-7501.playouts.now.amagi.tv/playlist/amg00163-shoutfactory1-shoutmovies-lgus/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Showtime_Family_Zone.svg/960px-Showtime_Family_Zone.svg.png" group-title="Películas",Showtime Family Zone
+http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
 #EXTINF:-1 tvg-name="SL 1" tvg-logo="https://i.imgur.com/n9cuM2W.jpg" group-title="Películas",SL 1
 https://slonehls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="SL 2" tvg-logo="https://i.imgur.com/BVuUx5R.jpg" group-title="Películas",SL 2
@@ -589,13 +679,20 @@ https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/
 #WiiTV-MAX:1297200
 #EXTINF:-1 tvg-name="South Station" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3800008CX_20260325T012316SQUARE.png" group-title="Películas",South Station
 https://cc-yw7ztecy8do3q.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/SS_IN.m3u8
+#WiiTV-MAX:2635600
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6NUpxhr.png" group-title="Películas",Star Channel International
+https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8
 #WiiTV-MAX:1560000
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us" tvg-name="Star Channel Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Películas",Star Channel Latin America
 http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
 #EXTINF:-1 tvg-name="Star Family" tvg-logo="https://i.imgur.com/eGuGHnZ.png" group-title="Películas",Star Family
 https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpDkrmT.png" group-title="Películas",TCM Latin America South
+http://45.171.64.30:6060/play/a014/index.m3u8
 #EXTINF:-1 tvg-name="Tele Clásicos" tvg-logo="https://i.imgur.com/l3rdme1.png" group-title="Películas",Tele Clásicos
 https://183.giatvcdn.com/giatvplayout7/giatv-211454/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/WZeMZNy.png" group-title="Películas",TeleNostalgia
+http://38.134.250.110:8000/play/a01q/index.m3u8
 #EXTINF:-1 tvg-name="TerrorTV" tvg-logo="https://gia.tv/streams/pptv/212244.png?1790729831" group-title="Películas",TerrorTV
 https://183.giatvcdn.com/giatvplayout7/giatv-212244/playlist.m3u8
 #WiiTV-MAX:1192000
@@ -604,6 +701,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/play
 #WiiTV-MAX:1297200
 #EXTINF:-1 tvg-name="The Movie Club +2" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN40000100Y_20260204T004058SQUARE.png" group-title="Películas",The Movie Club +2
 https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ytipwjqub3kf8/TMC2_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bjcpeVH.png" group-title="Películas",Timeless TV
+https://timelesstv1.b-cdn.net/hls/TimelessTV.m3u8
 #WiiTV-MAX:2035016
 #EXTINF:-1 tvg-name="Todo Cine" tvg-logo="https://i.ibb.co/fz6bFWLw/Logo-estatico-full-color-1-e1738953849431.png" group-title="Películas",Todo Cine
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-644c446d7472b186783f359e.m3u8?x-plex-token=PAJPssNuqYz84qKe6xog
@@ -616,9 +715,16 @@ https://cdn.mycloudstream.io/hls/live/broadcast/l3vslw4i/index.m3u8
 http://38.210.105.10:8000/play/a0hv/index.m3u8
 #EXTINF:-1 tvg-id="WarnerChannel.us" tvg-name="Warner Channel Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" group-title="Películas",Warner Channel Colombia
 http://38.134.250.110:8000/play/a029/index.m3u8
+#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/UxJ6sG6LdpaAXZOvR8EJyYa9PVx3gZWzetMe6MKHeguGSyyDHBDzKX5gN6Z75cQCni609w3YyuLSlE5qWPhG-Q" group-title="Películas",Wayanad Vision Movies
+https://online.wayanadvision.in/hls/wvmovies.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-logo="https://cdn-01.watch4.com/01/1720621000_wedo-amor_white_logo.png" group-title="Películas",wedotv Amor
+https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8
 #WiiTV-MAX:1686360
 #EXTINF:-1 tvg-name="wedotv Movies UK" tvg-logo="https://i.imgur.com/GYw6dpI.png" group-title="Películas",wedotv Movies UK
 https://videosolu-w4freemovies-samsunguk-jpmp3.amagi.tv/playlist/videosolu-w4freemovies-samsunguk/playlist.m3u8
+#EXTINF:-1 group-title="Películas",WOW Movies
+https://183.giatvcdn.com/giatv/giatv-wowmovies/wowmovies/playlist.m3u8
 #WiiTV-MAX:1200000
 #EXTINF:-1 tvg-id="WuTangCollection.us" tvg-name="Wu Tang Collection" tvg-logo="https://i.imgur.com/sz55sBl.png" group-title="Películas",Wu Tang Collection
 https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_channelId=99991745
@@ -929,6 +1035,8 @@ https://scl.edge.grupoz.cl/torococotv/live/playlist.m3u8
 https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8
 #EXTINF:-1 tvg-name="Vepaco Television" tvg-logo="https://www.coolstreaming.us/img/ch/image24630260840.webp" group-title="Venezuela",Vepaco Television
 https://cloud.fastchannel.es/manifiest/hls/prog9/vepacotv.m3u8
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZBCINEMA.png" group-title="Películas",ZB Cinema
+https://server.zillarbarta.com/ZBCINEMA/index.m3u8
 # ---- España ----
 #EXTINF:-1 tvg-name="1Muz Bielorrusia" tvg-logo="https://graph.facebook.com/onemusicchannel/picture?width=200&height=200" group-title="España",1Muz Bielorrusia
 http://hz1.teleport.cc/HLS/SD.m3u8
@@ -1870,6 +1978,9 @@ https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8
 #WiiTV-MAX:2199524
 #EXTINF:-1 tvg-id="48Hours.us" tvg-name="48 Hours" tvg-logo="https://images.pluto.tv/channels/6176f39e709f160007ec61c3/colorLogoPNG.png" group-title="Series",48 Hours
 https://dai.google.com/linear/hls/event/JUr94WL2QAiVpGNHY5n5dA/master.m3u8
+#WiiTV-MAX:2035016
+#EXTINF:-1 tvg-logo="http://img.platform.wurl.dev/channel/393/lg/9045f5/LG-400x225_v3.png" group-title="Series",A&E Crime 360
+https://aenetworks.global.transmit.live/hls/68b76f7c793640e982cd670c/v1/aenetworks_crime360_1/lg_us/latest/main/hls/playlist.m3u8
 #WiiTV-MAX:1398909
 #EXTINF:-1 tvg-logo="https://i.imgur.com/TOB9vmW.png" group-title="Series",AFV
 https://linear-1208.frequency.stream/mt/vizio/1208/hls/master/playlist.m3u8
@@ -1885,6 +1996,9 @@ https://amc-allweddings-1-us.xumo.wurl.tv/playlist.m3u8
 #WiiTV-MAX:1363709
 #EXTINF:-1 tvg-name="Always Funny Videos" tvg-logo="https://i.imgur.com/vfdN5Xl.png" group-title="Series",Always Funny Videos
 https://d24l3uppudokci.cloudfront.net/playlist.m3u8
+#WiiTV-MAX:2745600
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD42000250Q_20260901T055738SQUARE.png" group-title="Series",American Crimes
+https://jmp2.uk/stvp-USBD42000250Q
 #WiiTV-MAX:1686360
 #EXTINF:-1 tvg-id="AngerManagementChannel.us" tvg-name="Anger Management Channel" tvg-logo="https://i.imgur.com/VXZgrNy.png" group-title="Series",Anger Management Channel
 https://amg00353-lionsgatestudio-angermgmt-samsungau-o9jg9.amagi.tv/playlist/amg00353-lionsgatestudio-angermgmt-samsungau/playlist.m3u8
@@ -1902,12 +2016,30 @@ https://avaserieshls.wns.live/hls/stream.m3u8
 #WiiTV-MAX:2471040
 #EXTINF:-1 tvg-name="Bab Al Hara" tvg-logo="https://i.imgur.com/QtlnZbq.png" group-title="Series",Bab Al Hara
 https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
+#WiiTV-MAX:2048000
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4500009VV_20260421T143330SQUARE.png" group-title="Series",BBC Comedy
+https://jmp2.uk/stvp-US4500009VV
 #WiiTV-MAX:1686360
 #EXTINF:-1 tvg-name="BBC Drama" tvg-logo="https://i.imgur.com/HctHhLL.png" group-title="Series",BBC Drama
 https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
+#WiiTV-MAX:1315600
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3700005GP_20260916T005112SQUARE.png" group-title="Series",BBC Drama Classics
+https://jmp2.uk/stvp-US3700005GP
 #WiiTV-MAX:1363709
 #EXTINF:-1 tvg-name="BBC Drama US" tvg-logo="https://i.imgur.com/HctHhLL.png" group-title="Series",BBC Drama US
 https://linear-938.frequency.stream/mt/vizio/938/hls/master/playlist.m3u8
+#WiiTV-MAX:1421200
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2500009PQ_20261008T213604SQUARE.png" group-title="Series",BET x Tyler Perry Comedy
+https://jmp2.uk/stvp-US2500009PQ
+#WiiTV-MAX:1315600
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2500008CV_20261120T223724SQUARE.png" group-title="Series",BET x Tyler Perry Drama
+https://jmp2.uk/stvp-US2500008CV
+#WiiTV-MAX:2120800
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB37000128Y_20251111T012218SQUARE.png" group-title="Series",Bloodline Detectives
+https://jmp2.uk/stvp-GB37000128Y
+#WiiTV-MAX:1315600
+#EXTINF:-1 tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=225&url=https://images.frequency.com/video/7521038024800433752/solid/rectangle/w1920_h1080/1w1yd3qkguwuu1mnzedgg7lm9g.jpg" group-title="Series",BritBox Mysteries
+https://linear-796.frequency.stream/dist/lg-us/796/hls/master/playlist.m3u8
 #WiiTV-MAX:2081040
 #EXTINF:-1 tvg-logo="https://image-resizer-cloud-cdn.cms.api.canela.tv/image/3052A289-026D-43E2-A4E5-577140AAA881/0-16x9.jpg?width=160&updatedTime=0&dt=Web" group-title="Series",Canela Acción Mexicana
 https://amg00658-amg00658c104-canelatv-international-7980.playouts.now.amagi.tv/playlist.m3u8
@@ -1926,6 +2058,9 @@ https://amg00658-amg00658c100-canelatv-international-7939.playouts.now.amagi.tv/
 #WiiTV-MAX:2081040
 #EXTINF:-1 tvg-logo="https://i.ibb.co/SwL4NQvW/0-16x9-5.png" group-title="Series",Canela Secretos
 https://amg00658-amg00658c117-canelatv-us-11650.playouts.now.amagi.tv/ts-us-e2-n1/playlist/amg00658-canelamediafast-channele-canelatvus/playlist.m3u8
+#WiiTV-MAX:2560800
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200043OK_20261210T171333SQUARE.png" group-title="Series",CBC Comedy
+https://jmp2.uk/stvp-CABD1200043OK
 #WiiTV-MAX:2433860
 #EXTINF:-1 tvg-id="CelebrityNameGame.us" tvg-name="Celebrity Name Game" tvg-logo="https://provider-static.plex.tv/epg/cms/production/773232e1-5c36-490b-922e-e5be8ec12eb2/celebrityd5796a3e14bf45513f7b3071b90d030.png" group-title="Series",Celebrity Name Game
 https://amg00353-amg00353c19-xumo-us-2608.playouts.now.amagi.tv/lionsgate-clbng/playlist.m3u8
@@ -1936,24 +2071,57 @@ https://linear-11.frequency.stream/dist/glewedtv/11/hls/master/playlist.m3u8
 https://cityeden.catcast.tv/content/38354/index.m3u8
 #EXTINF:-1 tvg-name="City Eden TeleNovella" tvg-logo="https://i.imgur.com/mT5liTh.png" group-title="Series",City Eden TeleNovella
 https://cityeden.catcast.tv/content/46209/index.m3u8
+#WiiTV-MAX:2225152
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1700019P7_20261201T052855SQUARE.png" group-title="Series",CJ ENM K-Novelas en Espanol
+https://jmp2.uk/stvp-US1700019P7
 #WiiTV-MAX:2000000
 #EXTINF:-1 tvg-name="CNBC-e" tvg-logo="https://s.cnbce.com/dist/images/logo-nav.png" group-title="Series",CNBC-e
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
+#WiiTV-MAX:1315600
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD7000145C_20241210T013825SQUARE.png" group-title="Series",Comedy Dynamics
+https://jmp2.uk/stvp-USBD7000145C
+#WiiTV-MAX:2890800
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD1300003VN_20241022T050520SQUARE.png" group-title="Series",Corazón
+https://jmp2.uk/stvp-ESBD1300003VN
 #WiiTV-MAX:1926804
 #EXTINF:-1 tvg-logo="https://image-resizer-cloud-cdn.cms.api.canela.tv/image/3052A289-026D-43E2-A4E5-577140AAA898/0-16x9.jpg?width=160&updatedTime=0&dt=Web" group-title="Series",Corazón TV Azteca
 https://amg00658-amg00658c57-canelatv-international-5437.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-corazontvaztecaappta-canelatvinternational/playlist.m3u8
 #WiiTV-MAX:2225152
 #EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700003C6_20250826T004843SQUARE.png" group-title="Series",Coreano by CJ ENM
 https://jmp2.uk/stvp-ES1700003C6
+#WiiTV-MAX:1315600
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD260000189_20250107T030614SQUARE.png" group-title="Series",Crime & Justice
+https://jmp2.uk/stvp-GBBD260000189
+#WiiTV-MAX:2035016
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAK3508703A_20261009T160516SQUARE.png" group-title="Series",Crime 24/7
+https://jmp2.uk/stvp-USAK3508703A
 #WiiTV-MAX:1192000
 #EXTINF:-1 tvg-id="CrimeDistrict.fr" tvg-name="Crime District" tvg-logo="https://i.imgur.com/WQJ6Lbk.png" group-title="Series",Crime District
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playlist.m3u8
+#WiiTV-MAX:2035016
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB52000236D_20261202T223057SQUARE.png" group-title="Series",Crime ThrillHer
+https://jmp2.uk/stvp-USBB52000236D
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES33000025N_20250715T004330SQUARE.png" group-title="Series",Crimen & Historia
+https://jmp2.uk/stvp-ES33000025N
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3300001MC_20241210T052636SQUARE.png" group-title="Series",Crimenes Reales
+https://jmp2.uk/stvp-ES3300001MC
+#WiiTV-MAX:2035016
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB5200022PY_20250805T005746SQUARE.png" group-title="Series",Crimes Cults Killers
+https://jmp2.uk/stvp-USBB5200022PY
+#WiiTV-MAX:2560800
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES400002P5_20261124T072646SQUARE.png" group-title="Series",Cuéntame cómo pasó
+https://jmp2.uk/stvp-ES400002P5
 #WiiTV-MAX:1928000
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KwiMqHN.png" group-title="Series",Daily Drama Channel
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/daily_drama/live.livx/playlist.m3u8
 #WiiTV-MAX:1686360
 #EXTINF:-1 tvg-id="DealorNoDeal.us" tvg-name="Deal or No Deal" tvg-logo="https://i.imgur.com/lZvNXA1.png" group-title="Series",Deal or No Deal
 https://amg00627-banijaygroup-dealornodeal-samsungau-si7xg.amagi.tv/playlist/amg00627-banijaygroup-dealornodeal-samsungau/playlist.m3u8
+#WiiTV-MAX:1200000
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB900005KI_20250708T031725SQUARE.png" group-title="Series",Demand Drama
+https://jmp2.uk/stvp-GB900005KI
 #WiiTV-MAX:2433860
 #EXTINF:-1 tvg-id="DesignatedSurvivor.us" tvg-name="Designated Survivor" tvg-logo="https://provider-static.plex.tv/epg/cms/production/6f31f52b-2b65-49eb-91e5-52e07edd1927/DesignatedSurvivor_Plex_1500x1000_Logo_Dark.png" group-title="Series",Designated Survivor
 https://amg00353-amg00353c40-xumo-us-4839.playouts.now.amagi.tv/playlist.m3u8
@@ -1969,15 +2137,24 @@ https://pb-ffpxvjshv4rxx.akamaized.net/Dog_Whisperer_with_Cesar_Millan.m3u8
 #WiiTV-MAX:1686360
 #EXTINF:-1 tvg-id="DontTellTheBride.uk" tvg-name="Don't Tell The Bride" tvg-logo="https://i.imgur.com/h0bc3Fa.png" group-title="Series",Don't Tell The Bride
 https://amg00426-lds-amg00426c15-samsung-au-3684.playouts.now.amagi.tv/playlist.m3u8
+#WiiTV-MAX:1375583
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3000002OC_20260421T141819SQUARE.png" group-title="Series",Dramon
+https://jmp2.uk/stvp-USAJ3000002OC
 #WiiTV-MAX:2048000
 #EXTINF:-1 tvg-logo="https://i.imgur.com/EldlmTp.png" group-title="Series",Dry Bar Comedy
 https://drybar-drybarcomedy-1-us.samsung.wurl.tv/playlist.m3u8
 #WiiTV-MAX:1686360
 #EXTINF:-1 tvg-id="DuckDynasty.us" tvg-name="Duck Dynasty" tvg-logo="https://i.imgur.com/vMcSlwm.png" group-title="Series",Duck Dynasty
 https://amg00276-amg00276c2-samsung-gb-3485.playouts.now.amagi.tv/playlist.m3u8
+#WiiTV-MAX:2048000
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA1400006NP_20260210T035845SQUARE.png" group-title="Series",FailArmy
+https://jmp2.uk/stvp-ESBA1400006NP
 #WiiTV-MAX:1686360
 #EXTINF:-1 tvg-id="FearFactor.us" tvg-name="Fear Factor" tvg-logo="https://i.imgur.com/CIYnLWz.png" group-title="Series",Fear Factor
 https://amg00627-banijaygroup-fearfactor-samsungau-9vdod.amagi.tv/playlist/amg00627-banijaygroup-fearfactor-samsungau/playlist.m3u8
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2600001MC_20250722T005647SQUARE.png" group-title="Series",Forensic Files
+https://jmp2.uk/stvp-ES2600001MC
 #WiiTV-MAX:1249600
 #EXTINF:-1 tvg-id="FrequenceNovelas.fr" tvg-name="Frequence Novelas" tvg-logo="https://i.imgur.com/fEjNAps.png" group-title="Series",Frequence Novelas
 https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8
@@ -2002,6 +2179,9 @@ https://bbc-impossible-1-us.roku.wurl.tv/playlist.m3u8
 #WiiTV-MAX:1387360
 #EXTINF:-1 tvg-id="InsideCrime.us" tvg-name="Inside Crime" tvg-logo="https://i.imgur.com/wvQYWsj.png" group-title="Series",Inside Crime
 https://aenetworks-insidecrime-rakuten.amagi.tv/playlist.m3u8
+#WiiTV-MAX:2199524
+#EXTINF:-1 tvg-logo="http://img.platform.wurl.dev/channel/1116/lg/c1228b/LG-400x225_v2.png" group-title="Series",ION
+https://wurlewscripps.global.transmit.live/hls/68962b3c9b574d4b1045a55a/v1/scripps_ion_1/lg_us/latest/main/hls/playlist.m3u8
 #WiiTV-MAX:1782040
 #EXTINF:-1 tvg-id="JohnnyCarsonTV.us" tvg-name="Johnny Carson TV" tvg-logo="https://i.imgur.com/KBTqpJ7.png" group-title="Series",Johnny Carson TV
 https://vizioaaaa-johnnycarson-vizio-8fyqr.amagi.tv/playlist/vizioAAAA-johnnycarson-vizio/playlist.m3u8
@@ -2025,6 +2205,9 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-cane
 https://amg00375-amg00375c14-vizio-us-9816.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/CRP3YudPa55QypbDnIvuh3erLZTsn2HK8ESR-2fJFFiLJVf7US2CKQELCKK_UowmHA3wCjAdxg=s512-c-k-c0x00ffffff-no-rj" group-title="Series",Law & Crime
 https://a-cdn.klowdtv.com/live3/law_720p/playlist.m3u8
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1600006S8_20260721T035558SQUARE.png" group-title="Series",LOL España
+https://jmp2.uk/stvp-ES1600006S8
 #WiiTV-MAX:1686360
 #EXTINF:-1 tvg-id="LoveThyNeighbor.us" tvg-name="Love Thy Neighbor" tvg-logo="https://i.imgur.com/tBPSVDr.png" group-title="Series",Love Thy Neighbor
 https://amg00353-amg00353c48-vizio-us-8534.playouts.now.amagi.tv/playlist.m3u8
@@ -2034,6 +2217,9 @@ https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
 #WiiTV-MAX:1686360
 #EXTINF:-1 tvg-id="McLeodsDaughters.us" tvg-name="McLeod's Daughters" tvg-logo="https://i.imgur.com/q4BBDzw.png" group-title="Series",McLeod's Daughters
 https://amg00627-amg00627c5-samsung-nz-2807.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mcleodsdaughters-samsungnz/playlist.m3u8
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB3600001XM_20251202T002708SQUARE.png" group-title="Series",Medical Detectives
+https://jmp2.uk/stvp-GB3600001XM
 #WiiTV-MAX:921600
 #EXTINF:-1 tvg-id="MidsomerMurders.us" tvg-name="Midsomer Murders" tvg-logo="https://i.imgur.com/VFqfyfY.png" group-title="Series",Midsomer Murders
 https://all3media-midsomer-1-us.roku.wurl.tv/playlist.m3u8
@@ -2055,6 +2241,9 @@ https://d2bog959vw5xq.cloudfront.net/playlist/amg00627-banijayfast-mythbusters-s
 #WiiTV-MAX:1686360
 #EXTINF:-1 tvg-id="Nosey.us" tvg-name="Nosey" tvg-logo="https://i.imgur.com/i5doCQK.png" group-title="Series",Nosey
 https://nosey-intl-1-samsungau.amagi.tv/playlist.m3u8
+#WiiTV-MAX:1600800
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US27000033D_20260421T142005SQUARE.png" group-title="Series",Novelas Turcas
+https://jmp2.uk/stvp-US27000033D
 #WiiTV-MAX:1927200
 #EXTINF:-1 tvg-logo="https://image-resizer-cloud-cdn.cms.api.canela.tv/image/3052A289-026D-43E2-A4E5-577140AAA901/0-16x9.jpg?width=160&updatedTime=0&dt=Web" group-title="Series",Novelísima
 https://amg00658-amg00658c60-canelatv-international-5442.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-novelisimaappta-canelatvinternational/playlist.m3u8
@@ -2074,18 +2263,33 @@ https://d3mr43kyql7wgk.cloudfront.net/PBS_Nature.m3u8
 https://amg02333-pbs-amg02333c6-vizio-us-4416.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Persiana Series" group-title="Series",Persiana Series
 https://onehls.persiana.live/hls/stream.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-logo="https://d31l2nn7dlh4li.cloudfront.net/amg00353/resized_images/resized_af379a180a9d24d18613a39d6365b625dc70021f50362db7bf3766c8cf27b7bc_savinghopelandscapejpg_400_225.png" group-title="Series",Pulse
+https://amg00353-amg00353c89-amgplt0023.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg00353-amg00353c89-amgplt0023/playlist.m3u8
+#WiiTV-MAX:1600800
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US270000298_20260421T142000SQUARE.png" group-title="Series",¿Qué Culpa Tiene Fatmagül?
+https://jmp2.uk/stvp-US270000298
 #WiiTV-MAX:1790800
 #EXTINF:-1 tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/81260d9f-23aa-4dd7-86c1-a898cab5379f.jpeg" group-title="Series",Rakuten VIKI (SUB)
 https://b8ee598f.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX1Jha3V0ZW5WaWtpX0hMUw/manifest.m3u8
 #WiiTV-MAX:2048000
 #EXTINF:-1 tvg-name="Rakuten Viki Poland" tvg-logo="https://i.imgur.com/pbyd1g2.png" group-title="Series",Rakuten Viki Poland
 https://fd18f1cadd404894a31a3362c5f319bd.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_RakutenViki-1/playlist.m3u8
+#WiiTV-MAX:1861200
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3600001Y7_20260622T063730SQUARE.png" group-title="Series",Rebelde
+https://jmp2.uk/stvp-ES3600001Y7
+#WiiTV-MAX:1200000
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB2400012R9_20261006T034154SQUARE.png" group-title="Series",Red Rock
+https://jmp2.uk/stvp-GB2400012R9
 #WiiTV-MAX:2577260
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ofairB5.png" group-title="Series",Retro TV
 https://freecast-lukentvlive.vgcdn.net/out/v1/665e9f91614b43b0a0654e9317f1d9f3/index.m3u8
 #WiiTV-MAX:1193596
 #EXTINF:-1 tvg-name="REV'N Action" tvg-logo="https://i.imgur.com/xsm8mMd.png" group-title="Series",REV'N Action
 https://freecast-lukentvlive.vgcdn.net/out/v1/a4f31f297fc5440f814bd2cffd77e689/index.m3u8
+#WiiTV-MAX:1152000
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3300006QL_20261026T043207SQUARE.png" group-title="Series",RTVE La Promesa
+https://jmp2.uk/stvp-ES3300006QL
 #WiiTV-MAX:1927200
 #EXTINF:-1 tvg-logo="https://i.ibb.co/BHZx2pHH/Runtime-Cine-y-Series-en-directo-Online.png" group-title="Series",RUN:TIME Cine y Series
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=12857
@@ -2107,6 +2311,15 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=12863
 #WiiTV-MAX:1927200
 #EXTINF:-1 tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_thriller_16x9.jpg" group-title="Series",RUN:TIME Thriller
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=12864
+#WiiTV-MAX:2048000
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4400006IX_20261201T052833SQUARE.png" group-title="Series",Series K Edge
+https://jmp2.uk/stvp-US4400006IX
+#WiiTV-MAX:2048000
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4300002FK_20261201T052827SQUARE.png" group-title="Series",Series K Heart
+https://jmp2.uk/stvp-US4300002FK
+#WiiTV-MAX:2048000
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US440000708_20261201T052839SQUARE.png" group-title="Series",Series K Legacy
+https://jmp2.uk/stvp-US440000708
 #WiiTV-MAX:2048000
 #EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES200041FT_20260127T040140SQUARE.png" group-title="Series",Series K-Comedia Romántica
 https://jmp2.uk/stvp-ES200041FT
@@ -2142,6 +2355,11 @@ http://wms.shared.streamshow.it/supertv/mp4:supertv/playlist.m3u8
 #WiiTV-MAX:1686360
 #EXTINF:-1 tvg-id="Survivor.us" tvg-name="Survivor" tvg-logo="https://i.imgur.com/Zz9SgY8.png" group-title="Series",Survivor
 https://amg00627-amg00627c16-samsung-nz-2811.playouts.now.amagi.tv/playlist/amg00627-banijayfast-survivor-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/cIvfnsa.jpg" group-title="Series",Telered Televisión
+https://k20.usastreams.com:8081/telered/index.m3u8
+#WiiTV-MAX:2048000
+#EXTINF:-1 group-title="Series",Televisa Telenovelas
+https://televisa-televisa-1-it.samsung.wurl.tv/playlist.m3u8
 #WiiTV-MAX:1363709
 #EXTINF:-1 tvg-logo="" group-title="Series",The Archive
 https://linear-1080.frequency.stream/dist/cineverse/1080/hls/master/playlist.m3u8
@@ -2151,6 +2369,9 @@ https://d1i3g4v4xlfhad.cloudfront.net/The_Asylum.m3u8
 #WiiTV-MAX:1782040
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1a03FlX.png" group-title="Series",The Carol Burnett Show
 https://vizioaaaa-carol-burnett-vizio-xam92.amagi.tv/playlist/vizioAAAA-carol-burnett-vizio/playlist.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/resized_images/THCONS/resized_56bc5edd04610ba289b0c6b1d4e35bc9cc095f5555c522c55cf13623a434babd_theconnerslandscapejpg_400_225.png" group-title="Series",The Conners
+https://amg00353-amg00353c36-lg-us-6064.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-theconners-lgus/playlist.m3u8
 #WiiTV-MAX:2048000
 #EXTINF:-1 tvg-id="TheWalkingDeadUniverse.us" tvg-name="The Walking Dead Universe" tvg-logo="https://i.imgur.com/IwJ5Pnc.png" group-title="Series",The Walking Dead Universe
 https://amc-twdfanexperience-1-us.vizio.wurl.tv/playlist.m3u8
@@ -2163,6 +2384,9 @@ https://42bea5f2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW
 #WiiTV-MAX:2240000
 #EXTINF:-1 tvg-id="TlnovelasLatinAmerica.mx" tvg-name="Tlnovelas Latin America" tvg-logo="https://i.imgur.com/Rvm38Mu.png" group-title="Series",Tlnovelas Latin America
 http://138.121.15.230:9002/TELENOVELAS/index.m3u8
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1600004JV_20250819T033248SQUARE.png" group-title="Series",Todo Crimen
+https://jmp2.uk/stvp-ES1600004JV
 #WiiTV-MAX:2500000
 #EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES440000327_20260120T031340SQUARE.png" group-title="Series",Todo Drama
 https://jmp2.uk/stvp-ES440000327
@@ -2178,6 +2402,15 @@ https://b6cca454.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3
 #WiiTV-MAX:1686360
 #EXTINF:-1 tvg-name="True Crime Network" tvg-logo="https://www.truecrimenetworktv.com/sites/all/themes/jntheme/images/tcnetwork-logo-main.png" group-title="Series",True Crime Network
 https://amg00979-amg00979c1-firetv-us-3622.playouts.now.amagi.tv/playlist.m3u8
+#WiiTV-MAX:2560800
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200007HY_20260421T140646SQUARE.png" group-title="Series",True Crime Now
+https://jmp2.uk/stvp-CABD1200007HY
+#WiiTV-MAX:2120800
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD1100007AC_20250107T030816SQUARE.png" group-title="Series",True Crime UK
+https://jmp2.uk/stvp-GBBD1100007AC
+#WiiTV-MAX:2035016
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US46000120T_20260811T043638SQUARE.png" group-title="Series",TV One Crime & Justice
+https://jmp2.uk/stvp-US46000120T
 #EXTINF:-1 tvg-id="TVEStar.es" tvg-name="TVE Star" tvg-logo="https://i.ibb.co/j98NY8Mr/starcolor.png" group-title="Series",TVE Star
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_576.m3u8
 #WiiTV-MAX:1200000
@@ -2186,6 +2419,12 @@ https://d31z96rdrmwfsp.cloudfront.net/master.m3u8
 #WiiTV-MAX:1928000
 #EXTINF:-1 tvg-name="Viva Telenovelas" tvg-logo="https://static.g-cdn.app/streams/viva-il.png" group-title="Series",Viva Telenovelas
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8
+#WiiTV-MAX:1200000
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABC2300007YT_20261211T202704SQUARE.png" group-title="Series",Western Bound
+https://jmp2.uk/stvp-CABC2300007YT
+#WiiTV-MAX:1200000
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB24000118Y_20260929T041715SQUARE.png" group-title="Series",Wild at Heart
+https://jmp2.uk/stvp-GB24000118Y
 # ---- Animación ----
 #EXTINF:-1 tvg-name="6 Wise Tv" group-title="Animación",6 Wise Tv
 https://edge.enhdtv.com/8150/index.m3u8
