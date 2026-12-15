@@ -8,11 +8,11 @@ app_size=2829712
 app_sha256=347670b4a282f06e0ba1a34e123028730d4a5f4904dad5efa52cf80fe7fd462d
 
 # --- Lista de canales ---
-channels_version=2026.12.14.11
+channels_version=2026.12.14.12
 channels_url=https://raw.githubusercontent.com/cesarimm3331/WiiTV/main/channels.m3u
 channels_size=219757
-channels_sha256=5de703fb437d77cadf7cf260dff87c7533293f834f4be588409ca350a861904e
+channels_sha256=a18d5dc52476001a6b95cd8b27a32dbb9937c5fead11cb195c3fdb13b3826198
 
 # --- Notas de la version ---
-notes_es=944 canales: seccion Nuevo con peliculas en espanol
-notes_en=944 channels: Nuevo section with Spanish movies
+notes_es=944 canales: arreglo de Dreiko TV
+notes_en=944 channels: Dreiko TV fix
