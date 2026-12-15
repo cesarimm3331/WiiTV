@@ -2428,6 +2428,9 @@ https://jmp2.uk/stvp-GB24000118Y
 # ---- Animación ----
 #EXTINF:-1 tvg-name="6 Wise Tv" group-title="Animación",6 Wise Tv
 https://edge.enhdtv.com/8150/index.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/abcau/Lglogos/ABC-Kids-Logo-400x200px.png" group-title="Animación",ABC Kids Australia
+https://amg00672-amg00672c12-amgplt0023.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg00672-amg00672c12-amgplt0023/playlist.m3u8?coppa=0&network_name=ABCAU
 #WiiTV-MAX:1861200
 #EXTINF:-1 tvg-name="ADN TV+" tvg-logo="https://i.imgur.com/HQZQyWt.png" group-title="Animación",ADN TV+
 https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
@@ -2445,6 +2448,9 @@ http://animezonetv.net:81/live_hls/animetest/index.m3u8
 https://jmp2.uk/stvp-ES17000065P
 #EXTINF:-1 tvg-logo="https://1000logos.net/wp-content/uploads/2022/09/BabyFirstTV-Logo.png" group-title="Animación",BabyFirst
 http://181.119.177.253:8000/play/a06c/index.m3u8
+#WiiTV-MAX:2657600
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD490000209_20260414T005516SQUARE.png" group-title="Animación",Barbie and Friends
+https://jmp2.uk/stvp-USBD490000209
 #EXTINF:-1 tvg-name="Best Clasicos TV" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3896-294x165-FFFFFF.jpg" group-title="Animación",Best Clasicos TV
 https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Animación",Botflix Kids
@@ -2452,6 +2458,9 @@ https://hls.botflix.tv/kids/index.m3u8
 #WiiTV-MAX:2200000
 #EXTINF:-1 tvg-name="Botflix TV" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" group-title="Animación",Botflix TV
 https://hls.botflix.tv/tv/index.m3u8
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4800002OZ_20261124T074023SQUARE.png" group-title="Animación",Caillou
+https://jmp2.uk/stvp-ES4800002OZ
 #EXTINF:-1 tvg-name="Canal LMS" tvg-logo="https://neotv.energeek.cl/assets/img/channels/lms.png" group-title="Animación",Canal LMS
 https://183.giatvcdn.com/ssh101/ssh101/canallms/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal Locomotion - Segunda señal" tvg-logo="https://web.archive.org/web/20240509182044if_/https://pbs.twimg.com/profile_images/1744338643957780480/24Kv02RD_400x400.jpg" group-title="Animación",Canal Locomotion - Segunda señal
@@ -2459,29 +2468,55 @@ https://183.giatvcdn.com/giatvplayout7/giatv-210075/playlist.m3u8
 #WiiTV-MAX:2719024
 #EXTINF:-1 tvg-name="Cartoon Cartoons" tvg-logo="https://cartooncartoons.thatsoretro.com/logo" group-title="Animación",Cartoon Cartoons
 https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
+#WiiTV-MAX:2616415
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Animación",Cartoon Network Asia
+https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Animación",Cartoon Network Latinoamérica
 https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8
+#WiiTV-MAX:2616415
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="Animación",Cartoonito Asia
+http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="Animación",Cartoonito Brasil
+https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8
 #EXTINF:-1 tvg-name="Cartoonito HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="Animación",Cartoonito HD
 http://190.61.101.11:7050/play/a08d/index.m3u8?hls
 #EXTINF:-1 tvg-name="Cinderella Boy 24/7" tvg-logo="https://gia.tv/streams/pptv/210932.jpg?1796249237" group-title="Animación",Cinderella Boy 24/7
 https://183.giatvcdn.com/giatvplayout7/giatv-210932/playlist.m3u8
+#WiiTV-MAX:3071200
+#EXTINF:-1 tvg-logo="https://i.ibb.co/vv3FC2Nv/clan.png" group-title="Animación",Clan España
+https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
 #EXTINF:-1 tvg-name="Clan Internacional Americas (ES)" tvg-logo="https://i.ibb.co/vv3FC2Nv/clan.png" group-title="Animación",Clan Internacional Americas (ES)
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/clan_int_main_1080.m3u8
 #EXTINF:-1 tvg-name="CN City" tvg-logo="https://cncity.live/assets/logo.png" group-title="Animación",CN City
 https://envivo.cncity.live/hls/envivo.m3u8
+#WiiTV-MAX:2416025
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4400005EJ_20251209T004308SQUARE.png" group-title="Animación",Cry Babies
+https://jmp2.uk/stvp-ES4400005EJ
 #EXTINF:-1 tvg-name="Delmi Galicia" tvg-logo="https://gia.tv/streams/pstream/210596.png?1794536467" group-title="Animación",Delmi Galicia
 https://183.giatvcdn.com/giatvplayout7/giatv-210596/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" group-title="Animación",Discovery Kids Brasil
+https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" group-title="Animación",Discovery Kids Latinoamérica (Colombia)
 http://38.134.250.110:8000/play/a003/index.m3u8
+#EXTINF:-1 group-title="Animación",Disney Channel Latinoamérica (Centro)
+http://181.78.8.199:8000/play/a0dn/index.m3u8
 #EXTINF:-1 tvg-name="Dodo Tv 24/7" tvg-logo="https://www.chiletvapp.com/admin/uploads/mobile_69d30a4bb93e8.jpg" group-title="Animación",Dodo Tv 24/7
 https://cloud5.streaminglivehd.com:3651/hybrid/play.m3u8?ChileTv
 #WiiTV-MAX:1750000
 #EXTINF:-1 tvg-name="Dreiko TV" tvg-logo="https://i.imgur.com/k8U0e0b.png" group-title="Animación",Dreiko TV
 https://cloudvideo.servers10.com:8081/8020/index.m3u8
+#EXTINF:-1 tvg-logo="https://lge-static.ottera.tv/prod/mmm/linear_channel/anamorphic-logo/ducktv-name-white_transp_200x400.png" group-title="Animación",duckTV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=13169
+#WiiTV-MAX:2500000
+#EXTINF:-1 group-title="Animación",Dungeons & Dragons Adventures
+https://amg00461-eone-amg00461c3-firetv-us-5211.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="El Chavo Animado 24/7" tvg-logo="https://www.chiletvapp.com/panel/uploads/tv_6a8277aeb3765.jpg" group-title="Animación",El Chavo Animado 24/7
 https://hls.chiletvapp.com/elchavo/stream.m3u8
 #EXTINF:-1 tvg-name="El Hombre Araña - 24/7" tvg-logo="https://gia.tv/streams/pptv/210702.jpg?1758864551" group-title="Animación",El Hombre Araña - 24/7
 https://183.giatvcdn.com/giatvplayout7/giatv-210702/playlist.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-logo="https://preview-amagicloud-purodigital-automation-purodigital.cloudport.amagi.tv/Images/S3/purodigitalspa_Logo.png" group-title="Animación",El Reino Infantil
+https://amg17724-amg17724c1-lg-latam-11388.playouts.now.amagi.tv/ts-us-w2-n1/playlist/amg17724-purodigitalandstudioslu-elreinoinfantilspa-lglatam/playlist.m3u8?coppa=0
 #WiiTV-MAX:2327740
 #EXTINF:-1 tvg-name="Extrema Kids TV" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3027-294x165-FFFFFF.jpg" group-title="Animación",Extrema Kids TV
 https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
@@ -2493,6 +2528,12 @@ https://183.giatvcdn.com/ssh101/ssh101/foxkids2/playlist.m3u8
 https://stream.ichibantv.com:3764/hybrid/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Gwz78jZ.png" group-title="Animación",GikTVMX
 https://pistream.ddns.net/hls/stream.m3u8
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1000015RF_20260804T045917SQUARE.png" group-title="Animación",Grizzy and the Lemmings
+https://jmp2.uk/stvp-US1000015RF
+#WiiTV-MAX:1572363
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC44000072I_20260414T005527SQUARE.png" group-title="Animación",HappyKids
+https://jmp2.uk/stvp-USBC44000072I
 #WiiTV-MAX:1200000
 #EXTINF:-1 tvg-name="Hasbro Legends" tvg-logo="https://i.imgur.com/JDM9rEV.png" group-title="Animación",Hasbro Legends
 https://amg02713-amg02713c11-amgplt0852.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg02713-amg02713c11-amgplt0852/playlist.m3u8
@@ -2502,9 +2543,27 @@ https://janimotion.com/hls/janimotion/index.m3u8
 https://183.giatvcdn.com/giatv/giatv-MYJETIXRETRO/MYJETIXRETRO/playlist.m3u8
 #EXTINF:-1 tvg-name="Jetix Latino" tvg-logo="https://imgur.com/lX64Y6G.png" group-title="Animación",Jetix Latino
 https://183.giatvcdn.com/giatv/giatv-MYJETIXRETRO/MYJETIXRETRO/chunks.m3u8
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2000024KD_20260804T045841SQUARE.png" group-title="Animación",Johnny Test
+https://jmp2.uk/stvp-US2000024KD
+#WiiTV-MAX:2657600
+#EXTINF:-1 tvg-logo="https://i.imgur.com/1luzP3T.png" group-title="Animación",Kartoon Channel!
+https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8
+#WiiTV-MAX:2048000
+#EXTINF:-1 group-title="Animación",Kids TV (CA)
+https://jansonmedia-kidstv-1-ca.lg.wurl.tv/playlist.m3u8
+#WiiTV-MAX:2187900
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD3200002V5_20250307T152147SQUARE.png" group-title="Animación",La Abeja Maya
+https://jmp2.uk/stvp-ESBD3200002V5
 #WiiTV-MAX:1363709
 #EXTINF:-1 tvg-name="La Pantera Rosa 24/7" tvg-logo="https://i.imgur.com/OAdWgww.png" group-title="Animación",La Pantera Rosa 24/7
 https://linear-1069.frequency.stream/mt/plex/1069/hls/master/playlist.m3u8
+#WiiTV-MAX:2500000
+#EXTINF:-1 group-title="Animación",Las tres mellizas
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads._fw_app_bundle=&ads._fw_app_store_url=rakuten.tv&ads._fw_content_category=IAB1&ads._fw_content_genre=animation%2Cchildren&ads._fw_content_language=es&ads._fw_content_rating=tv-pg&ads._fw_deviceMake&ads._fw_device_model&ads._fw_devicetype=3-connected_tv&ads._fw_gdpr=1&ads._fw_gdpr_consent&ads._fw_is_lat=1&ads._ifa_type&ads.amznbrmid&ads.amznregion&ads.amznslots&ads.appName=RakutenTV&ads.app_version&ads.brand_name&ads.caid=IndigeniusSpanish&ads.content_livestream=0&ads.csid=zeus_es_lastresmellizas_ssai&ads.extra_eids&ads.gam_correlator&ads.google_ad_manager_nonce&ads.inv_partner_domain=rakuten.tv&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.prodq=1&ads.rakuten_content_type=live_channels&ads.rakuten_device_type=web&ads.rakuten_device_year&ads.rakuten_env=prod&ads.rakuten_market=es&ads.rakuten_pod_type=playerpage_midroll&ads.rakuten_rtv_content_id=6976&ads.rakuten_streaming_id=62b6c528-9eed-459d-a394-438f27ca42b4&ads.rakuten_user_type=visitor&ads.rtv_channel_name=las-tres-mellizas_es&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.xumo_channelId=88883128&ads.xumo_channel_id=88883128&ads.xumo_contentId=1865&ads.xumo_contentName=IndigeniusKids&ads.xumo_ifa&ads.xumo_ifaType=ppid&ads.xumo_providerId=1865&ads.xumo_providerName=las-tres-mellizas-spa-rakutentv&ads.xumo_streamId=88883128
+#WiiTV-MAX:2692322
+#EXTINF:-1 tvg-logo="https://i.imgur.com/xePwW13.png" group-title="Animación",Lego Channel
+https://dltiqboxjw21d.cloudfront.net/index.m3u8
 #EXTINF:-1 tvg-name="Logos TV Kids" tvg-logo="https://i.imgur.com/Kr3U3Ub.png" group-title="Animación",Logos TV Kids
 https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8
 #WiiTV-MAX:1478083
@@ -2520,6 +2579,9 @@ https://183.giatvcdn.com/giatv/giatv-magicplus/magicplus/playlist.m3u8
 #WiiTV-MAX:1192000
 #EXTINF:-1 tvg-id="Mangas.fr" tvg-name="Mangas" tvg-logo="https://i.imgur.com/wmmEOza.png" group-title="Animación",Mangas
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8
+#WiiTV-MAX:2657019
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB22000040Z_20260721T035934SQUARE.png" group-title="Animación",Masha & the Bear
+https://jmp2.uk/stvp-GB22000040Z
 #EXTINF:-1 tvg-logo="https://neotv.energeek.cl/assets/img/channels/max-anime-3-c.png" group-title="Animación",Max Anime (América Latina)
 https://cdnlive.klicgo.net/maxanime/live/playlist_dvr.m3u8
 #EXTINF:-1 tvg-name="Maxcine Kids" tvg-logo="https://gia.tv/streams/pptv/209909.png" group-title="Animación",Maxcine Kids
@@ -2546,14 +2608,41 @@ https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg0
 #WiiTV-MAX:1686360
 #EXTINF:-1 tvg-name="Mr Bean Animated IT" group-title="Animación",Mr Bean Animated IT
 https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8
+#WiiTV-MAX:2500000
+#EXTINF:-1 group-title="Animación",My Little Pony
+https://amg00461-eone-amg00461c7-tcl-us-6770.playouts.now.amagi.tv/playlist/amg00461-entertainmentone-mylittlepony-tclus/playlist.m3u8?dnt=%7B%7BDNT%7D%7D&app_bundle=%7B%7BappPackage%7D%7D&app_name=%7B%7BappName%7D%7D&app_store_url=%7B%7BAppStoreUrl%7D%7D&network_name=tinykernel&did=%7B%7BDID%7D%7D&device_make=%7B%7BDeviceMake%7D%7D&device_model=%7B%7BDeviceModel%7D%7D&gdpr=%7B%7BGdpr%7D%7D&us_privacy=%7B%7BUsPrivacy%7D%7D&GdprConsent=%7B%7BGdprConsent%7D%7D
+#WiiTV-MAX:2048000
+#EXTINF:-1 group-title="Animación",New Kid (MX)
+https://newidco-newkid-1-mx.lg.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" group-title="Animación",Nick Jr. HD
 http://138.99.179.64:8000/play/a03y/index.m3u8
 #EXTINF:-1 tvg-id="NickJrLatinAmerica.us" tvg-name="Nick Jr. Latin America" tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="Animación",Nick Jr. Latin America
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" group-title="Animación",Nickelodeon Global
+http://62.210.114.45:4321/stream/nickelodeonruslithuania/master.m3u8
 #EXTINF:-1 tvg-name="Pantalla Clásica" tvg-logo="https://image.winudf.com/v2/image1/Y29tLnByb2RzaXMucGFudGFsbGFjbGFzaWNhX3NjcmVlbl8wXzE2NzE4MjM4NzRfMDgy/screen-0.jpg?fakeurl=1&type=.jpg" group-title="Animación",Pantalla Clásica
 https://183.giatvcdn.com/ssh101/ssh101/pantallaclasics/playlist.m3u8
+#EXTINF:-1 group-title="Animación",PBS Kids
+https://amg02333-pbs-amg02333c6-tcl-us-5687.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Peques TV" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/04/1767647409377/6123aa5e7fc7.png" group-title="Animación",Peques TV
 https://live-evg7.tv360.bitel.com.pe/bitel/pequestv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://lge-static.ottera.tv/prod/imps/linear_channel/anamorphic-logo/400x200/pitufo_tv_400x200px.png" group-title="Animación",Pitufo TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=17317
+#WiiTV-MAX:2425049
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC3900004ED_20261208T061019SQUARE.png" group-title="Animación",Pocoyó
+https://jmp2.uk/stvp-ESBC3900004ED
+#WiiTV-MAX:1478083
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/images/pokemon/Poke%CC%81mon_Channel_Logo_Horizontal_White_400x200.png" group-title="Animación",Pokémon
+https://amg01927-wildbrain-amg01927c3-lg-us-11303.playouts.now.amagi.tv/ts-us-w2-n1/playlist/amg01927-capitolhillpublishing-pokemon-lgus/playlist.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 group-title="Animación",POP
+https://narrative-popkids-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-narrative-popkids-rakuten/CDN/master.m3u8
+#WiiTV-MAX:1157520
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD2300003S5_20251013T053506SQUARE.png" group-title="Animación",Rabbids: La invasión
+https://jmp2.uk/stvp-ESBD2300003S5
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300015BY_20260915T035100SQUARE.png" group-title="Animación",Rainbow Ruby
+https://jmp2.uk/stvp-USBD3300015BY
 #EXTINF:-1 tvg-name="Retro Cartoons" group-title="Animación",Retro Cartoons
 https://stmv3.voxtvhd.com.br/xtremaretrocartoons/xtremaretrocartoons/playlist.m3u8
 #EXTINF:-1 tvg-name="Retro TV Online" tvg-logo="https://i.imgur.com/9crh886.png" group-title="Animación",Retro TV Online
@@ -2564,11 +2653,35 @@ https://183.giatvcdn.com/giatv/giatv-retromagicochnl/retromagicochnl/playlist.m3
 https://183.giatvcdn.com/giatv/giatv-Retrotoonstv/Retrotoonstv/playlist.m3u8
 #EXTINF:-1 tvg-name="RetroX TV" tvg-logo="https://i.imgur.com/sDTp6BD.png" group-title="Animación",RetroX TV
 https://183.giatvcdn.com/giatvplayout7/giatv-209163/tracks-v1a1/mono.ts.m3u8
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300016AK_20260915T035106SQUARE.png" group-title="Animación",Rev and Roll
+https://jmp2.uk/stvp-USBD3300016AK
 #EXTINF:-1 tvg-logo="https://i.imgur.com/u3yujUd.png" group-title="Animación",Semillitas TV
 http://190.61.101.11:7050/play/a08f/index.m3u8?hls
+#WiiTV-MAX:1686360
+#EXTINF:-1 group-title="Animación",Sensical Jr.
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00722-commonsensenetw-sensical2up-vizious/playlist.m3u8
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD33000180S_20260915T035111SQUARE.png" group-title="Animación",Slugterra
+https://jmp2.uk/stvp-USBD33000180S
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC4400012QS_20260915T035056SQUARE.png" group-title="Animación",Strawberry Shortcake
+https://jmp2.uk/stvp-USBC4400012QS
+#WiiTV-MAX:2048000
+#EXTINF:-1 tvg-logo="http://img.platform.wurl.dev/channel/559/lg/d86b91/LG-400x225_v1.png" group-title="Animación",Super Simple Songs
+https://wurljansonmedia.global.transmit.live/hls/69023f1166b49dcc2386bae5/playlist.m3u8
+#WiiTV-MAX:2393072
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD5100001G0_20250729T045047SQUARE.png" group-title="Animación",SuperToons TV
+https://jmp2.uk/stvp-ESBD5100001G0
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1600007AI_20261124T074018SQUARE.png" group-title="Animación",Teletubbies
+https://jmp2.uk/stvp-ES1600007AI
 #WiiTV-MAX:1457795
 #EXTINF:-1 tvg-name="Tiguerito TV" group-title="Animación",Tiguerito TV
 https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 group-title="Animación",Tiny Pop
+https://amg01753-narrativeuk-amg01753c1-rakuten-uk-2339.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-name="Tom And Jerry" tvg-logo="https://gia.tv/streams/pptv/208314.jpg?1750373428" group-title="Animación",Tom And Jerry
 https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
 #WiiTV-MAX:2730000
@@ -2581,16 +2694,30 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=514
 https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="Animación",Tooncast
 https://streaming.onnethn.com/TOONCAST/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/JMnxswq.png" group-title="Animación",ToonGoggles (inglés)
+https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/playlist/amg01329-otterainc-toongoggles-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-name="Totoro HD" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg" group-title="Animación",Totoro HD
 https://183.giatvcdn.com/ssh101/ssh101/totorohd/playlist.m3u8
+#WiiTV-MAX:2500000
+#EXTINF:-1 group-title="Animación",Transformers
+https://amg00461-eone-amg00461c1-firetv-us-5209.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Grupo Medios Mendoza Anime" group-title="Animación",TV Grupo Medios Mendoza Anime
 https://183.giatvcdn.com/giatvplayout7/giatv-211565/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Retro Palmares" tvg-logo="https://imgur.com/bdXY34n.png" group-title="Animación",TV Retro Palmares
 https://183.giatvcdn.com/ssh101/ssh101/tvretropalmares/playlist.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/lightning/KCvideogame/Lglogos/VGH%20NEW%20LOGO_400x200.png" group-title="Animación",Video Game Heroes
+https://amg01076-amg01076c17-lg-es-10385.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightning-kcvideogamesspa-lges/playlist.m3u8
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/Images/WinxClubTV400x200.png" group-title="Animación",Winx Club TV (MX)
+https://amg27847-amg27847c1-amgplt0025.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg27847-amg27847c1-amgplt0025/playlist.m3u8?channel_name=REPLACE_ME&coppa=0&network_name=REPLACE_ME
 #EXTINF:-1 tvg-name="X Men - 24/7" tvg-logo="https://gia.tv/streams/pptv/210703.jpg" group-title="Animación",X Men - 24/7
 https://183.giatvcdn.com/giatvplayout7/giatv-210703/playlist.m3u8
 #EXTINF:-1 tvg-name="Xtrema Cartoons" tvg-logo="https://i.imgur.com/X2d8y4e.png" group-title="Animación",Xtrema Cartoons
 https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
+#WiiTV-MAX:2182400
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC2400019EF_20260414T005640SQUARE.png" group-title="Animación",ZooMoo
+https://jmp2.uk/stvp-USBC2400019EF
 
 # ---- Telenovelas ----
 #WiiTV-MAX:2048000
