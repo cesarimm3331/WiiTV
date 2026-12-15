@@ -2407,3 +2407,20 @@ https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
 https://8d4a17fe54c04f04bb010a8d291c7d41.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-mx_SonyOneNovelas/playlist.m3u8
 #EXTINF:-1 tvg-id="TNTNovelas.us" tvg-name="TNT Novelas HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Telenovelas",TNT Novelas HD
 http://186.148.175.138:8000/playlist.m3u8
+
+# ---- Nuevo ----
+#EXTINF:-1 tvg-name="Adult Swim (Argentina)" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/adult-swim-ca.png?raw=true" group-title="Nuevo",Adult Swim (Argentina)
+http://45.188.229.33:8000/play/a1dp/index.m3u8?hls
+#EXTINF:-1 tvg-name="Bitme HD (México)" tvg-logo="https://i.imgur.com/79hrcx8.png" group-title="Nuevo",Bitme HD (México)
+http://181.78.8.199:8000/play/a0ga/index.m3u8
+#EXTINF:-1 tvg-name="Cocobi" tvg-logo="https://accio.its-newid.net/channel/newid_191/lg_channels/img/channel_logo/default/channel_logo.png" group-title="Nuevo",Cocobi
+https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=cocobi&channel_id=newid_191
+#EXTINF:-1 tvg-name="LAMIL35 TV" tvg-logo="https://i.pinimg.com/736x/2d/fa/25/2dfa25f5d2e4d5c19886a3a263706317.jpg" group-title="Nuevo",LAMIL35 TV
+https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8
+#EXTINF:-1 tvg-name="Quantum" tvg-logo="https://www.image2url.com/r2/default/images/1796944600461-bd62768e-ac39-4056-8227-c399aafa916d.png" group-title="Nuevo",Quantum
+https://cdn.kift.live/live/quantumtvla/index.m3u8
+#WiiTV-MAX:1790800
+#EXTINF:-1 tvg-name="Robocar POLI" tvg-logo="https://accio.its-newid.net/channel/newid_229/lg_channels/img/channel_logo/default/channel_logo.png" group-title="Nuevo",Robocar POLI
+https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=robocarpoli&channel_id=newid_229
+#EXTINF:-1 tvg-name="TL+ Santa Ana" tvg-logo="https://www.image2url.com/r2/default/images/1795924796022-1a18d099-da37-471c-b2ab-0f6da5e1a222.png" group-title="Nuevo",TL+ Santa Ana
+https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8
