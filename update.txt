@@ -2,10 +2,10 @@
 
 
 # --- App ---
-app_version=1.12
-app_url=https://github.com/cesarimm3331/WiiTV/releases/download/v1.12/wiitv.wuhb
-app_size=2879472
-app_sha256=cef701bb6f6208babe55676fcc3605ef3f63c2ab6f6aed3e2de3f24561742c95
+app_version=1.15
+app_url=https://github.com/cesarimm3331/WiiTV/releases/download/v1.15/wiitv.wuhb
+app_size=2882560
+app_sha256=6f80572d9b0bf7c26f2bb66b5af906e679c05886bd99282238ff08d08012a517
 
 # --- Lista de canales ---
 channels_version=2026.12.15.7
@@ -14,5 +14,5 @@ channels_size=237845
 channels_sha256=d83dee3ad7861aa1c0627c5b36f893063b9cafce8703df0e2c16b1382a2ac588
 
 # --- Notas de la version ---
-notes_es=1022 canales: grupo Musica
-notes_en=1022 channels: Music group
+notes_es=1.15: Acerca de corregido y carga lenta mejorada
+notes_en=1.15: About screen fixed, slow loading improved
