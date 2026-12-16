@@ -55,6 +55,8 @@ Manda nombre, país y el enlace `.m3u8` si lo tienes. Para que funcione en WiiTV
 
 Para cualquier información, mi Discord es **cesarimm**.
 
+Servidor de Discord: https://discord.gg/9YqBEJhvh
+
 ---
 
 Hecho por César.
