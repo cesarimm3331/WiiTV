@@ -715,6 +715,9 @@ https://appletree-mytimeau-samsung.amagi.tv/playlist.m3u8
 https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB1700007PK&channel_id=newid_343&tp=samsung_tvplus
 #EXTINF:-1 tvg-logo="https://i.imgur.com/XOJzlfS.png" group-title="Películas",Panico TV
 http://181.78.8.199:8000/play/a0bt/index.m3u8
+#WiiTV-MAX:1927200
+#EXTINF:-1 group-title="Películas",PopCorn Central
+https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
 #WiiTV-MAX:2048000
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hM4yKMn.png" group-title="Películas",RiffTrax
 https://wurlrifftrax.global.transmit.live/hls/68222b9cbe836edbe6f39e74/playlist.m3u8
@@ -2623,6 +2626,3 @@ https://cloudvideo.servers10.com:8081/8016/index.m3u8
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-aymdlk6wg6qsy.m3u8
 
 # ---- Nuevo ----
-#WiiTV-MAX:1927200
-#EXTINF:-1 group-title="Nuevo",PopCorn Central
-https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
