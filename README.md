@@ -8,7 +8,7 @@ Versión actual: **1.16** · **1.023 canales** en 26 grupos.
 
 Paquete completo (app y archivos necesarios):
 
-**https://www.mediafire.com/file/ovtif7bp4dioni1/WiiTV+1.5+(1).zip/file**
+**https://www.mediafire.com/file/6zgschr7q2asiox/WiiTV+1.6.zip/file**
 
 También puedes descargar solo `wiitv.wuhb` desde la última [release](https://github.com/cesarimm3331/WiiTV/releases).
 
