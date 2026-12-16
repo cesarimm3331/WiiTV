@@ -2,10 +2,10 @@
 
 
 # --- App ---
-app_version=1.15
-app_url=https://github.com/cesarimm3331/WiiTV/releases/download/v1.15/wiitv.wuhb
-app_size=2882560
-app_sha256=6f80572d9b0bf7c26f2bb66b5af906e679c05886bd99282238ff08d08012a517
+app_version=1.16
+app_url=https://github.com/cesarimm3331/WiiTV/releases/download/v1.16/wiitv.wuhb
+app_size=2886400
+app_sha256=096def6d76ce30dfcb32857a947aaaf3ab4a8db674184b3594500950249abd31
 
 # --- Lista de canales ---
 channels_version=2026.12.15.10
@@ -14,5 +14,5 @@ channels_size=237991
 channels_sha256=89e786dfcb812a9fc8271b4f2691608ccf7f112e8f7b9bd084de9086f6feb23c
 
 # --- Notas de la version ---
-notes_es=1023 canales
-notes_en=1023 channels
+notes_es=1.16: canales que se quedaban esperando segmentos, corregido
+notes_en=1.16: channels stuck waiting for segments, fixed
