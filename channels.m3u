@@ -2626,3 +2626,158 @@ https://cloudvideo.servers10.com:8081/8016/index.m3u8
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-aymdlk6wg6qsy.m3u8
 
 # ---- Nuevo ----
+#WiiTV-MAX:2560883
+#EXTINF:-1 tvg-name="Agricultura TV" tvg-logo="https://i.imgur.com/sxrYc3Q.png" group-title="Nuevo",Agricultura TV
+https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/921tv/921tv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Animal Planet (Brazil) HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Nuevo",Animal Planet (Brazil) HD
+https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-name="BBC Earth (España)" tvg-logo="https://d2i0hcnfudruct.cloudfront.net/BBCEarth/BBC_EARTH_White_Logo.png" group-title="Nuevo",BBC Earth (España)
+https://amg22077-amg22077c9-amgplt0032.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg22077-amg22077c9-amgplt0032/playlist.m3u8?coppa=0&network_name=BBCSTUDIOSDISTRIBUTIONLIMITED
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-name="BBC Historia" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800005H2_20261006T033919SQUARE.png" group-title="Nuevo",BBC Historia
+https://amg22077-amg22077c32-amgplt0006.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg22077-amg22077c32-amgplt0006/playlist.m3u8
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-name="Buen Viaje" tvg-logo="https://image.xumo.com/v1/channels/channel/99992259/400x200.png?type=white_cropped" group-title="Nuevo",Buen Viaje
+https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992259&aws.brightLineAdSignalingEnabled=true
+#EXTINF:-1 tvg-name="Campo Abierto TV" tvg-logo="https://i.imgur.com/KL6pgaL.png" group-title="Nuevo",Campo Abierto TV
+https://v2.tustreaming.cl/catvlive/index.m3u8
+#EXTINF:-1 tvg-name="Canal 15 ILCE" tvg-logo="https://i.imgur.com/2TWk8JT.png" group-title="Nuevo",Canal 15 ILCE
+https://live-ilce.ovp-vivaro.digital/ovp-origin-abr/ngrp:6359ef999f3fb_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Chacra TV" tvg-logo="https://i.imgur.com/gy7AEfO.png" group-title="Nuevo",Chacra TV
+https://media.cdnvid.com/public/1tgsjc7hs1kv.m3u8
+#WiiTV-MAX:2851200
+#EXTINF:-1 tvg-name="China en Vivo" tvg-logo="https://i.imgur.com/xN3thUv.png" group-title="Nuevo",China en Vivo
+https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8
+#EXTINF:-1 tvg-name="CineAR" tvg-logo="https://i.imgur.com/Iozv4tT.png" group-title="Nuevo",CineAR
+http://200.50.155.180:8010/play/a0h12/index.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-name="Crimen & Historia" tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/Crimen_Historia_Logo_400x200.png" group-title="Nuevo",Crimen & Historia
+https://amg01821-lovetv-amg01821c23-lg-es-6727.playouts.now.amagi.tv/playlist/amg01821-lovetvfast-crimenandhistoria-lges/playlist.m3u8
+#WiiTV-MAX:2560800
+#EXTINF:-1 tvg-name="Curiosity Animales" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2200001IY_20240910T003736SQUARE.png" group-title="Nuevo",Curiosity Animales
+https://pb-lgc67hz72vbvj.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-lgc67hz72vbvj/CuriosityAnimales.m3u8?ads.ads_cdn=ak&ads.afsdk_params=%7BAFSDK_VALUE%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.cdn=ak&ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.privacy_values=%7BPRIVACY_VALUES%7D&ads.private1=%7BPRIVATE1%7D&ads.service_id=US2200001IY&ads.ssai_vendor=SSSLIVE&ads.us_privacy=%7BUS_PRIVACY%7D&pb_type=pb-lgc67hz72vbvj_akamai_mediatailor
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-name="Curiosity Explora" tvg-logo="https://d1fof7sw6713j3.cloudfront.net/Curiosity_Explora_MX-logo.png" group-title="Nuevo",Curiosity Explora
+https://amg00567-amg00567c10-lg-mx-9145.playouts.now.amagi.tv/playlist/amg00567-estrellamediafast-curiosityexplorainternational-lgmx/playlist.m3u8
+#EXTINF:-1 tvg-name="Discovery Science Latin America Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png" group-title="Nuevo",Discovery Science Latin America Brazil
+https://streaming.sattvgo.com.br/DISCOVERY_SCIENCE_HD/playlist.m3u8
+#EXTINF:-1 tvg-name="Discovery Theater" tvg-logo="https://i.imgur.com/T07gvEb.png" group-title="Nuevo",Discovery Theater
+https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8
+#EXTINF:-1 tvg-name="Ecovision" tvg-logo="https://imgur.com/Y4ahiYu.png" group-title="Nuevo",Ecovision
+https://streaming.grupomediosdelnorte.com:19360/ecovision/ecovision.m3u8
+#EXTINF:-1 tvg-name="El Mundo del Campo" tvg-logo="https://i.imgur.com/xG2apUG.jpeg" group-title="Nuevo",El Mundo del Campo
+https://movil.ejeserver.com/live/elmundodelcampo.m3u8
+#WiiTV-MAX:1400000
+#EXTINF:-1 tvg-name="Fatos Desconhecidos" tvg-logo="http://img.platform.wurl.dev/channel/2378/lg/99a04b/LG-Logo-PNG-100x100_v1.png" group-title="Nuevo",Fatos Desconhecidos
+https://ef9ba9d5.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfRmF0b3NEZXNjb25oZWNpZG9zX0hMUw/master.m3u8
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-name="Go Wild (Portugal)" tvg-logo="https://image.xumo.com/v1/channels/channel/99989703/400x200.png?type=white_cropped" group-title="Nuevo",Go Wild (Portugal)
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99989703&aws.brightLineAdSignalingEnabled=true
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-name="Historia y Vida" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/Images/1_Logo_Historia_Vida_332x200.png" group-title="Nuevo",Historia y Vida
+https://amg01821-lovetv-amg01821c22-lg-es-3264.playouts.now.amagi.tv/playlist/amg01821-lovetvfast-historiayvidacc-lges/playlist.m3u8
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-name="Ice Pilots NWT en español" tvg-logo="https://image.xumo.com/v1/channels/channel/99993057/400x200.png?type=white_cropped" group-title="Nuevo",Ice Pilots NWT en español
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99993057&aws.brightLineAdSignalingEnabled=true
+#EXTINF:-1 tvg-name="Investigation Discovery (Brazil)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="Nuevo",Investigation Discovery (Brazil)
+https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8
+#WiiTV-MAX:2433860
+#EXTINF:-1 tvg-name="INWONDER" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/Images/InWonder_400x200.png" group-title="Nuevo",INWONDER
+https://amg00861-terncloud-amg00861c15-lg-es-9045.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-inwonderlatam-lges/playlist.m3u8
+#WiiTV-MAX:3075600
+#EXTINF:-1 tvg-name="JOURNY Español" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/journy/channels/1669-400x200.png" group-title="Nuevo",JOURNY Español
+https://94a5397b80a4475e802e95283144b929.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1669-JOURNYESPANOL-LG_MX/mt/lg-mx/1669/hls/master/playlist.m3u8?aws.brightLineAdSignalingEnabled=true
+#WiiTV-MAX:1315600
+#EXTINF:-1 tvg-name="JOURNY TV (Brasil)" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/journy/channels/252-400x200.png" group-title="Nuevo",JOURNY TV (Brasil)
+https://c72f2b70a08947448324b2fe61686e04.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-252-JOURNYCANADA-LG_BR/mt/lg-br/252/hls/master/playlist.m3u8?aws.brightLineAdSignalingEnabled=true
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-name="La Fiebre del Jade" tvg-logo="https://image.xumo.com/v1/channels/channel/99993058/400x200.png?type=white_cropped" group-title="Nuevo",La Fiebre del Jade
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99993058&aws.brightLineAdSignalingEnabled=true
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-name="Love Nature (Brasil)" tvg-logo="" group-title="Nuevo",Love Nature (Brasil)
+https://d1si3n1st4nkgb.cloudfront.net/10000/88876007/hls/master.m3u8?ads.xumo_channelId=88876007
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-name="Love Nature en Español" tvg-logo="https://d190bhqtoid3b.cloudfront.net/Images/S3/LNRSPA/LoveNatureenEspanol_AllWhite_Logo_800x200.png" group-title="Nuevo",Love Nature en Español
+https://amg01515-blueskyeus-amg01515c17-lg-us-2347.playouts.now.amagi.tv/playlist/amg01515-blueskyeentertainment-lovenaturespanishnew2-lgus/playlist.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-name="Love The Planet" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/Images/PLANET_default_LG_400x200.png" group-title="Nuevo",Love The Planet
+https://amg01821-amg01821c56-amgplt0025.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg01821-amg01821c56-amgplt0025/playlist.m3u8
+#WiiTV-MAX:1400000
+#EXTINF:-1 tvg-name="Manual do Mundo" tvg-logo="http://img.platform.wurl.dev/channel/2381/lg/e1a8b6/LG-Logo-PNG-100x100_v1.png" group-title="Nuevo",Manual do Mundo
+https://ab8782e7.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfTWFudWFsZG9NdW5kb19ITFM/master.m3u8
+#WiiTV-MAX:2305600
+#EXTINF:-1 tvg-name="Mayday: Catástrofe Aérea" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2800002MM_20251013T053451SQUARE.png" group-title="Nuevo",Mayday: Catástrofe Aérea
+https://d2y4dmgq663mcw.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mywmow5vk4tz2/playlist.m3u8
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-name="Naturaleza" tvg-logo="" group-title="Nuevo",Naturaleza
+https://dapdwco2fkcoa.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=88887703
+#WiiTV-MAX:3000800
+#EXTINF:-1 tvg-name="Naturaleza Salvaje" tvg-logo="https://d190bhqtoid3b.cloudfront.net/Images/S3/NaturalezaSalvaje_LG_ChannelAssets_Logo_400x200.png" group-title="Nuevo",Naturaleza Salvaje
+https://amg01515-amg01515c98-amgplt0025.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg01515-amg01515c98-amgplt0025/playlist.m3u8?coppa=0&network_name=Blue+Skye+Entertainment+%28US%29+LLC
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-name="Nature Time" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/blueant/nature_time_text_white_transparent_400x200.png" group-title="Nuevo",Nature Time
+https://amg01515-amg01515c31-lg-mx-9220.playouts.now.amagi.tv/playlist/amg01515-blueskyeentertainment-naturetimelatamspanish-lgmx/playlist.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-name="Nature Time (Brasil)" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/blueant/nature_time_text_white_transparent_400x200.png" group-title="Nuevo",Nature Time (Brasil)
+https://amg01515-amg01515c30-lg-br-9221.playouts.now.amagi.tv/ts-us-w2-n2/playlist/amg01515-blueskyeentertainment-naturetimelatam-lgbr/playlist.m3u8?route_version=v2
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-name="NatureVision (Brasil)" tvg-logo="https://image.xumo.com/v1/channels/channel/99992489/400x200.png?type=white_cropped" group-title="Nuevo",NatureVision (Brasil)
+https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992489&aws.brightLineAdSignalingEnabled=true
+#EXTINF:-1 tvg-name="OEPM TV" tvg-logo="https://i.imgur.com/QghtwMB.jpeg" group-title="Nuevo",OEPM TV
+https://cnn.hostlagarto.com/oepmtelevision/tracks-v1a1/mono.m3u8
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-name="Planeta Salvaje" tvg-logo="https://image.xumo.com/v1/channels/channel/99992152/400x200.png?type=white_cropped" group-title="Nuevo",Planeta Salvaje
+https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992152&aws.brightLineAdSignalingEnabled=true
+#EXTINF:-1 tvg-name="Presumiendo Mexico" tvg-logo="https://i.imgur.com/bFG4Rqz.png" group-title="Nuevo",Presumiendo Mexico
+https://60417ddeaf0d9.streamlock.net/telemetrika/smil:telemetrika.smil/playlist.m3u8
+#WiiTV-MAX:3075600
+#EXTINF:-1 tvg-name="Space Live (España)" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/itv/channels/1224-400x200.png" group-title="Nuevo",Space Live (España)
+https://d509d853015647679af1e710e7aa747d.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1224-SPACELIVE-LG_ES/mt/lg-es/1224/hls/master/playlist.m3u8?aws.brightLineAdSignalingEnabled=true
+#WiiTV-MAX:1751200
+#EXTINF:-1 tvg-name="Stingray Naturescape" tvg-logo="https://epg.sam.stingray.com/IMAGE/A003/lg-direct/Channel_Logo_449x200.png" group-title="Nuevo",Stingray Naturescape
+https://lotus.stingray.com/ads/naturescape-a003-losangeles/lgchannels/master.m3u8
+#EXTINF:-1 tvg-name="Sun Channel" tvg-logo="https://i.imgur.com/B26qL3e.png" group-title="Nuevo",Sun Channel
+http://168.196.127.137:6001/play/a06p/index.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-name="Tastemade Latam Viajes" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/tastemade-latam/vijes/16102026-183911218/Logo_white_400x200.png" group-title="Nuevo",Tastemade Latam Viajes
+https://amg27441-amg27441c4-amgplt0025.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg27441-amg27441c4-amgplt0025/playlist.m3u8?coppa=0&network_name=Tastemade_Latin_America%2CLLC
+#EXTINF:-1 tvg-name="Teletur" tvg-logo="https://i.imgur.com/Ig4gR93.png" group-title="Nuevo",Teletur
+https://fox.hostlagarto.com:8081/teleturtv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="The Pet Collective (España)" tvg-logo="" group-title="Nuevo",The Pet Collective (España)
+https://6ec8627d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1RoZVBldENvbGxlY3RpdmVfSExT/playlist.m3u8
+#WiiTV-MAX:3071200
+#EXTINF:-1 tvg-name="Travel Plus" tvg-logo="https://lge-static.ottera.tv/prod/tra/linear_channel/anamorphic-logo/400x200/logo_travel_plus_400_x_200.png" group-title="Nuevo",Travel Plus
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=16313&avod=1&coppa=0&td=6&custom_targeting=html5&custom_4=lg_channels_br&player_height=720&player_width=1280&content_dist_name=lg_channels&device_os=html5&gender=not_specified&yob=0&livestream=1&custom_param_1=tv&custom_param_4=lg_channels&custom_param_5=html5&keep_scte=1
+#EXTINF:-1 tvg-name="TV OFF" tvg-logo="https://i.imgur.com/vBe1GgI.png" group-title="Nuevo",TV OFF
+https://edge.enhdtv.com/tvoff/index.m3u8
+#EXTINF:-1 tvg-name="UMSA TVU Internacional" tvg-logo="https://tvu.umsa.bo/documents/780216/12171558/Logo+TVU-Int.png/b67c9c61-7516-e38a-a425-72e61f3824c6?t=1751574228493" group-title="Nuevo",UMSA TVU Internacional
+https://edge.enhdtv.com/8026/index.m3u8
+#EXTINF:-1 tvg-name="Univalle Televisión" tvg-logo="https://i.imgur.com/qgrWDIs.png" group-title="Nuevo",Univalle Televisión
+https://master.tucableip.com/univalletv/playlist.m3u8
+#EXTINF:-1 tvg-name="Univers TV" tvg-logo="https://i.imgur.com/EW2bfix.png" group-title="Nuevo",Univers TV
+https://cloud2.streaminglivehd.com:1936/universfaller/universfaller/playlist.m3u8
+#EXTINF:-1 tvg-name="Urban Docs" tvg-logo="https://i.imgur.com/hOSHO1T.png" group-title="Nuevo",Urban Docs
+https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8
+#WiiTV-MAX:1686360
+#EXTINF:-1 tvg-name="Viajes & Sabores" tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/Viajes_Sabores_Logo_372x160.png" group-title="Nuevo",Viajes & Sabores
+https://amg01821-lovetv-amg01821c29-lg-es-6725.playouts.now.amagi.tv/playlist/amg01821-lovetvfast-viajesandsabores-lges/playlist.m3u8
+#WiiTV-MAX:2200699
+#EXTINF:-1 tvg-name="Vivir con perros" tvg-logo="" group-title="Nuevo",Vivir con perros
+https://daiconnect.com/live/hls/tvup/rk-vivirconperros/.m3u8
+#WiiTV-MAX:2428800
+#EXTINF:-1 tvg-name="WaterBear" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC170000388_20241022T051159SQUARE.png" group-title="Nuevo",WaterBear
+https://amg01415-waterbearnetwor-waterbeares-samsungspain-ltvbp.amagi.tv/playlist/amg01415-waterbearnetwor-waterbeares-samsungspain/playlist.m3u8
+#EXTINF:-1 tvg-name="Weather Spy" tvg-logo="" group-title="Nuevo",Weather Spy
+https://beaece44.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1dlYXRoZXJTcHlfSExT/playlist.m3u8
+#WiiTV-MAX:2657019
+#EXTINF:-1 tvg-name="WildEarth (España)" tvg-logo="" group-title="Nuevo",WildEarth (España)
+https://wildearth-wildearth-lgaa-xkazh.amagi.tv/playlist/wildearth-wildearth-lgAA/playlist.m3u8
+#EXTINF:-1 tvg-name="Xphere Aventura" tvg-logo="https://visualargentina.com.ar/wp-content/uploads/2026/04/6.jpg" group-title="Nuevo",Xphere Aventura
+https://stmv3.voxtvhd.com.br/aventurastv/aventurastv/playlist.m3u8
+#EXTINF:-1 tvg-name="Xphere One" tvg-logo="https://visualargentina.com.ar/wp-content/uploads/2026/04/5.jpg" group-title="Nuevo",Xphere One
+https://stmv2.voxtvhd.com.br/xphereone/xphereone/playlist.m3u8
+#EXTINF:-1 tvg-name="Xphere Science" tvg-logo="https://visualargentina.com.ar/wp-content/uploads/2026/04/11.jpg" group-title="Nuevo",Xphere Science
+https://stmv2.voxtvhd.com.br/xpherescience/xpherescience/playlist.m3u8
+#EXTINF:-1 tvg-name="Xphere Wild" tvg-logo="https://visualargentina.com.ar/wp-content/uploads/2026/04/12.jpg" group-title="Nuevo",Xphere Wild
+https://stmv2.voxtvhd.com.br/xpherewild/xpherewild/playlist.m3u8
