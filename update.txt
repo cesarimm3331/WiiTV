@@ -8,11 +8,11 @@ app_size=2886400
 app_sha256=096def6d76ce30dfcb32857a947aaaf3ab4a8db674184b3594500950249abd31
 
 # --- Lista de canales ---
-channels_version=2026.12.16.1
+channels_version=2026.12.16.2
 channels_url=https://raw.githubusercontent.com/cesarimm3331/WiiTV/main/channels.m3u
-channels_size=252659
-channels_sha256=c4604b2033b1a3244517ed2eec65680f665fd6fa2571e20c3fc7238a9a43e329
+channels_size=253030
+channels_sha256=9588b8227ff1c5417b5b51ace495371e3da7e3676b53509c5a3c41620521ed7e
 
 # --- Notas de la version ---
-notes_es=1076 canales: documentales en Nuevo
-notes_en=1076 channels: documentaries in New
+notes_es=1076 canales: grupo Documentales
+notes_en=1076 channels: Documentaries group
