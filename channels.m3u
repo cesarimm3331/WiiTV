@@ -2626,9 +2626,6 @@ https://cloudvideo.servers10.com:8081/8016/index.m3u8
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-aymdlk6wg6qsy.m3u8
 
 # ---- Nuevo ----
-#WiiTV-MAX:2560883
-#EXTINF:-1 tvg-name="Agricultura TV" tvg-logo="https://i.imgur.com/sxrYc3Q.png" group-title="Nuevo",Agricultura TV
-https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/921tv/921tv.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Animal Planet (Brazil) HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Nuevo",Animal Planet (Brazil) HD
 https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8
 #WiiTV-MAX:1686360
@@ -2651,12 +2648,6 @@ https://media.cdnvid.com/public/1tgsjc7hs1kv.m3u8
 https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8
 #EXTINF:-1 tvg-name="CineAR" tvg-logo="https://i.imgur.com/Iozv4tT.png" group-title="Nuevo",CineAR
 http://200.50.155.180:8010/play/a0h12/index.m3u8
-#WiiTV-MAX:1686360
-#EXTINF:-1 tvg-name="Crimen & Historia" tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/Crimen_Historia_Logo_400x200.png" group-title="Nuevo",Crimen & Historia
-https://amg01821-lovetv-amg01821c23-lg-es-6727.playouts.now.amagi.tv/playlist/amg01821-lovetvfast-crimenandhistoria-lges/playlist.m3u8
-#WiiTV-MAX:2560800
-#EXTINF:-1 tvg-name="Curiosity Animales" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2200001IY_20240910T003736SQUARE.png" group-title="Nuevo",Curiosity Animales
-https://pb-lgc67hz72vbvj.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-lgc67hz72vbvj/CuriosityAnimales.m3u8?ads.ads_cdn=ak&ads.afsdk_params=%7BAFSDK_VALUE%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.cdn=ak&ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.privacy_values=%7BPRIVACY_VALUES%7D&ads.private1=%7BPRIVATE1%7D&ads.service_id=US2200001IY&ads.ssai_vendor=SSSLIVE&ads.us_privacy=%7BUS_PRIVACY%7D&pb_type=pb-lgc67hz72vbvj_akamai_mediatailor
 #WiiTV-MAX:1686360
 #EXTINF:-1 tvg-name="Curiosity Explora" tvg-logo="https://d1fof7sw6713j3.cloudfront.net/Curiosity_Explora_MX-logo.png" group-title="Nuevo",Curiosity Explora
 https://amg00567-amg00567c10-lg-mx-9145.playouts.now.amagi.tv/playlist/amg00567-estrellamediafast-curiosityexplorainternational-lgmx/playlist.m3u8
@@ -2697,9 +2688,6 @@ https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=9999305
 #WiiTV-MAX:2500000
 #EXTINF:-1 tvg-name="Love Nature (Brasil)" tvg-logo="" group-title="Nuevo",Love Nature (Brasil)
 https://d1si3n1st4nkgb.cloudfront.net/10000/88876007/hls/master.m3u8?ads.xumo_channelId=88876007
-#WiiTV-MAX:1686360
-#EXTINF:-1 tvg-name="Love Nature en Español" tvg-logo="https://d190bhqtoid3b.cloudfront.net/Images/S3/LNRSPA/LoveNatureenEspanol_AllWhite_Logo_800x200.png" group-title="Nuevo",Love Nature en Español
-https://amg01515-blueskyeus-amg01515c17-lg-us-2347.playouts.now.amagi.tv/playlist/amg01515-blueskyeentertainment-lovenaturespanishnew2-lgus/playlist.m3u8
 #WiiTV-MAX:1686360
 #EXTINF:-1 tvg-name="Love The Planet" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/Images/PLANET_default_LG_400x200.png" group-title="Nuevo",Love The Planet
 https://amg01821-amg01821c56-amgplt0025.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg01821-amg01821c56-amgplt0025/playlist.m3u8
@@ -2757,14 +2745,6 @@ https://edge.enhdtv.com/8026/index.m3u8
 https://master.tucableip.com/univalletv/playlist.m3u8
 #EXTINF:-1 tvg-name="Univers TV" tvg-logo="https://i.imgur.com/EW2bfix.png" group-title="Nuevo",Univers TV
 https://cloud2.streaminglivehd.com:1936/universfaller/universfaller/playlist.m3u8
-#EXTINF:-1 tvg-name="Urban Docs" tvg-logo="https://i.imgur.com/hOSHO1T.png" group-title="Nuevo",Urban Docs
-https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8
-#WiiTV-MAX:1686360
-#EXTINF:-1 tvg-name="Viajes & Sabores" tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/Viajes_Sabores_Logo_372x160.png" group-title="Nuevo",Viajes & Sabores
-https://amg01821-lovetv-amg01821c29-lg-es-6725.playouts.now.amagi.tv/playlist/amg01821-lovetvfast-viajesandsabores-lges/playlist.m3u8
-#WiiTV-MAX:2200699
-#EXTINF:-1 tvg-name="Vivir con perros" tvg-logo="" group-title="Nuevo",Vivir con perros
-https://daiconnect.com/live/hls/tvup/rk-vivirconperros/.m3u8
 #WiiTV-MAX:2428800
 #EXTINF:-1 tvg-name="WaterBear" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC170000388_20241022T051159SQUARE.png" group-title="Nuevo",WaterBear
 https://amg01415-waterbearnetwor-waterbeares-samsungspain-ltvbp.amagi.tv/playlist/amg01415-waterbearnetwor-waterbeares-samsungspain/playlist.m3u8
