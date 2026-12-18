@@ -2761,3 +2761,601 @@ https://stmv2.voxtvhd.com.br/xphereone/xphereone/playlist.m3u8
 https://stmv2.voxtvhd.com.br/xpherescience/xpherescience/playlist.m3u8
 #EXTINF:-1 tvg-name="Xphere Wild" tvg-logo="https://visualargentina.com.ar/wp-content/uploads/2026/04/12.jpg" group-title="Documentales",Xphere Wild
 https://stmv2.voxtvhd.com.br/xpherewild/xpherewild/playlist.m3u8
+
+# ---- Nuevo ----
+#EXTINF:-1 tvg-logo="https://i.imgur.com/4hDCB1M.png" group-title="Nuevo",24/7 Canal de Noticias (Neuquén)
+https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EBtgnxR.png" group-title="Nuevo",360 RFTV (Costa Rica - San José)
+https://acceso.mediosdecostarica.com:3638/live/360rftvcrlive.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/i3YwORV.png" group-title="Nuevo",88 Stereo (Costa Rica)
+http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png" group-title="Nuevo",A&E
+http://45.228.234.62:8000/play/a032/index.m3u8
+#EXTINF:-1 tvg-logo="https://a7tvjarabacoa.netlify.app/IMG_1968.PNG" group-title="Nuevo",A7 TV
+https://183.giatvcdn.com/ssh101/ssh101/a7tvjarabacoa/playlist.m3u8
+#WiiTV-MAX:2085600
+#EXTINF:-1 tvg-logo="https://i.imgur.com/60vSWW0.png" group-title="Nuevo",Aire de Santa Fe (Santa Fe)
+https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pcWU6e1.png" group-title="Nuevo",Alacantí TV (Alicante)
+https://streaming01.gestec-video.com/hls/artequatreAlacanti.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/C3fdPYGs/Alcarrizo.jpg" group-title="Nuevo",Alcarrizos TV HD
+https://5790d294af2dc.streamlock.net/alcarrizostv/alcarrizostv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/C3fdPYGs/Alcarrizo.jpg" group-title="Nuevo",Alegre TV RD SD
+https://streamunoapp.com:3149/live/alegretvlive.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SbuD1UW.png" group-title="Nuevo",Alsacias Televisión HD (Ahuas / Gracias a Dios)
+https://s.emisoras.tv:8081/atv/index.m3u8
+#EXTINF:-1 tvg-logo="https://alternativatv.cl/wp-content/uploads/2022/11/cropped-Logo-Red-Alternativa-1536x538.png" group-title="Nuevo",Alternativa TV (Colombia - Huasco - Atacama)
+https://183.giatvcdn.com/giatv/giatv-alternativatv/alternativatv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Wv7jSHmv/AMC-SERIES-1.png" group-title="Nuevo",AMC Series SD
+http://181.224.255.210:8001/play/a0qn/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://telechancho.github.io/tvlogos/AN24.png" group-title="Nuevo",AN24
+https://media.cdnvid.com/public/an24tv.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/sdPVkJQP/Apanines-TV.png" group-title="Nuevo",Apanines TV
+https://183.giatvcdn.com/ssh101/ssh101/apaninestv2025/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7bGVFBa.png" group-title="Nuevo",AsiriTV (Perú - Lima)
+https://video2.lhdserver.es/asiritv/live.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/rwS082hL/atacama-tv.png" group-title="Nuevo",Atacama TV (Copiapó - Atacama)
+https://v4.tustreaming.cl/atacamatv/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/960px-Atreseries_2020_logo.svg.png" group-title="Nuevo",ATRES Series HD
+http://181.224.255.210:8001/play/a0rm/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://i.imgur.com/g1BFoSs.png" group-title="Nuevo",Azahares Radio Visual (Argentina)
+https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KIpSdQC.png" group-title="Nuevo",Azcorazon HD
+http://181.119.177.253:8000/play/a01k/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/m1LK6rY.png" group-title="Nuevo",Bacán Te Veo HD (Loja)
+https://stmv6.voxtvhd.com.br/vacantveo2/vacantveo2/playlist.m3u8
+#WiiTV-MAX:2199524
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/XJXyWhyH/bein-logo-af017869.png" group-title="Nuevo",beIN Sports (ES)
+https://bein-esp-xumo.amagi.tv/playlist.m3u8
+#WiiTV-MAX:2048000
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/dVqczbhQ/ESBC2700003T8-20241022T050457SQUARE.png" group-title="Nuevo",Bjgtjme Películas Gratis
+https://76af1d7e277b46a58a41c188c3ea4117.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/Samsung-es_BjgtjmePeliculasGratis/playlist.m3u8
+#WiiTV-MAX:1381600
+#EXTINF:-1 tvg-logo="https://i.imgur.com/w2t8CGT.png" group-title="Nuevo",Blu Radio HD (Nacional)
+https://mdstrm.com/live-stream-playlist/58d1921a72e2b22e2905e493.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vBsry35.png" group-title="Nuevo",Cadena 103 Olavarría (Argentina)
+https://streamlov.alsolnet.com/cadena103/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2312Luq.png" group-title="Nuevo",Cali TV (Cali - Colombia)
+https://5ab772334c39c.streamlock.net/live-calitv/_definst_/calitv1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3d8cLm9.jpg" group-title="Nuevo",Camu TV SD
+https://183.giatvcdn.com/ssh101/ssh101/camutv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3d8cLm9.jpg" group-title="Nuevo",Cana TV Digital HD
+https://cdnfox.hostlagarto.com/canatvdigital/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/TO6WQbW.png" group-title="Nuevo",Canal 10 (Costa Rica)
+https://acceso.mediosdecostarica.com:3417/hybrid/play.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nmlBLpI.png" group-title="Nuevo",Canal 11 (Guatemala)
+http://181.119.177.253:8000/play/a034/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/itqQEux.png" group-title="Nuevo",Canal 11 TuTV HD
+https://stream.giostreaming.app/canal11/canal11.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/1Ei0kB8.png" group-title="Nuevo",Canal 12 Telenord HD
+https://cdnfox.hostlagarto.com/telenord12/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/C1yVU3J.png" group-title="Nuevo",Canal 13 (Guatemala)
+http://181.119.177.253:8000/play/a033/index.m3u8
+#EXTINF:-1 group-title="Nuevo",Canal 13 HD (Chiquimula)
+https://vs20.live.opencaster.com/canal13tlcom_bef56183/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ccx6tKDg/Canal-2-El-Salvador-2005.png" group-title="Nuevo",Canal 2 TCS SD
+http://181.119.177.253:8000/play/a06f/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9qL4LJF.png" group-title="Nuevo",Canal 28 Nuevo León (Monterrey)
+https://s5.mexside.net:1936/canal28/canal28/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/sgRDRBK.jpg" group-title="Nuevo",Canal 3 KMK TV (Costa Rica - Los Pinos)
+https://183.giatvcdn.com/giatv/giatv-KMKTV/KMKTV/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SsNFudZ.png" group-title="Nuevo",Canal 3 La Pampa (La Pampa / Argentina)
+https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://iili.io/JCt1Nbn.png" group-title="Nuevo",Canal 33 Tijuana (Baja California)
+https://5f2c1b0d880e5.streamlock.net/canal33tijuana/videocanal33tijuana/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bZMEiYe.png" group-title="Nuevo",Canal 34 San Juan (San Juan / Argentina)
+https://streamyes.alsolnet.com/canal34hd/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/N6FNk58k/Canal-4-TCS.png" group-title="Nuevo",Canal 4 TCS SD
+http://190.61.101.11:7050/play/a06y/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/GRUP4COM/picture?width=200&height=200" group-title="Nuevo",Canal 4 TV Mallorca (Illes Balears)
+https://5caf24a595d94.streamlock.net:1937/8110/8110/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/YDp8MlN.png" group-title="Nuevo",Canal 44 HD Ciudad Juárez (Chihuahua)
+https://5e50264bd6766.streamlock.net/canal44/videocanal44/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XzcYYMc/Canal-5-alcorta-ver.jpg" group-title="Nuevo",Canal 5 Del Pueblo (Alcorta / Santa Fe / Argentina)
+https://stmv4.voxtvhd.com.br/canal5pueblo/canal5pueblo/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/M4muPLK.png" group-title="Nuevo",Canal 6 TCS SD
+http://38.95.86.104:61400/play/a02c/index.m3u8
+#EXTINF:-1 tvg-logo="https://mejoresradioytv.com/wp-content/uploads/2025/01/Canal-69.jpg" group-title="Nuevo",Canal 69 TV
+https://183.giatvcdn.com/ssh101/ssh101/canal69tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CudG6sl.png" group-title="Nuevo",Canal 7 Salta (Salta / Argentina)
+https://vivo.solumedia.com:19360/cooperativa/cooperativa.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HYuSqJy.png" group-title="Nuevo",Canal 79 Puan (Buenos Aires)
+https://streamconex.com:19360/puan/puan.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/I93ypGY.png" group-title="Nuevo",Canal 79 Santa Clara del Mar (Buenos Aires)
+https://streamconex.com:19360/santaclara-1/santaclara-1.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/O5MrFjY.png" group-title="Nuevo",Canal 8 Catacaos (Perú - Piura)
+https://live.obslivestream.com/canal8/index.m3u8
+#WiiTV-MAX:1643924
+#EXTINF:-1 tvg-logo="https://i.imgur.com/J2G1WMs.png" group-title="Nuevo",Canal 9 Bío Bío TV (Concepción)
+https://unlimited6-cl.dps.live/c9/c9.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ad/Canal_9_Litoral_2021.png" group-title="Nuevo",Canal 9 Litoral (Entre Ríos / Argentina)
+https://stream.arcast.live/canal9litoralhd/ngrp:canal9litoralhd_all/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rliwD3S.png" group-title="Nuevo",Canal 9 SD (Nicaragua)
+http://179.60.224.196:8000/play/a0ge/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/edZjzbS.png" group-title="Nuevo",Canal Antigua SD
+http://181.119.177.253:8000/play/a03l/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AWLWu91.png" group-title="Nuevo",Canal Catorce SPR (Nacional)
+https://s5.mexside.net:1936/canal14/canal14/playlist.m3u8
+#WiiTV-MAX:2200000
+#EXTINF:-1 tvg-logo="https://canaldelsol.com/img/logo-canaldelsol.png" group-title="Nuevo",Canal del Sol HD
+https://stream.canaldelsol.com/sol26/master.m3u8
+#WiiTV-MAX:2200995
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZYLfzDF/canal-e-ar.png" group-title="Nuevo",Canal E (Nacional)
+https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/cSzWbj75/Grande-TV.png" group-title="Nuevo",Canal Grande Television
+https://vs20.live.opencaster.com/grande41_0b593479/index.m3u8
+#EXTINF:-1 tvg-logo="https://onzatv.com/wp-content/uploads/2025/02/cropped-fav.Onza-tv-2.png" group-title="Nuevo",Canal Onza TV
+https://streaming.hostpannel.lat/hls/video_156/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/fLpkHfZ.png" group-title="Nuevo",Canal Parlamento Jalisco (Guadalajara)
+https://60417ddeaf0d9.streamlock.net/srtc/smil:srtc.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ah8n7jL.png" group-title="Nuevo",Canal Pro HD
+https://www.desde-paraguay.com/pro.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bXHHtcb.png" group-title="Nuevo",Canal Provincial (Buenos Aires)
+https://streaming.telered.com.ar/provincial/streaming/mystream.m3u8
+#EXTINF:-1 tvg-logo="https://new.opencaster.com/uploads/logos/logo_306_1756336707.png" group-title="Nuevo",Canal Pulpo TV
+https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3qxBDhV.png" group-title="Nuevo",Canal PyC HD (Ibagué)
+https://183.giatvcdn.com/ssh101/ssh101/pyctelevision/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/51/3/canal-reus-tv-logo-png_seeklogo-510873.png" group-title="Nuevo",Canal Reus TV (Reus - Tarragona)
+https://eu1.servers10.com:8081/8166/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/lznnA4v.png" group-title="Nuevo",Canal Sur Más Noticias (Andalucía)
+https://cdnlive.codev8.net/rtvalive/smil:channel42.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/2812-294x165-FFFFFF.jpg" group-title="Nuevo",Canal Telemax RD (Rep. Dominicana)
+https://edge.essastream.com/telemax/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mVWydMw.png" group-title="Nuevo",Canal TV Carioca Internacional (Brasil)
+https://video03.logicahost.com.br/cariocainternacional1/cariocainternacional1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pyeBDpg.jpeg" group-title="Nuevo",Canal TV3 HD (Valle del Cauca)
+https://streaming.telenetdigital.net.co:8086/canal3tv/stream.m3u8
+#EXTINF:-1 tvg-logo="https://www.tvq.tv/assets/img/logo.png" group-title="Nuevo",Canal TVQ LIVE HD
+https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/f84e45d42c07da1e7f6bf863d9447b7d/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/isXlMAh.png" group-title="Nuevo",Cananga TV HD
+https://cdn.streamingcpanel.com:3545/live/canangatlive.m3u8
+#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3906-294x165-FFFFFF.jpg" group-title="Nuevo",Caoba TV HD
+https://host.streamingnation.live:3940/live/caobatvlive.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/XjGb2UM.png" group-title="Nuevo",Carivision HD
+https://ss2.tvrdomi.com:1936/carivision/carivision/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DEUR7mB.png" group-title="Nuevo",Cascara TV HD
+https://ss2.tvrdomi.com:1936/cascaratv/cascaratv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rwoIF4w.png" group-title="Nuevo",Celta TV (Tres Arroyos - Buenos Aires)
+https://vivo.solumedia.com:19360/celta/celta.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eQyjIgf.png" group-title="Nuevo",Cenovision SD
+https://5790d294af2dc.streamlock.net/cenovision/cenovision/playlist.m3u8
+#WiiTV-MAX:1927200
+#EXTINF:-1 tvg-logo="https://a.jsrdn.com/hls/22882/chicas-guapas-tv/logo_20250513_211005_70.png" group-title="Nuevo",Chicas Guapas TV
+https://chg-chgtv.otteravision.com/chg/chgtv/chgtv.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/iHjdckl.png" group-title="Nuevo",Cibaena TV SD
+https://streamunoapp.com:3958/live/cibaenatvlive.m3u8
+#WiiTV-MAX:1200000
+#EXTINF:-1 tvg-logo="https://i.ibb.co/NnCr3L6G/25faaf3db0e171a0cee03bbc6d9981b0.png" group-title="Nuevo",Cindie Lite
+https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/387.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2V0R0xT.png" group-title="Nuevo",Cine Latino SD
+http://45.228.234.62:8000/play/a06p/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/V1xZV72.png" group-title="Nuevo",Ciudad Magazine HD (Buenos Aires)
+http://200.50.155.180:8010/play/a0h26/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CTQgqsM.png" group-title="Nuevo",Ciudades del Ocio TV (España)
+https://cloudvideo.servers10.com:8081/8024/index.m3u8
+#EXTINF:-1 tvg-logo="https://neotv.energeek.cl/assets/img/channels/clicktv.png" group-title="Nuevo",ClickTV (Coronel - Biobío)
+https://v2.tustreaming.cl/clicktv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/LNl2o9q.jpg" group-title="Nuevo",CNC Medellin HD
+http://181.78.71.71:18000/play/a0ci/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/LNl2o9q.jpg" group-title="Nuevo",CNC Valledupar HD
+http://190.60.60.43:7081/play/a04h/index.m3u8
+#EXTINF:-1 tvg-logo="https://dominicanchannels.com/wp-content/uploads/ctnmas.jpg" group-title="Nuevo",CNT Mas TV HD
+https://edge.essastream.com/cntmas/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://colometv.com/assets/images/logo.png" group-title="Nuevo",Colome TV HD
+https://ss2.tvrdomi.com:1936/colometv/colometv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dlrazec.png" group-title="Nuevo",Condavisión Huelva (La Palma del Condado - Huelva)
+https://5f71743aa95e4.streamlock.net:1936/Condavision/_definst_/endirecto/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://colometv.com/assets/images/logo.png" group-title="Nuevo",Constanza TV HD
+https://183.giatvcdn.com/ssh101/ssh101/ctv8hd/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Lz2OlKf.png" group-title="Nuevo",Contivisión (Constitución - Maule)
+https://unlimited6-cl.dps.live/cm/cm.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/tRxHc5MZ/Diseno-sin-titulo(9).png" group-title="Nuevo",Cosmos TV (Formosa / Argentina)
+https://canaletaplus.com:3922/hybrid/play.m3u8
+#EXTINF:-1 group-title="Nuevo",Crom TV (Rep. Dominicana)
+https://fox.hostlagarto.com:8081/cromtv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/46/1/vivo-tv-logo-png_seeklogo-463353.png" group-title="Nuevo",Del Este TV HD
+https://183.giatvcdn.com/giatv/giatv-DELESTEENVIVO/DELESTEENVIVO/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Zjxvg9u.jpeg" group-title="Nuevo",Del Rey TV HD
+https://video.hostingcaaguazu.com:19360/delreytv/delreytv.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="Nuevo",Discovery ID HD
+http://181.78.197.59:8000/play/a08a/index.m3u8
+#WiiTV-MAX:2048000
+#EXTINF:-1 tvg-logo="https://i.ibb.co/S71C9RJC/dronetv.webp" group-title="Nuevo",Drone TV (AirVuz)
+https://airvuz-dronetv-1-eu.xiaomi.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png" group-title="Nuevo",E! Entertainment HD
+http://181.119.177.253:8000/play/a0dd/index.m3u8
+#WiiTV-MAX:2029631
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Hl5wowk.png" group-title="Nuevo",Ecuavisa Quito (Pichincha)
+https://redirector.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/0Rsy8QbM/El-Mago-TV-2.png" group-title="Nuevo",El Mago TV 2
+https://183.giatvcdn.com/ssh101/ssh101/elmagotv2/playlist.m3u8
+#WiiTV-MAX:1556157
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ohXs2NV.png" group-title="Nuevo",El Pingüino TV (Punta Arenas - Magallanes)
+https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/pinguinotv/pinguinotv.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/VqxSsZD.png" group-title="Nuevo",Elias Piña TV HD
+https://cloud2.streaminglivehd.com:1936/8078/8078/playlist.m3u8
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-logo="https://i.ibb.co/fYdrxbD2/Ingles-Tv.png" group-title="Nuevo",English TV (USA / Internacional)
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/a5e9aebd-1df4-4e56-be4f-33a891756f9b/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/gVtLpMD.png" group-title="Nuevo",Entelevision TV HD
+https://stream.haislin.com/entelevision/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3508-294x165-FFFFFF.jpg" group-title="Nuevo",Enterate RD HD
+https://5790d294af2dc.streamlock.net/enteraterd/enteraterd/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/02/10/06/1770678354917/163a846ac13f_480_270.png" group-title="Nuevo",EPA TV
+https://live-evg10.tv360.bitel.com.pe/bitel/epatv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rMAB720.png" group-title="Nuevo",Estepona Televisión (Estepona - Málaga)
+https://cloudvideo.servers10.com:8081/8022/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Ps0Z6mkD/Exito-Multimedia.png" group-title="Nuevo",Exito Multimedia (Paraguay)
+https://edge.enhdtv.com/exitotv/index.m3u8
+#WiiTV-MAX:1257652
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pu0BSB7.png" group-title="Nuevo",Exitosa TV (Perú - Nacional)
+https://live-evg5.tv360.bitel.com.pe/bitel/exitosa_abr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3780-294x165-FFFFFF.jpg" group-title="Nuevo",Extra 86 TV HD
+https://video-eu1.streamerr.co/hls/sb77f834a54/live.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/WvksP6FB/Fabian-Vision.png" group-title="Nuevo",Fabian Vision
+https://183.giatvcdn.com/ssh101/ssh101/fabiantv182/playlist.m3u8
+#WiiTV-MAX:1240800
+#EXTINF:-1 tvg-logo="https://i.imgur.com/YFmzkOp.png" group-title="Nuevo",Fabulosa Estéreo 100.5 FM (Panamá)
+https://www.streaming507.net:19360/videofabulosa/videofabulosa.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XnX1pw2/logo-fantasia-tv-dos-1024x1024.png" group-title="Nuevo",Fantasia TV (Chile)
+https://v2.tustreaming.cl/fantasiatv/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3802-294x165-FFFFFF.jpg" group-title="Nuevo",Femenina TV HD
+https://5790d294af2dc.streamlock.net/femeninatv/femeninatv/playlist.m3u8
+#WiiTV-MAX:2035016
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_%282025%29.svg/960px-FIFA%2B_%282025%29.svg.png" group-title="Nuevo",FIFA+ (ES)
+https://87bb29fc.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZXNfRklGQVBsdXNTcGFuaXNoX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ukdmEKD.png" group-title="Nuevo",Film & Arts HD
+http://181.119.177.253:8000/play/a0de/index.m3u8
+#WiiTV-MAX:1821204
+#EXTINF:-1 tvg-logo="https://canvas-lb.tubitv.com/opts/RpUdI1HHOi0oMA==/8605b3b6-3605-44ef-b0d0-89a85b409bf6/CHgQeDoFMS4xLjlAAQ==" group-title="Nuevo",FilmRise Crímenes Verdaderos
+https://a.tubi1.apollo.adrise.io/live/filmrise-crimenes-verdaderos-i7he8e.m3u8
+#WiiTV-MAX:1821204
+#EXTINF:-1 tvg-logo="https://canvas-lb.tubitv.com/opts/y4kaoqWciYmkng==/2d21c4c1-c88d-4869-b75a-712da0dfad67/CHgQeDoFMS4xLjlAAQ==" group-title="Nuevo",FilmRise Series Gratis
+https://a.tubi1.apollo.adrise.io/live/filmrise-series-gratis-wrqzkt.m3u8
+#EXTINF:-1 tvg-logo="https://www.fmh.la/img/logo_flashback.png" group-title="Nuevo",FMH FlashBack
+http://201.186.41.99:8001/play/a06m/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/N09XXSpN/1125-294x165-FFFFFF.png" group-title="Nuevo",FMTV Mundo (Cadena Internacional)
+https://s2.tvdatta.com:3307/live/fmtvmatrizlive.m3u8
+#EXTINF:-1 tvg-logo="https://www.freepnglogos.com/uploads/hd-fox-blue-logo-png-6.png" group-title="Nuevo",FOX CR
+http://45.130.161.15:8000/play/a039/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.freepnglogos.com/uploads/hd-fox-blue-logo-png-6.png" group-title="Nuevo",FOX ESA HD
+http://190.61.101.11:7050/play/a0a9/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://www.freepnglogos.com/uploads/hd-fox-blue-logo-png-6.png" group-title="Nuevo",FOX GUA
+http://190.61.101.11:7050/play/a0a4/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://www.freepnglogos.com/uploads/hd-fox-blue-logo-png-6.png" group-title="Nuevo",FOX NIC
+http://190.61.101.11:7050/play/a0af/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://i.imgur.com/YOr1Oac.png" group-title="Nuevo",FTV (La Paz)
+https://master.tucableip.com/ftvhd/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/qGddRW4.png" group-title="Nuevo",Gen TV
+https://srv3.zcast.com.br/gentv/gentv/playlist.m3u8
+#WiiTV-MAX:2062830
+#EXTINF:-1 tvg-logo="https://i.imgur.com/fE3BkcT.png" group-title="Nuevo",GigaVision (La Paz)
+https://tv2.bitstreaming.net:3576/multi_live/play.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/fE3BkcT.png" group-title="Nuevo",GigaVision (Santa Cruz)
+https://tv.bitstreaming.net:3348/multi_live/play.m3u8
+#WiiTV-MAX:1528265
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yuEou9C.png" group-title="Nuevo",Global TV HD (Nacional)
+https://live-evg7.tv360.bitel.com.pe/bitel/global_abr/playlist.m3u8
+#WiiTV-MAX:1403733
+#EXTINF:-1 tvg-logo="https://vcz-ktest2-cloud-vodlix-com.b-cdn.net/u/ktest2/files/thumbs/2025/07/01/175133329604Wbbc77Ol-300x300-square.png" group-title="Nuevo",Gritos TV
+https://ssai.aniview.com/api/v1/hls/stream.m3u8?AV_PUBLISHERID=669e9bb2aaf074dd9e077ec4&AVS_SSAIID=68633b4d4ce63892fb061068&AV_CHANNELID=68633b1e76e6443e4209778e&AV_IS_LIVE=1
+#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/794a1a_8103164897ab4379ae5105ce4f2fdf94~mv2.png/v1/fill/w_458,h_302,al_c,q_85,usm_2.00_1.00_0.00,enc_avif,quality_auto/ChatGPT%20Image%2018%20jun%202026%2C%2002_39_27%20p_m_.png" group-title="Nuevo",GTV Online
+https://video0.rogohosting.com:19360/gproducciones/gproducciones.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PBgQi9a.png" group-title="Nuevo",Guaymate TV SD
+https://183.giatvcdn.com/ssh101/ssh101/guaymatetv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/4075-294x165-FFFFFF.jpg" group-title="Nuevo",Hato del Yaque TV HD
+https://streamunoapp.com:3739/live/hatodelyaquetvlive.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png" group-title="Nuevo",HBO POP HD
+http://45.226.205.248:48000/play/a0ca/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/647WCF8.png" group-title="Nuevo",Hispania TV (Panamá)
+http://181.78.121.15:8000/play/a005/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9JKRO3R.png" group-title="Nuevo",Holvoet TV (Copiapó - Atacama)
+https://unlimited1-us.dps.live/holvoettv/holvoettv.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/TmJaXrO.jpg" group-title="Nuevo",Informe TV HD
+https://edge.essastream.com/informetv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/Interalmeriatv/picture?width=200&height=200" group-title="Nuevo",Interalmería TV
+https://interalmeria.tv/directo/live.m3u8
+#EXTINF:-1 tvg-logo="https://interconnecttheweb.com/wp-content/uploads/2025/08/LOGO-Y-TEXTO-INTERCONNECT-SIN-FONDO-300x187.png" group-title="Nuevo",InterConnect
+https://183.giatvcdn.com/ssh101/ssh101/conecttv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/zcehR4M.png" group-title="Nuevo",Intuitiva TV HD (Lima)
+https://video2.lhdserver.es/cableperu/live.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5XGNHpRF/Ipersonica.png" group-title="Nuevo",Ipersonica
+https://183.giatvcdn.com/ssh101/ssh101/ipersonica/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/hwuaomt.png" group-title="Nuevo",IQ Channel (Costa Rica)
+https://rtmp.info/iqtv/envivo/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i0.wp.com/juanpabloduartetv.com/wp-content/uploads/2024/08/logo-JPDTV-100-x-100.png" group-title="Nuevo",JPD TV HD
+https://imagenuniversaltv.net:3026/live/juanpabloduartetvlive.m3u8
+#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3812-294x165-FFFFFF.jpg" group-title="Nuevo",Junior Technologia TV HD
+https://streamunoapp.com:3616/live/juniorrodrigueztvlive.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8wDMgmB.jpg" group-title="Nuevo",La Perla Radio TV (Ecuador)
+https://eu1.servers10.com:8081/8068/index.m3u8
+#EXTINF:-1 tvg-logo="https://populartv.cl/wp-content/uploads/2026/05/lapopu.png" group-title="Nuevo",La Popular TV (Chile)
+https://tv.arkeo.cl:19360/8052/8052.m3u8
+#WiiTV-MAX:992920
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nJOVM6e.png" group-title="Nuevo",La Red HD (Nacional)
+https://ddycmnicl95kp.cloudfront.net/live/xmw27slnrnv8/master.m3u8
+#EXTINF:-1 group-title="Nuevo",LA TELE HD
+http://181.66.249.246:8000/play/a04q/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PmFBL7x.png" group-title="Nuevo",Lapacho Canal 11 Formosa (Formosa)
+https://stmvideo6.livecastv.com/oncestream/oncestream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/YjgYYH3.png" group-title="Nuevo",Latacunga TV HD (Cotopaxi)
+https://stmv1.voxtvhd.com.br/latacungatv/latacungatv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://latinostvny.com/templates/yootheme/cache/87/Logo%20Latinos%20TV-8742edc6.webp" group-title="Nuevo",Latino TV NY
+https://5790d294af2dc.streamlock.net/latinostv/latinostv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/WvksP6FB/Fabian-Vision.png" group-title="Nuevo",Latinos TV (España)
+https://video.latinostv.es/hls/live/tv.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/fc5IHSy.png" group-title="Nuevo",Lenca Television Canal 40 (Intibucá)
+https://lencatelevision.com/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/rdpcv7C/1689421727166.jpg" group-title="Nuevo",Limón TV (Limón)
+http://k4.usastreams.com/limontv1/limontv1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/liratvlive/picture?width=200&height=200" group-title="Nuevo",LIRA TV
+https://cloud2.streaminglivehd.com:1936/liratv/liratv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3qGSAT3.png" group-title="Nuevo",Loreto TV HD (Orellana)
+https://loretotv.moxapps.shop/live/QFM7KYOlxWd47ybXB3Z1u2P13Py1/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5xw86wu.png" group-title="Nuevo",Los Santos TV (Zona de los Santos)
+https://tiquiciatv.com/hls/lstv.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/m95tvmarbella/picture?width=200&height=200" group-title="Nuevo",M95 Marbella
+https://limited2.todostreaming.es/live/m95-livestream.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ez1NxwJ.jpg" group-title="Nuevo",Marca TV (Cotopaxi)
+http://200.7.219.221:8088/live/livetv/index.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/208138.png?1785464177" group-title="Nuevo",MAXC Comedy TV
+https://183.giatvcdn.com/giatvplayout7/giatv-208730/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/8CjY6k8p/Diseno-sin-titulo(10).png" group-title="Nuevo",MaxiVision TV (Argentina)
+https://video03.logicahost.com.br/maxivisiontv/maxivisiontv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jPRPzJdX/maxtvmovies.jpg" group-title="Nuevo",MAXTV Movies
+https://tvstreaming.albpo.com/memfs/8d987761-7923-4532-a95d-20723ae95374.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jPRPzJdX/maxtvmovies.jpg" group-title="Nuevo",MAXTV Retro
+https://tvstreaming.albpo.com/memfs/b55226da-30ec-434a-9090-166df8a37d5b.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0c/Marvel_Cinematic_Universe_logo.png" group-title="Nuevo",MCU TV
+https://183.giatvcdn.com/ssh101/ssh101/imcu/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RlZfR84.png" group-title="Nuevo",Mega (Chile)
+https://unlimited1-cl-isp.dps.live/mega/mega.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://meganetfun.com/storage/channel-logos/QgwDHIf31p28XVtZmO8w7PnHWkbuQ5rWyg8Cmv0Q.png" group-title="Nuevo",MegaHits HD
+https://183.giatvcdn.com/giatv/giatv-megahits/megahits/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yID5T2S.jpg" group-title="Nuevo",Metropoli Medios TV (Ecuador)
+https://eu1.servers10.com:8081/8214/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/0yDFDrd4/461256439-430833532878398-7751648085964012821-n.jpg" group-title="Nuevo",MGA TV (Nicaragua)
+https://183.giatvcdn.com/giatv/giatv-managuatv/managuatv/playlist.m3u8
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-logo="https://vcz-ktest2-cloud-vodlix-com.b-cdn.net/u/ktest2/files/thumbs/2025/07/01/1751333788lNZ0MTgbtO-300x300-square.png" group-title="Nuevo",Mi Miedo Canal
+https://ssai.aniview.com/api/v1/hls/stream.m3u8?AV_PUBLISHERID=669e9bb2aaf074dd9e077ec4&AVS_SSAIID=68633d4ac3302588b109f253&AV_CHANNELID=68633d1213887c7ac20827fb&AV_IS_LIVE=1
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-logo="https://vcz-ktest2-cloud-vodlix-com.b-cdn.net/u/ktest2/files/thumbs/2025/03/26/1743028190AhN4NcSu8L-300x300-square.png" group-title="Nuevo",Mi Raza Canal
+https://ssai.aniview.com/api/v1/hls/stream.m3u8?AV_PUBLISHERID=669e9bb2aaf074dd9e077ec4&AVS_SSAIID=682cf5926174da110b0a33bc&AV_CHANNELID=682cf3cdef36408d490324be&AV_IS_LIVE=1
+#WiiTV-MAX:2500000
+#EXTINF:-1 tvg-logo="https://vcz-ktest2-cloud-vodlix-com.b-cdn.net/u/ktest2/files/thumbs/2025/03/26/1743028543DGdNGBXCOU-300x300-square.png" group-title="Nuevo",Mi Raza Canal Plus
+https://ssai.aniview.com/api/v1/hls/stream.m3u8?AV_PUBLISHERID=669e9bb2aaf074dd9e077ec4&AVS_SSAIID=682cf5bc383518db880b103b&AV_CHANNELID=682cf3fbeff04d2be407a5f6&AV_IS_LIVE=1
+#EXTINF:-1 tvg-logo="https://www.mi-television.com/img/logo_100_2024.png" group-title="Nuevo",Mi Televisión
+https://mitv.getstreamhosting.com:1936/live/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://miamitv.com/img/channels/fit/positivejamz.webp" group-title="Nuevo",Miami TV Positive Jamz
+https://webstream.miamitv.com/positivejamz/_definst_/positivejamz/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/HTxJBRY3/Miami-TV-Models.png" group-title="Nuevo",MiamiTV Models
+https://webstream.miamitv.com/miamitvmodels/_definst_/models/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://img1.wsimg.com/isteam/ip/28d1ca97-91d1-4d13-8b0c-34df7cc9f33e/logo1.png/:/rs=w:461,h:150,cg:true,m/cr=w:461,h:150/qt=q:95" group-title="Nuevo",MIMUTV HD
+https://s.emisoras.tv:8081/mimutv/index.m3u8
+#EXTINF:-1 tvg-logo="https://mitvpy.com/wp-content/uploads/2025/07/cropped-C015-LOGO-02.png" group-title="Nuevo",MiTVpy (Paraguay)
+https://edge.enhdtv.com/8070/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/8LCNYCXp/mixboliviatv.png" group-title="Nuevo",Mix Bolivia SD
+https://183.giatvcdn.com/ssh101/ssh101/mixboliviatvhd/playlist.m3u8
+#WiiTV-MAX:921600
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GvqbLZB.png" group-title="Nuevo",Moconomy Economía y Finanzas (Nacional)
+https://05121b0bfc74401283b3f3848ab06336.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/LG-es_MoconomyEconomiayFinanzas/playlist.m3u8
+#EXTINF:-1 group-title="Nuevo",Multicanal TV (Protelco y Telecable)
+https://183.giatvcdn.com/ssh101/ssh101/multicanal/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/1JznRxPL/MC.png" group-title="Nuevo",MultiCinema
+http://190.61.101.11:7050/play/a09p/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/bwNtF8S5/20.png" group-title="Nuevo",MultiVox La India (SUB/IA DUB)
+https://stmv6.voxtvhd.com.br/cinehindi/cinehindi/playlist.m3u8
+#EXTINF:-1 group-title="Nuevo",Navez Mix TV
+https://livefta.malimarcdn.com/ftaedge00/ohmuanglao.stream/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xtu85tb.png" group-title="Nuevo",NEO TV Digital
+https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
+#EXTINF:-1 tvg-logo="https://nexpanama.com/wp-content/uploads/2019/08/logo-nex-web3.png" group-title="Nuevo",NexPanama (Panamá)
+https://movil.ejeserver.com/live/nextv.m3u8?r=936
+#EXTINF:-1 tvg-logo="https://i.imgur.com/lJCIqYn.png" group-title="Nuevo",NG Federal TV (Resistencia - Chaco)
+https://617c5175c970b.streamlock.net:4444/tvlink/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Nitro_Logo.svg/960px-Nitro_Logo.svg.png" group-title="Nuevo",Nitro HD
+http://205.235.6.29:8000/play/a0xw/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2MNzXN7/Channels4-profile-9.jpg" group-title="Nuevo",Norte Informativo TV (Costa Rica - San Carlos)
+https://videohd.live:19360/8076/8076.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/u9umNKp.jpeg" group-title="Nuevo",Oasis TV HD
+https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/209552.png" group-title="Nuevo",ON TV
+https://183.giatvcdn.com/giatv/giatv-Ontv/Ontv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6HxLUQd.png" group-title="Nuevo",Onda Valencia TV (Valencia)
+https://cloudvideo.servers10.com:8081/8116/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/j5Vvxd5.png" group-title="Nuevo",Oromar TV HD (Manabí)
+https://stream.oromar.tv/hls/oromartv_hi/index.m3u8
+#WiiTV-MAX:2048000
+#EXTINF:-1 tvg-logo="https://i.imgur.com/MsIx7Ax.png" group-title="Nuevo",People Are Awesome (EE.UU.)
+https://9b9239cd4c5e49d9b3acd4b6472753d8.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-es_PeopleAreAwesome/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/0jTwh5Mn/El-Pituco-TV.png" group-title="Nuevo",Pituco TV
+https://imagenuniversaltv.net:3439/live/elpitucolive.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Ax6P1Ri.png" group-title="Nuevo",Platzi TV
+https://mdstrm.com/live-stream-playlist/629a63ae8df27c082901f78b.m3u8
+#WiiTV-MAX:768000
+#EXTINF:-1 tvg-logo="https://i.imgur.com/LQB6G3s.jpg" group-title="Nuevo",POP World TV (España)
+https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZEBOeGe.png" group-title="Nuevo",PortalFoxMix (Chile)
+https://panel.tvstream.cl:1936/8040/8040/playlist.m3u8
+#WiiTV-MAX:511680
+#EXTINF:-1 tvg-logo="https://i.ibb.co/rGp2ynmR/0-16x9-4.png" group-title="Nuevo",PowerNation (Internacional)
+https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-69814bbff871095eafc65925.m3u8?x-plex-token=bzXsyCYJ-nkBVKHm7df_
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6f8EYC2.jpeg" group-title="Nuevo",Quántica TV (Argentina - San Vicente - Buenos Aires)
+https://videostream.shockmedia.com.ar:19360/quanticatv/quanticatv.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/qZzSOeU.png" group-title="Nuevo",Radio Cuenca Estéreo (Ecuador)
+https://eu1.servers10.com:8081/8074/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/chPfoOs.png" group-title="Nuevo",Radio Ideal 104.7 FM HD(La Ceiba)
+https://www.idealfm104-7.com/hls/0/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/C9zjz9p/343159606-190989583743350-3489987129696505785-n.jpg" group-title="Nuevo",Radio Imagen 105.1 FM HD (San Pedro Sula)
+https://streaming.imagenfm105-1.com/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/WGkMt2j.png" group-title="Nuevo",Red Advenir TV
+http://streamer1.streamhost.org:1935/salive/GMIredadvenirm/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/I7yB176.png" group-title="Nuevo",Red TV Shop
+https://master.tucableip.com/redtvshop/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Pzf2ZAW.png" group-title="Nuevo",Red TVE Ventanas (Ecuador - Los Ríos)
+https://s2.tvdatta.com:3825/live/redtvelive.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/brh7qmQP/6-2.png" group-title="Nuevo",Ritmo Universal (Argentina)
+https://stmv6.voxtvhd.com.br/ritmouniversal/ritmouniversal/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oFGiW7u.png" group-title="Nuevo",RN Televisión (Perú - Yurimaguas - Loreto)
+https://videoserver.tmcreativos.com:19360/rnyurimaguas/rnyurimaguas.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DAK5ZnD.png" group-title="Nuevo",RSelvaTV (Perú - Pucallpa - Ucayali)
+https://live.obslivestream.com/selvatv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/cECNvvr.png" group-title="Nuevo",RTP (La Paz)
+https://rtp.noxun.net/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RRckCvf.png" group-title="Nuevo",RTQ Queretaro SD (Querétaro)
+https://59d39900ebfb8.streamlock.net/rytqrolive/rytqrolive/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/prNNXx7q/rtv-canal-57-sv.png" group-title="Nuevo",RTV Canal 57 HD
+https://stream.giostreaming.app/rtvcanal57/rtvcanal57.m3u8
+#WiiTV-MAX:1636000
+#EXTINF:-1 tvg-logo="https://i.imgur.com/zKWFgeQ.png" group-title="Nuevo",RTVD 4 HD
+https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bGoGiry.png" group-title="Nuevo",San Luis + (San Luis)
+https://stream.condoristream.com/live/gFNNZzfsW2e8VsnfRnqP2oHtOMK9V8GO/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SnbGpoK.png" group-title="Nuevo",Santa María TV (Coyhaique - Aysén)
+https://pantera1-100gb-cl-movistar.dps.live/smtv/smtv.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/obTnd32.png" group-title="Nuevo",Sarapiquí TV (Costa Rica - Heredia)
+http://tiquiciatv.com:1935/stv/web/playlist.m3u8
+#EXTINF:-1 group-title="Nuevo",Sistema 1 TV
+https://183.giatvcdn.com/ssh101/ssh101/sistema1tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" group-title="Nuevo",Sony Channel
+http://181.119.177.253:8000/play/a03z/index.m3u8
+#EXTINF:-1 group-title="Nuevo",SumaQ
+https://183.giatvcdn.com/ssh101/ssh101/makins/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TPgVXb8p/SVPlus.png" group-title="Nuevo",SV+ SD
+http://186.33.0.57:8000/play/a02q/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3CEijac.png" group-title="Nuevo",T13 En Vivo (Chile - Nacional)
+https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8
+#EXTINF:-1 group-title="Nuevo",TAK TV
+https://183.giatvcdn.com/ssh101/ssh101/taktvonline/playlist.m3u8
+#EXTINF:-1 group-title="Nuevo",TD+ 2 HD (Nacional)
+http://45.186.106.207:8000/play/a06s/index.m3u8
+#EXTINF:-1 group-title="Nuevo",TD+ HD (Nacional)
+http://45.186.106.207:8000/play/a06r/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRwYxc2.png" group-title="Nuevo",Tele Uno (Costa Rica)
+http://tv.teleunotv.cr:1935/TVUNO/TVUNO/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CsPkwD5.png" group-title="Nuevo",Telecadena 7y4 SD (Nacional)
+http://186.33.0.57:8000/play/a04v/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oPSfsvy.png" group-title="Nuevo",Teleceiba HD (Nacional)
+https://teleceiba.com/stream/tlcb720.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZDenyAE.png" group-title="Nuevo",TeleCinco Trelew (Chubut / Argentina)
+https://stmvideo1.livecastv.com/tele5trelew/tele5trelew/playlist.m3u8
+#EXTINF:-1 group-title="Nuevo",Telecolor
+https://cloud.livescast.com:19360/telecolor/telecolor.m3u8
+#EXTINF:-1 tvg-logo="https://tse1.mm.bing.net/th/id/OIP.mHBTOx8YSGwDYUNAbTBKUAHaCv?r=0&pid=Api" group-title="Nuevo",Teleflix HD
+http://167.250.223.26:9998/play/a04r/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BXyplMX.png" group-title="Nuevo",Teleganés Madrid (Leganés - Madrid)
+https://nlb2-live.emitstream.com/hls/5z6oj7ziwxzfnj78vg2m/master.m3u8
+#EXTINF:-1 tvg-logo="https://xtrematv.com/wp-content/uploads/2025/11/44.jpg" group-title="Nuevo",Telemix
+https://183.giatvcdn.com/giatv/giatv-telemixenvivo/telemixenvivo/playlist.m3u8
+#WiiTV-MAX:1707200
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="Nuevo",Telemundo Acción
+https://xumo-drct-ch835-ekq0p.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="Nuevo",Telemundo Internacional
+http://181.119.177.253:8000/play/a0dh/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="Nuevo",Telemundo Noticias California
+https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/243d5ec1-ceba-4f97-a361-53317e949324/3.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="Nuevo",Telemundo Noticias Florida
+https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/32d83610-b3ed-4e0c-bc1a-9cf4055cc405/3.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="Nuevo",Telemundo Noticias Noreste
+https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/66161901-7eb2-48dc-a4a0-cfedd504324d/3.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="Nuevo",Telemundo Noticias Texas
+https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/c645024e-07d4-4cb0-8dae-4e7111774f4f/3.m3u8
+#WiiTV-MAX:1926962
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="Nuevo",Telemundo Puerto Rico
+https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
+#WiiTV-MAX:1707200
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="Nuevo",Telemundo Romance
+https://xumo-drct-ch836-57aiq.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/cHMfmO7.png" group-title="Nuevo",Teleonuba Huelva (Huelva)
+https://5f71743aa95e4.streamlock.net:1936/Teleonuba/_definst_/endirecto/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/cu7hTn8.png" group-title="Nuevo",Teleselva (Perú - Satipo - Junín)
+https://7.innovatestream.pe:19360/tvnoticiassatipo/tvnoticiassatipo.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZzeZKCu.png" group-title="Nuevo",Telesistema 11 SD
+http://187.245.231.227:8000/play/a0ro/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/P50VjRX.png" group-title="Nuevo",Telesur (Latinoamérica)
+https://mblesmain01.telesur.ultrabase.net/mbliveMain/480p/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ctnvE3c.png" group-title="Nuevo",TELETICA 7 HD
+http://190.61.101.11:7050/play/a07t/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8LnLEQz.png" group-title="Nuevo",Televisión Olanchana HD (Olancho)
+https://viewhn.com/canal30/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Cgy4TbN.png" group-title="Nuevo",TeveGlobo Xela HD (Quetzaltenango)
+https://183.giatvcdn.com/giatv/giatv-tevegloboxela/tevegloboxela/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mev90pC.jpg" group-title="Nuevo",TicaVisión HD (Alajuela)
+https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/T9vWjeB.png" group-title="Nuevo",Tiva TV (Puerto Rico)
+https://link.frontlayer.com/services/hls2/fl496518/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/TNT_Series_Logo_2016.png" group-title="Nuevo",TNT Series HD
+http://45.130.161.15:8000/play/a032/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/2SZ7xrsc/9-2.png" group-title="Nuevo",Tropi TV (Argentina)
+https://stmv3.voxtvhd.com.br/tropixtrema/tropixtrema/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oT5CAvd.png" group-title="Nuevo",TUDN
+http://181.119.177.253:8000/play/a0ds/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/UJhQoUK.png" group-title="Nuevo",TV Azteca Guate SD
+http://45.5.118.152:8000/play/a03v/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/lhI8Rs0.png" group-title="Nuevo",TV Más HD (Veracruz)
+https://5ca9af4645e15.streamlock.net/rtv/videortv/.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0fg6m2L.png" group-title="Nuevo",TV Norte (Chiclayo / Lambayeque)
+https://live-evg5.tv360.bitel.com.pe/bitel/tvnorte/playlist.m3u8
+#WiiTV-MAX:400000
+#EXTINF:-1 tvg-logo="https://i.imgur.com/VrqjFUf.png" group-title="Nuevo",TV Usach (Santiago)
+https://stv4.janus.cl/playlist/stream.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.technettv.com/channel/27063/logo_256_1720730035.png" group-title="Nuevo",TV5 HD (Solola)
+http://45.5.118.152:8000/play/a09y/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/fyCC8R6.png" group-title="Nuevo",TVM 25 SD
+http://177.53.153.21:8000/play/a18i/index.m3u8
+#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/7acae1_a48b9d3c7577439cb57f4759aef99916~mv2.png" group-title="Nuevo",TVO (Quetzaltenango)
+https://cdn.streamhispanatv.net:3989/live/tvolive.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/uX1S3kt.png" group-title="Nuevo",TVP Ciudad Obregón (Sonora)
+https://5ca3e84a76d30.streamlock.net/gpacifico3/obregon.smil/.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dht94P4.png" group-title="Nuevo",TVUNO (Perú)
+https://streamtv.onliv3.online:1936/karibtv/karibtv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.ultralaradio.mx/sad/imagenes/sucursales/1.png" group-title="Nuevo",Ultra TV Puebla HD (Puebla)
+https://5e50264bd6766.streamlock.net/telemetrika2/smil:telemetrika2.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/avBL8pQ.png" group-title="Nuevo",Universal Comedy HD
+http://45.130.161.15:8000/play/a03j/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/OwSlGMu.png" group-title="Nuevo",Universal Crime HD
+http://45.228.234.62:8000/play/a05v/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jnjvR5f.png" group-title="Nuevo",Universal TV
+http://186.33.1.71:8000/play/a0ih/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/M5PvB8Jk/nomtv.jpg" group-title="Nuevo",Universo TV MTV 93.1 (Argentina)
+https://183.giatvcdn.com/giatv/giatv-universotv/universotv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png" group-title="Nuevo",Univision HD
+http://190.61.101.11:7050/play/a05k/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://tvadmin.upea.bo/storage/imagenes_institucion/imagen_institucion_66cd025754fcb.png" group-title="Nuevo",UPEA TV (El Alto)
+https://tvstream.upea.bo/hls/oSs0jSWumTFIIVY97559.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RvIkFxp.png" group-title="Nuevo",Valle Nuevo TV HD
+https://stmv6.voxtvhd.com.br/vallenuevotv/vallenuevotv/playlist.m3u8
+#WiiTV-MAX:990000
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5qlVblr.png" group-title="Nuevo",VB Media TV (México)
+https://capomo01-enitv.eninetworks.com/locales_vbmedia_publico/index.m3u8
+#WiiTV-MAX:1660000
+#EXTINF:-1 tvg-logo="https://venevision.vod.immergo.tv/venevision/uploaded/6b2f0053-d5f4-43ac-bd88-542b79fbfba6.png" group-title="Nuevo",Venevision Noticias (Venezuela)
+https://dai.google.com/linear/hls/event/q2LqrJ2ZRP6UuyzA6X0VsA/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aJ4XExn.png" group-title="Nuevo",Vía Altomayo (Perú - Moyobamba - San Martín)
+https://live.obslivestream.com/viaaltomayomux/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ndOGVXI.png" group-title="Nuevo",Vibe TV HD (Guanajuato)
+https://5ca9af4645e15.streamlock.net/vibetv/videovibetv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/7ZCht70h/2695-294x165-FFFFFF.png" group-title="Nuevo",Visión Dorada TV (Colombia - La Dorada - Caldas )
+https://movil.ejeserver.com/live/visiondorada.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/4gj5NMa.png" group-title="Nuevo",Visión NDV (Perú - Pucallpa)
+https://soportedvb.click:3891/live/visionndvlive.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/TOnknEW.png" group-title="Nuevo",VNP (Lima)
+https://videoserver.tmcreativos.com:19360/visionnoticias/visionnoticias.m3u8
+#EXTINF:-1 tvg-logo="https://telechancho.github.io/tvlogos/Vorterix.jpg" group-title="Nuevo",Vorterix (Mendoza)
+https://vivo.solumedia.com:19360/vorterixmza/vorterixmza.m3u8
+#EXTINF:-1 tvg-logo="https://telechancho.github.io/tvlogos/Vorterix.jpg" group-title="Nuevo",Vorterix (San Luis)
+https://streamyes.alsolnet.com/vorterixvillademerlo/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0bFVvKj.png" group-title="Nuevo",VTV Valle Televisión HD (San Felipe / Los Andes - Valparaíso)
+https://unlimited1-us.dps.live/vtv/vtv.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/LbZkdca.png" group-title="Nuevo",XHUNES Señal España HD (Durango)
+https://tv91.hostingnuclear.com:19360/xhunestv/xhunestv.m3u8
+#EXTINF:-1 group-title="Nuevo",Xiomoz
+https://183.giatvcdn.com/ssh101/ssh101/xiomoz/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://visualargentina.com.ar/wp-content/uploads/2026/04/7.jpg" group-title="Nuevo",Xphere Cosmos
+https://stmv2.voxtvhd.com.br/xpherecosmos/xpherecosmos/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/LdGZ8hkg/xtra-tv.png" group-title="Nuevo",Xtra TV (Rep. Dominicana)
+https://edge.essastream.com/xtratv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/7LHJJ9X0/3.png" group-title="Nuevo",XtremaTV
+https://stmv6.voxtvhd.com.br/canal1/canal1/playlist.m3u8
