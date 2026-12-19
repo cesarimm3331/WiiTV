@@ -8,11 +8,11 @@ app_size=2886400
 app_sha256=096def6d76ce30dfcb32857a947aaaf3ab4a8db674184b3594500950249abd31
 
 # --- Lista de canales ---
-channels_version=2026.12.18.2
+channels_version=2026.12.19
 channels_url=https://raw.githubusercontent.com/cesarimm3331/WiiTV/main/channels.m3u
-channels_size=302683
-channels_sha256=2ec7bdf9662f58f16ec767025b35cf93761accf6aa0a92ef43852ee995d261d2
+channels_size=304934
+channels_sha256=68dc1c14cfaa8fb2cd06ac862802789c85d37f4650836a68b6cb2e83fefde4a2
 
 # --- Notas de la version ---
-notes_es=1356 canales: Fox Kids Brasil y Chespirito inestables
-notes_en=1356 channels: Fox Kids Brazil and Chespirito unstable
+notes_es=1356 canales optimizados
+notes_en=1356 optimized channels
