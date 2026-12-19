@@ -8,11 +8,11 @@ app_size=2886400
 app_sha256=096def6d76ce30dfcb32857a947aaaf3ab4a8db674184b3594500950249abd31
 
 # --- Lista de canales ---
-channels_version=2026.12.19.4
+channels_version=2026.12.19.5
 channels_url=https://raw.githubusercontent.com/cesarimm3331/WiiTV/main/channels.m3u
-channels_size=323626
-channels_sha256=e9c7c21dd61c0e458cfbe66cb6336747c808ae0f2a8e155805a4db9bbdefc702
+channels_size=323662
+channels_sha256=effdc598eb07e6eb74eed9f9e46cfbeae08248a3e813c52e44d591ddc71e3f88
 
 # --- Notas de la version ---
-notes_es=1452 canales: Jetix y Cartoon Network en Nuevo
-notes_en=1452 channels: Jetix and Cartoon Network in New
+notes_es=1452 canales: Jetix y Cartoon Network marcados inestable
+notes_en=1452 channels: Jetix and Cartoon Network marked unstable
