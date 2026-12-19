@@ -358,8 +358,9 @@ http://38.59.135.250:8001/play/a0ll/index.m3u8
 #WiiTV-MAX:1355200
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="México",Canal 6 CDMX
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=6405
+#WiiTV-MAX:2298304
 #EXTINF:-1 tvg-id="CanalOnce.mx" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Canal_Once_logo_2025.png" group-title="México",Canal Once
-https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
+https://vivo.canaloncelive.tv/oncedos/ngrp:pruebachunks_all/.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f1/Logooficial.png" group-title="México",Capital 21
 https://s5.mexside.net:1936/respaldo/respaldo/chunklist_w390601932.m3u8
 #WiiTV-MAX:1355200
