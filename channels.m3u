@@ -31,9 +31,6 @@ https://bein-xtra-bein.amagi.tv/playlist.m3u8
 #WiiTV-MAX:1249336
 #EXTINF:-1 tvg-id="beINSPORTSXTRAenEspanol.us" tvg-logo="https://i.imgur.com/V562tpO.png" group-title="Deportes",beIN SPORTS XTRA en Español
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
-#WiiTV-MAX:1596000
-#EXTINF:-1 tvg-logo="https://i.imgur.com/1l3t5jd.png" group-title="Deportes",BEK Sports West (inestable)
-https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8
 #WiiTV-MAX:1511427
 #EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790182833200/6a8e1eb7f5d6_640_360.png" group-title="Deportes",Bicolor+
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8
@@ -173,9 +170,6 @@ https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
 #WiiTV-MAX:564000
 #EXTINF:-1 tvg-name="Monterrico TV" tvg-logo="https://i.imgur.com/SuVO9T7.png" group-title="Deportes",Monterrico TV
 https://www.opencaster.com/resources/hls_stream/hipodromojcp2.m3u8
-#WiiTV-MAX:1091200
-#EXTINF:-1 tvg-name="Motorvision TV" tvg-logo="https://i.postimg.cc/PNnH6pjK/Diseno-sin-titulo(13).png" group-title="Deportes",Motorvision TV (inestable)
-https://d23obwy8cjdxix.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-w27b5ewgr6d28/mv_es.m3u8
 #WiiTV-MAX:1513283
 #EXTINF:-1 tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/ca0d2254-81fc-4dc1-996c-4c9c228d7ec9.png" group-title="Deportes",NASCAR
 https://amg26268-amg26268c35-amgplt0018.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg26268-amg26268c35-amgplt0018/playlist.m3u8?ads_amagi_channel_id=1123&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB17&ads_content_genre=sports&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=nascar_uk&ads_rtv_content_id=7782&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=990c56f4-a54e-4e3b-a7df-36d8b8b212ab&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
@@ -273,9 +267,6 @@ https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/b08022c8-994e-468
 #WiiTV-MAX:1744161
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Deportes",TyC Sports
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
-#WiiTV-MAX:2340800
-#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1000012ML_20260528T041831SQUARE.png" group-title="Deportes",UEFA Champions League (inestable)
-https://d3ljyuzcsv43as.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gy1wxucs6o7oa/master.m3u8
 #WiiTV-MAX:1363998
 #EXTINF:-1 tvg-logo="https://i.ibb.co/jkxk9Bxr/ufc-PNG64.png" group-title="Deportes",UFC
 https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8
@@ -810,8 +801,6 @@ https://jmp2.uk/stvp-ES300029LP
 #WiiTV-MAX:2187900
 #EXTINF:-1 tvg-id="AnimeVisionClassics.es" tvg-name="Anime Visión Classics" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3000288I_20250326T013528SQUARE.png" group-title="Anime",Anime Visión Classics
 https://jmp2.uk/stvp-ES3000288I
-#EXTINF:-1 tvg-name="Anime Zone TV" tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" group-title="Anime",Anime Zone TV (inestable)
-http://animezonetv.net/hls/stream.m3u8
 #WiiTV-MAX:1686360
 #EXTINF:-1 tvg-name="Beyblade" tvg-logo="https://www.pngarts.com/files/12/Beyblade-Logo-PNG-Image.png" group-title="Anime",Beyblade
 https://amg01796-amg01796c8-rakuten-es-5333.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-beybladees-rakutenes/playlist.m3u8
@@ -842,8 +831,6 @@ https://cdn.kift.live/live/nica/index.m3u8
 #WiiTV-MAX:1363709
 #EXTINF:-1 tvg-id="RetroCrush.us" tvg-name="RetroCrush" tvg-logo="https://i.imgur.com/M40b4YI.png" group-title="Anime",RetroCrush
 https://linear-899.frequency.stream/dist/cineverse/899/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-name="TALTAL TV" tvg-logo="https://pbs.twimg.com/profile_images/2047461178071265280/Cls7Do2F.jpg" group-title="Anime",TALTAL TV (inestable)
-https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION/TALTALTVANIMACION/playlist.m3u8
 #EXTINF:-1 tvg-name="TALTAL TV 2" tvg-logo="https://pbs.twimg.com/profile_images/2047461178071265280/Cls7Do2F.jpg" group-title="Anime",TALTAL TV 2 (inestable)
 https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION2/TALTALTVANIMACION2/playlist.m3u8
 #WiiTV-MAX:1686360
@@ -1698,9 +1685,6 @@ https://183.giatvcdn.com/ssh101/ssh101/gogoplay/playlist.m3u8
 #WiiTV-MAX:1030979
 #EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/Ww-AwBuGWla-DxU5hwzFOpOvovX-Lm6JP-E0O6Nytb8GTiBr05wzyfITVX5mpJo1vg=w526-h296" group-title="Bolivia",GoGoPlay TVE
 https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAYTVE/NEOGOGOPLAYTVE/playlist.m3u8
-#WiiTV-MAX:2225409
-#EXTINF:-1 group-title="Bolivia",Red Chuquisaqueña (inestable)
-https://183.giatvcdn.com/ssh101/ssh101/bolivianews/playlist.m3u8
 #WiiTV-MAX:1728828
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/209672.png?1791344674" group-title="Bolivia",SPC Canal 15 (inestable)
 https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8
