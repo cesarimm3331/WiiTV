@@ -2,25 +2,33 @@
 
 **TV en vivo para Wii U** (homebrew, Aroma). WiiTV reproduce canales de TV en vivo por internet (HLS): el video va en la TV y la lista de canales con los controles en el GamePad. También funciona con Pro Controller y Wiimote.
 
-Versión actual: **1.16** · **1.023 canales** en 26 grupos.
+Versión actual: **1.20** · **1.415 canales** en 27 grupos.
 
 ## Descarga
 
-Paquete completo (app y archivos necesarios):
+### Si es tu primera vez
+
+Descarga el **paquete completo** (app y archivos necesarios):
 
 **https://www.mediafire.com/file/6zgschr7q2asiox/WiiTV+1.6.zip/file**
 
-También puedes descargar solo `wiitv.wuhb` desde la última [release](https://github.com/cesarimm3331/WiiTV/releases).
+Después descarga el **`wiitv.wuhb` más reciente** desde la última [release](https://github.com/cesarimm3331/WiiTV/releases) y **reemplaza el `wiitv.wuhb` que viene en el paquete** por ese más reciente, antes de copiar todo a la SD. Así empiezas directamente con la versión actual.
+
+### Si ya tienes WiiTV
+
+Actualiza desde la app en **Ajustes → Buscar actualizaciones**: los canales y la guía llegan al momento, y la app nueva se descarga ahí mismo y se aplica renombrando el archivo en la SD, como indica la app.
 
 ## Instalación
 
 1. Descarga el paquete completo y descomprímelo.
-2. Pega las dos carpetas, **`wiiu`** y **`WiiTV`**, en la raíz de la SD.
-3. Reinicia la consola y abre WiiTV.
-4. Los canales, la guía de programación y las actualizaciones llegan desde **Ajustes → Buscar actualizaciones**.
+2. Reemplaza el `wiitv.wuhb` del paquete por el más reciente de la última release.
+3. Pega las dos carpetas, **`wiiu`** y **`WiiTV`**, en la raíz de la SD.
+4. Reinicia la consola y abre WiiTV.
+5. Los canales, la guía de programación y las actualizaciones llegan desde **Ajustes → Buscar actualizaciones**.
 
 ## Funciones
 
+- Menú principal de **carpetas por categoría con iconos**: entra a Series, Películas, Deportes y más sin buscar con L/R
 - Guía de programación Ahora/Sigue en más de 200 canales, regenerada a diario
 - Favoritos y canales recientes por perfil, con tu Mii
 - Búsqueda de canales y barra de desplazamiento táctil
@@ -34,12 +42,13 @@ También puedes descargar solo `wiitv.wuhb` desde la última [release](https://g
 
 ## Controles
 
-- **Lista de canales:** cruceta para moverte, **A** reproducir, **X** favorito, **L/R** cambiar de grupo, **+** buscar, **B** ajustes
+- **Carpetas:** cruceta para moverte, **A** abrir categoría, **+** buscar, **B** ajustes
+- **Lista de canales:** cruceta para moverte, **A** reproducir, **X** favorito, **L/R** cambiar de grupo, **+** buscar, **B** volver a carpetas
 - **Reproductor:** **B** volver, **A** espejo en GamePad, **arriba/abajo** volumen, **derecha** cambiar pista de audio
 
 ## Canales
 
-1.022 canales en 26 grupos: España, Deportes, Películas, Música, Brasil, Series, Animación, Entretenimiento, México, Guatemala, Perú, Paraguay, Anime, Chile, Argentina, República Dominicana, Bolivia, Venezuela, Colombia, Honduras, Ecuador, Costa Rica, Noticias, Telenovelas, Nicaragua y El Salvador.
+1.415 canales en 27 grupos: España, Deportes, Películas, Música, Brasil, Series, Animación, Documentales, Entretenimiento, México, Guatemala, Perú, Paraguay, Anime, Chile, Argentina, República Dominicana, Bolivia, Venezuela, Colombia, Honduras, Ecuador, Costa Rica, Noticias, Telenovelas, Nicaragua y El Salvador.
 
 La lista se actualiza desde la app; no necesitas descargar nada a mano.
 
