@@ -3403,55 +3403,20 @@ https://stmv2.voxtvhd.com.br/xphereone/xphereone/playlist.m3u8
 https://stmv2.voxtvhd.com.br/xpherescience/xpherescience/playlist.m3u8
 #EXTINF:-1 tvg-name="Xphere Wild" tvg-logo="https://visualargentina.com.ar/wp-content/uploads/2026/04/12.jpg" group-title="Documentales",Xphere Wild
 https://stmv2.voxtvhd.com.br/xpherewild/xpherewild/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/OqfBMGy.png" group-title="Nuevo",ABC TV HD
-http://45.170.130.224:8000/play/a04r/index.m3u8
 #EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/02/17/06/1771283483327/a3009cb8745d_480_270.png" group-title="Nuevo",ADA TV (Chile)
 https://live-evg10.tv360.bitel.com.pe/bitel/alasdeaguilaSRT/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/VqwyCV1.png" group-title="Nuevo",Asomavisión (Ecuador)
 https://asomatv.cloud-ip.cc/livestream/stream.m3u8
-#WiiTV-MAX:3088000
-#EXTINF:-1 tvg-logo="https://i.imgur.com/fY9256H.png" group-title="Nuevo",ATV + HD (Arequipa / Nacional)
-http://181.66.249.246:8000/play/a04d/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/npiRBPC.png" group-title="Nuevo",Boca Chica TV 3 HD
 https://fox.hostlagarto.com:8081/bocachicatv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/39Z9cyWd/Repretel-11-logo.png" group-title="Nuevo",Canal 11 Repretel SD (Nacional)
 http://45.5.117.188:8000/play/a02w/index.m3u8
-#EXTINF:-1 group-title="Nuevo",CANAL 21 (TELEVISION CHICHICASTECA)
-http://45.5.118.152:8000/play/a07c/index.m3u8
 #EXTINF:-1 tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Canal-3-Guatemala-en-VIVO-Online-en-directo-1068x601.png" group-title="Nuevo",Canal 3 El Super Canal SD
 https://ddycmnicl95kp.cloudfront.net/live/i8bocdjcqa5r/master.m3u8
-#EXTINF:-1 group-title="Nuevo",CANAL 31 (TELEVISION CHICHICASTECA)
-http://45.5.118.152:8000/play/a06i/index.m3u8
-#EXTINF:-1 group-title="Nuevo",CANAL 4 (TELEVISION CHICHICASTECA)
-http://45.5.118.152:8000/play/a010/index.m3u8
-#EXTINF:-1 group-title="Nuevo",CANAL 40 (TELEVISION CHICHICASTECA)
-http://45.5.118.152:8000/play/a06y/index.m3u8
-#EXTINF:-1 group-title="Nuevo",CANAL 50 (TELEVISION CHICHICASTECA)
-http://45.5.118.152:8000/play/a042/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9BwZyhM.jpg" group-title="Nuevo",Canal 55 Telemorisco TV [No 24/7] (Colombia - Bogotá)
 http://canal.mediaserver.com.co/live/telemorisco.m3u8
 #EXTINF:-1 tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Televisiete-Guatemala-en-vivo-Online.png" group-title="Nuevo",Canal 7 Televisiete SD
 https://ddycmnicl95kp.cloudfront.net/live/hm8maie2jnn2/master.m3u8
-#EXTINF:-1 group-title="Nuevo",CANAL 74 TELEVISION CHICHICASTECA
-http://45.5.118.152:8000/play/a0cf/index.m3u8
-#EXTINF:-1 group-title="Nuevo",CANAL 8 (TELEVISION CHICHICASTECA)
-http://45.5.118.152:8000/play/a06m/index.m3u8
-#EXTINF:-1 group-title="Nuevo",CANAL 80 (TELEVISION CHICHICASTECA)
-http://45.5.118.152:8000/play/a07o/index.m3u8
-#EXTINF:-1 group-title="Nuevo",CANAL 81 (TELEVISION CHICHICASTECA)
-http://45.5.118.152:8000/play/a08g/index.m3u8
-#EXTINF:-1 group-title="Nuevo",CANAL 83 TELEVISION CHICHICASTECA
-http://45.5.118.152:8000/play/a0cn/index.m3u8
-#EXTINF:-1 group-title="Nuevo",CANAL 91 TELEVISION CHICHICASTECA
-http://45.5.118.152:8000/play/a0ci/index.m3u8
-#WiiTV-MAX:2697000
-#EXTINF:-1 group-title="Nuevo",CANAL 94 TELEVISION CHICHICASTECA
-http://45.5.118.152:8000/play/a0ck/index.m3u8
-#WiiTV-MAX:2817000
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Kgjfd3J.png" group-title="Nuevo",Canal Claro HD
-http://181.119.177.253:8000/play/a00v/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/uWhVKL3.png" group-title="Nuevo",Canal Diocesano Toledo (España)
-https://nlb2-live.emitstream.com/hls/5i3pxfuz4az356yu22ij/fragments/live-1000/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cQ4ggTw.png" group-title="Nuevo",Canal ISB San Bernardo (Chile)
 https://unlimited1-us.dps.live/isb/isb.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://neotv.energeek.cl/assets/img/channels/lms.png" group-title="Nuevo",Canal LMS
@@ -3466,14 +3431,8 @@ http://45.185.163.75:8000/play/a0e0/index.m3u8
 http://190.7.19.197:9000/play/a05s/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/G7B4wSM.png" group-title="Nuevo",CBN Español (Internacional)
 https://teleon.tv/stream/cG5wODQ4NzY5MXBucDg0.m3u8
-#WiiTV-MAX:2841000
-#EXTINF:-1 tvg-logo="https://i.imgur.com/tC3jGd4.png" group-title="Nuevo",Cine Premium HD
-http://181.66.249.246:8000/play/a0ju/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MpTgJMJ.png" group-title="Nuevo",Claro Vision TV SD (RD)
 https://streamunoapp.com:3057/live/clarovisiontvlive.m3u8
-#WiiTV-MAX:2635000
-#EXTINF:-1 tvg-logo="https://www.cnccajamarca.com/wp-content/uploads/2021/06/LOGO-CNC-24-HORAS.png" group-title="Nuevo",CNC TV HD [No 24/7] (Cajamarca)
-http://38.3.176.165:15002/play/a0pc/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oxycMeA.png" group-title="Nuevo",CR TV HD
 http://177.53.153.21:8000/play/a0oc/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/XIhCUY9.png" group-title="Nuevo",Cristovisión (Colombia)
@@ -3482,12 +3441,6 @@ https://5fc584f3f19c9.streamlock.net/cristovision/videocristovision/playlist.m3u
 https://183.giatvcdn.com/giatvplayout7/giatv-210596/playlist.m3u8
 #EXTINF:-1 group-title="Nuevo",Delta TV 50 HD
 https://fox.hostlagarto.com:8081/deltatv50/playlist.m3u8
-#WiiTV-MAX:2798000
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Nuevo",Discovery Channel HD
-http://45.130.161.15:8000/play/a033/index.m3u8
-#WiiTV-MAX:2982000
-#EXTINF:-1 tvg-logo="https://i.imgur.com/yNFmUkE.png" group-title="Nuevo",Discovery World HD
-http://190.61.101.11:7050/play/a05i/index.m3u8?hls
 #WiiTV-MAX:2456000
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhA3T5bGXkBuQsXbc8Mj2ZEv-e-3Id7CtJnk_hBTt0IcPIMghp9lwDpUp29I6rc2gTouTx5UDwEaqnJ1ReaIgadQDEsHLP5qml93IDPMxUWd6-ekxv76_yEDfZ2MGYcqCuNXNPnSP1BmZRhr1a9nNgdL132y6FTl2oibyUKURUTUckkwtf9_TGUxh7gUVJj/s600/ebenezer-tv.png" group-title="Nuevo",Ebenezer TV (Honduras / San Pedro Sula)
 https://5e85d90130e77.streamlock.net/6010/ngrp:6010_all/playlist.m3u8
@@ -3500,9 +3453,6 @@ https://5d32e2b9b7eed.streamlock.net:4443/ectv/ectv/playlist.m3u8
 #WiiTV-MAX:2995000
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xG2apUG.jpeg" group-title="Nuevo",El Mundo del Campo HD (Nacional)
 http://181.78.5.14:8000/play/a027/index.m3u8
-#WiiTV-MAX:2665990
-#EXTINF:-1 tvg-logo="https://i.ibb.co/whYQVZQG/sembrador-tv.png" group-title="Nuevo",El Sembrador TV (Chile)
-https://tv.arkeo.cl:1936/elsembrador/elsembrador/playlist.m3u8
 #WiiTV-MAX:2120800
 #EXTINF:-1 tvg-logo="https://i.ibb.co/xWgt9N4/enlace-tbn.png" group-title="Nuevo",Enlace TBN (Internacional)
 https://livecdnusa.enlace.plus/enlace/master.m3u8
@@ -3520,10 +3470,6 @@ https://tv.frecuenciaf.com/live/envivo.m3u8
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvuses-lgmx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="Nuevo",FX SD
 http://45.186.106.207:8000/play/a00y/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/vEMnZF4.png" group-title="Nuevo",GEN Paraguay HD
-http://45.170.130.224:8000/play/a04j/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/VNs1Xz6B/299614369-426056002888660-5252932446607294666-n-removebg-preview.png" group-title="Nuevo",Gracia TV (Chile)
-https://v4.tustreaming.cl/graciatv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/YaDNsYN.png" group-title="Nuevo",Guada TV Guadalajara (Guadalajara)
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=12689
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png" group-title="Nuevo",H2 SD
@@ -3534,8 +3480,6 @@ http://187.245.231.227:8000/play/a0v2/index.m3u8
 https://183.giatvcdn.com/giatv/giatv-MYJETIXRETRO/MYJETIXRETRO/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/pBksJ4JP/josue-tv.png" group-title="Nuevo",Josué TV (El Salvador)
 https://videoserver.tmcreativos.com:19360/abbftuhxxs/abbftuhxxs.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qcf6Qev.png" group-title="Nuevo",Latele HD
-http://190.119.168.226:4000/play/a0av/index.m3u8
 #WiiTV-MAX:1200841
 #EXTINF:-1 tvg-logo="https://i.ibb.co/YTDG6LgN/lg1-es.png" group-title="Nuevo",LG 1
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=12783
@@ -3545,9 +3489,6 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=12781
 #WiiTV-MAX:1240800
 #EXTINF:-1 tvg-logo="https://i.ibb.co/6Rnd6BfP/lg1-spotlight-es.png" group-title="Nuevo",LG 1: SPOTLIGHT
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=13958
-#WiiTV-MAX:1240800
-#EXTINF:-1 tvg-logo="https://i.ibb.co/1YDDQrVb/lg1-film-es.png" group-title="Nuevo",LG 1:FILMS
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=13953
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Kr3U3Ub.png" group-title="Nuevo",Logos TV Kids (Latam)
 https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zK1YcpJ.png" group-title="Nuevo",Mega TV Jaén HD [No 24/7] (Cajamarca)
@@ -3559,8 +3500,6 @@ https://183.giatvcdn.com/giatv/giatv-NEOMIXHD/NEOMIXHD/playlist.m3u8
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02873-kravemedia-mtrspt1-lges/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/PyaWpAx.png" group-title="Nuevo",Nesting TV
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=13172
-#EXTINF:-1 tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="Nuevo",Net TV HD (Buenos Aires) [No 24/7]
-http://45.226.205.96:48000/play/a09p/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/G3GhhYgT/Orbit-TVHD.png" group-title="Nuevo",Orbit TV HD [No 24/7]
 https://cnn.hostlagarto.com/orbittv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7Xndgxk.png" group-title="Nuevo",Ovacion TV (Perú) [Not 24/7]
@@ -3573,35 +3512,18 @@ https://live.tvcontrolcp.com:1936/puruwatv/puruwatv/playlist.m3u8
 #WiiTV-MAX:1249336
 #EXTINF:-1 tvg-logo="https://i.ibb.co/mrw1gJPG/racer-og-cover.png" group-title="Nuevo",Racer International (EE.UU.) [EN]
 https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/TBPVOBI.png" group-title="Nuevo",Radio Tropical HD [Not 24/7] (Tarapoto)
-http://190.108.90.142:8000/play/a038/index.m3u8
-#WiiTV-MAX:2048000
-#EXTINF:-1 tvg-logo="https://i.imgur.com/MJzuRAN.png" group-title="Nuevo",RCN Mas + HD (Colombia)
-https://rcntv-rcnmas-1-us.plex.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9wxdWNQ.png" group-title="Nuevo",RCN Novelas SD
 http://181.119.177.253:8000/play/a037/index.m3u8
-#EXTINF:-1 group-title="Nuevo",Reforma TV (Venezuela)
-https://5bf8041cb3fed.streamlock.net/ReformaTV/ReformaTV/index.m3u8
 #EXTINF:-1 tvg-logo="https://regionnet.com.ar/wp-content/uploads/2019/11/Logomagic96-450x401.png" group-title="Nuevo",RetroMagico
 https://183.giatvcdn.com/giatv/giatv-retromagicochnl/retromagicochnl/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Sr0yrJ2/RT-NEW-SD.jpg" group-title="Nuevo",RT Noticias (SD)
-https://rt-esp.rttv.com/dvr/rtesp/playlist_1600Kb.m3u8
 #WiiTV-MAX:1927200
 #EXTINF:-1 tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_accion_16x9.jpg" group-title="Nuevo",RUN:TIME Accion
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=12858
-#EXTINF:-1 tvg-logo="https://i.imgur.com/T2JPCq2.png" group-title="Nuevo",Sophia TV Español (Internacional)
-https://bild-und-ton.stream/sophiatv-es/smil:sophia-tv-es.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/bMmJLZ3y/taber-tv.png" group-title="Nuevo",TaberTV (El Salvador)
-https://5fc584f3f19c9.streamlock.net/tabertv/videotabertv/playlist.m3u8
 #WiiTV-MAX:1645600
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="Nuevo",Telemundo Noticias Ahora
 https://d3rciv7av2te5a.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-plex/master.m3u8?ads.xumo_channelId=88889467
 #EXTINF:-1 tvg-logo="https://dominicanchannels.com/wp-content/uploads/tigueritos-tv.jpg" group-title="Nuevo",Tiguerito TV (Rep. Dominicana)
 https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/vFwPhPS.png" group-title="Nuevo",TN HD (Buenos Aires)
-http://190.7.19.197:9000/play/a03l/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/e6esjLZ.jpg" group-title="Nuevo",Tu Universo TV (Colombia)
-https://5bf8041cb3fed.streamlock.net/TUUNIVERSOTV/TUUNIVERSOTV/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/0y8vN381/tv-getsemani.png" group-title="Nuevo",TV Getsemaní (El Salvador)
 https://serversv.com:8080/hls/tvgetsemani.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/9m7Ny9gk/tv-leon-de-juda.png" group-title="Nuevo",TV León de Judá (El Salvador)
@@ -3613,8 +3535,6 @@ https://w1.manasat.com/tvmana-espanol/smil:tvmana-espanol.smil/playlist.m3u8
 http://190.7.19.197:9000/play/a04w/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/lVpDLVU.png" group-title="Nuevo",Unife TV (Perú)
 https://cdn.mycloudstream.io/hls/live/broadcast/xundwjvp/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/VlKl2VB.png" group-title="Nuevo",VC Online (Chile)
-https://panel.tvstream.cl:1936/8024/8024/playlist.m3u8
 #WiiTV-MAX:2428272
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/87/Vevo_logo.svg/revision/latest?cb=20160413003457" group-title="Nuevo",VEVO LATINO
 https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
@@ -3630,9 +3550,5 @@ https://183.giatvcdn.com/giatv/giatv-vivemusica/vivemusica/playlist.m3u8
 https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=worldbilliardstv&channel_id=newid_003&mpf=57b62c7c-39af1962-091438e3&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=db7212dd-0d889b7d-fbfb03c7-7af801d1
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/43/1/wow-sky-logo-png_seeklogo-439511.png" group-title="Nuevo",WOW Movies [No 24/7]
 https://183.giatvcdn.com/giatv/giatv-wowmovies/wowmovies/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/300c1ZH.png" group-title="Nuevo",¡OPA! HD (Nacional)
-http://38.224.22.255:8000/play/a07h/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/DsGmrnc.png" group-title="Nuevo",Ágape TV Canal 8 (El Salvador)
-https://5fc584f3f19c9.streamlock.net/agape/smil:agape.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4r2Ycju.png" group-title="Nuevo",Ñuka TV [No 24/7] (Pichincha)
 https://cloudvideo.servers10.com:8081/8118/index.m3u8
