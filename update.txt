@@ -8,11 +8,11 @@ app_size=2886400
 app_sha256=096def6d76ce30dfcb32857a947aaaf3ab4a8db674184b3594500950249abd31
 
 # --- Lista de canales ---
-channels_version=2026.12.18
+channels_version=2026.12.18.1
 channels_url=https://raw.githubusercontent.com/cesarimm3331/WiiTV/main/channels.m3u
-channels_size=302651
-channels_sha256=da4a58b391b5501e505d5015e00f49265a9ab86e2a65e596497d816af3bb09e8
+channels_size=302669
+channels_sha256=705d0ccb697d175bb236c014133bd139e52ae5b677870d798c256d3c29be656c
 
 # --- Notas de la version ---
-notes_es=1356 canales: 280 nuevos en Nuevo
-notes_en=1356 channels: 280 new in New
+notes_es=1356 canales: Canal Once ligero
+notes_en=1356 channels: Canal Once light source
