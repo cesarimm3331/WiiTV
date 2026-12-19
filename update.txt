@@ -2,10 +2,10 @@
 
 
 # --- App ---
-app_version=1.16
-app_url=https://github.com/cesarimm3331/WiiTV/releases/download/v1.16/wiitv.wuhb
-app_size=2886400
-app_sha256=096def6d76ce30dfcb32857a947aaaf3ab4a8db674184b3594500950249abd31
+app_version=1.20
+app_url=https://github.com/cesarimm3331/WiiTV/releases/download/v1.20/wiitv.wuhb
+app_size=3241632
+app_sha256=0eb70dcc5d0f10bd6d177da41d7ba96f90e832a9f42f297a9640193d7fc06804
 
 # --- Lista de canales ---
 channels_version=2026.12.19.7
@@ -14,5 +14,5 @@ channels_size=318558
 channels_sha256=608268459a31f35f6424ad4178c8bd7dff1ecdf095cecfb4267cc63afdf7ead9
 
 # --- Notas de la version ---
-notes_es=1415 canales organizados por categoria
-notes_en=1415 channels organized by category
+notes_es=1.20: menu de carpetas por categoria con iconos, reconexion arreglada y 1415 canales
+notes_en=1.20: category folders menu with icons, fixed reconnection and 1415 channels
