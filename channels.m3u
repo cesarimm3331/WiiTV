@@ -457,7 +457,7 @@ https://amg00658-amg00658c108-canelatv-international-7664.playouts.now.amagi.tv/
 http://186.33.1.71:8000/play/a05w/index.m3u8
 #EXTINF:-1 tvg-logo="https://canvas-lb.tubitv.com/opts/K_mJ4FVyjBezRg==/a903ad40-5f60-4adc-828f-54c0b403481c/CHgQeDoFMS4xLjlAAQ==" group-title="Entretenimiento",Cheaters en Español
 https://d.tubi1.apollo.adrise.io/live/cheaters-en-espanol-zwk8li.m3u8
-#EXTINF:-1 tvg-logo="https://www.arra.mx/cdn/shop/collections/banner--chespirito--brand-web.png" group-title="Entretenimiento",Chespirito TV
+#EXTINF:-1 tvg-logo="https://www.arra.mx/cdn/shop/collections/banner--chespirito--brand-web.png" group-title="Entretenimiento",Chespirito TV (inestable)
 https://183.giatvcdn.com/giatvplayout7/giatv-211111/playlist.m3u8
 #WiiTV-MAX:2185686
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Comet_logo.svg/960px-Comet_logo.svg.png" group-title="Entretenimiento",Comet
@@ -2297,8 +2297,8 @@ https://183.giatvcdn.com/giatvplayout7/giatv-210702/playlist.m3u8
 https://amg17724-amg17724c1-lg-latam-11388.playouts.now.amagi.tv/ts-us-w2-n1/playlist/amg17724-purodigitalandstudioslu-elreinoinfantilspa-lglatam/playlist.m3u8?coppa=0
 #EXTINF:-1 tvg-logo="https://go.wintv.pe/cache/logos256/FMH_KIDS.png" group-title="Animación",FMH Kids
 http://181.78.21.171:8000/play/a09a/index.m3u8
-#EXTINF:-1 tvg-name="Fox Kids 2 Latino" tvg-logo="https://i.ibb.co/XxmHswJQ/FOX-Kids-logo-svg.png" group-title="Animación",Fox Kids 2 Latino
-https://183.giatvcdn.com/ssh101/ssh101/foxkids2/playlist.m3u8
+#EXTINF:-1 tvg-name="Fox Kids Brasil" tvg-logo="https://i.ibb.co/XxmHswJQ/FOX-Kids-logo-svg.png" group-title="Animación",Fox Kids Brasil (inestable)
+https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8
 #WiiTV-MAX:2657600
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1luzP3T.png" group-title="Animación",Kartoon Channel!
 https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8
