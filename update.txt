@@ -8,11 +8,11 @@ app_size=2886400
 app_sha256=096def6d76ce30dfcb32857a947aaaf3ab4a8db674184b3594500950249abd31
 
 # --- Lista de canales ---
-channels_version=2026.12.18.1
+channels_version=2026.12.18.2
 channels_url=https://raw.githubusercontent.com/cesarimm3331/WiiTV/main/channels.m3u
-channels_size=302669
-channels_sha256=705d0ccb697d175bb236c014133bd139e52ae5b677870d798c256d3c29be656c
+channels_size=302683
+channels_sha256=2ec7bdf9662f58f16ec767025b35cf93761accf6aa0a92ef43852ee995d261d2
 
 # --- Notas de la version ---
-notes_es=1356 canales: Canal Once ligero
-notes_en=1356 channels: Canal Once light source
+notes_es=1356 canales: Fox Kids Brasil y Chespirito inestables
+notes_en=1356 channels: Fox Kids Brazil and Chespirito unstable
