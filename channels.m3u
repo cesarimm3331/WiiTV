@@ -1291,6 +1291,8 @@ http://181.224.255.210:8001/play/a0r7/index.m3u8?hls
 https://5949aa132c8fb.streamlock.net:1963/iptvbhtv/livebhtvtv/playlist.m3u8
 #EXTINF:-1 tvg-name="Cadena TV (Lima)" tvg-logo="https://i.imgur.com/stvzqzd.png" group-title="Perú",Cadena TV (Lima)
 https://tv.bitstreaming.net:3789/live/cdntvlive.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Kfdkm06.png" group-title="Perú",Canal 21 Huancayo
+https://play.agenciastreaming.com:8081/tvwanka/index.fmp4.m3u8
 #EXTINF:-1 tvg-name="Canal 21 Huancayo (Junín)" tvg-logo="https://i.imgur.com/Kfdkm06.png" group-title="Perú",Canal 21 Huancayo (Junín)
 https://play.agenciastreaming.com:8081/tvwanka/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal 39 TV (Ica)" tvg-logo="https://i.ibb.co/fV4GrX6B/canal-39-tv.png" group-title="Perú",Canal 39 TV (Ica)
@@ -2189,6 +2191,8 @@ https://stmv4.voxtvhd.com.br/canicatv/canicatv/playlist.m3u8
 https://movil.ejeserver.com/live/cncbuga.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LNl2o9q.jpg" group-title="Colombia",CNC Medellin HD
 http://181.78.71.71:18000/play/a0ci/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NCzpcqm.png" group-title="Colombia",CNC Tuluá
+https://live.amelbatv.co:81/cnctulualive/index.fmp4.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LNl2o9q.jpg" group-title="Colombia",CNC Valledupar HD (inestable)
 http://190.60.60.43:7081/play/a04h/index.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.colombia.com/canales/colombia-extremo-television-6397-th.jpg" group-title="Colombia",Colombia Extremo Televisión
@@ -2201,6 +2205,8 @@ https://stmv3.voxtvhd.com.br/conex2/conex2/playlist.m3u8
 https://tv.frecuenciaf.com/live/envivo.m3u8
 #EXTINF:-1 group-title="Colombia",Nuestra Tele SD (MP2)
 http://181.66.249.246:8000/play/a0i5/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yZmnfvj.png" group-title="Colombia",Q'Hubo TV HD (inestable)
+https://amixtv.com:8081/qhubotv/index.fmp4.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/kuqkTMC.png" group-title="Colombia",Red+ HD (Nacional)
 https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/master.m3u8
 #EXTINF:-1 tvg-id="SenalColombia.co" tvg-logo="https://i.imgur.com/Y9x16vl.png" group-title="Colombia",Señal Colombia (Nacional)
@@ -2283,6 +2289,8 @@ https://serversv.com:8080/hls/tvgetsemani.m3u8
 https://6110f70ea8d0e.streamlock.net/1838/1838/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/SbuD1UW.png" group-title="Honduras",Alsacias Televisión HD (Ahuas / Gracias a Dios)
 https://s.emisoras.tv:8081/atv/index.m3u8
+#EXTINF:-1 group-title="Honduras",Canal LTV Honduras (inestable)
+https://amixtv.com:8081/ltvhn/index.fmp4.m3u8
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhA3T5bGXkBuQsXbc8Mj2ZEv-e-3Id7CtJnk_hBTt0IcPIMghp9lwDpUp29I6rc2gTouTx5UDwEaqnJ1ReaIgadQDEsHLP5qml93IDPMxUWd6-ekxv76_yEDfZ2MGYcqCuNXNPnSP1BmZRhr1a9nNgdL132y6FTl2oibyUKURUTUckkwtf9_TGUxh7gUVJj/s600/ebenezer-tv.png" group-title="Honduras",Ebenezer TV (Honduras / San Pedro Sula)
 https://5e85d90130e77.streamlock.net/6010/ngrp:6010_all/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2CB5ezq.png" group-title="Honduras",HCH Honduras SD (MP2)
@@ -3147,14 +3155,6 @@ https://stmv2.voxtvhd.com.br/xpherescience/xpherescience/playlist.m3u8
 https://stmv2.voxtvhd.com.br/xpherewild/xpherewild/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/6c1c4deca59efc32a30d32244eafffac/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1790373300922_ZI_monochromatic_HUD-260x147.png" group-title="Documentales",Zona Investigación
 https://jmp2.uk/rok-6c1c4deca59efc32a30d32244eafffac.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Kfdkm06.png" group-title="Nuevo",Canal 21 Huancayo (fMP4)
-https://play.agenciastreaming.com:8081/tvwanka/index.fmp4.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/NCzpcqm.png" group-title="Nuevo",CNC Tuluá (fMP4)
-https://live.amelbatv.co:81/cnctulualive/index.fmp4.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/yZmnfvj.png" group-title="Nuevo",Q'Hubo TV HD (fMP4) (inestable)
-https://amixtv.com:8081/qhubotv/index.fmp4.m3u8
-#EXTINF:-1 group-title="Nuevo",Canal LTV Honduras (fMP4) (inestable)
-https://amixtv.com:8081/ltvhn/index.fmp4.m3u8
 #WiiTV-MAX:1325000
 #EXTINF:-1 group-title="Nuevo",iReplay Blender (fMP4, inglés, prueba)
 https://ireplay.tv/test/blender.m3u8
