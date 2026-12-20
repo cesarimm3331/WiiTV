@@ -3836,3 +3836,78 @@ http://45.186.254.75:8000/play/a0ex/index.m3u8
 #WiiTV-MAX:1672000
 #EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/302d8d86738c0ab83d0ca3a5e2df3492/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1757537081513_Xena_260x147_2x1_channel_logo_center_align_EFEFEF_transparent_bkgd_roku_PNG.png" group-title="Nuevo",Xena
 https://jmp2.uk/rok-302d8d86738c0ab83d0ca3a5e2df3492.m3u8
+#EXTINF:-1 group-title="Nuevo",Animal Planet SD (MP2)
+http://191.52.214.129:8000/play/a09o/index.m3u8
+#EXTINF:-1 group-title="Nuevo",Cartoonito SD (MP2)
+http://186.194.160.186:9004/play/a00y/index.m3u8
+#EXTINF:-1 group-title="Nuevo",Cristovisión SD (MP2)
+http://38.252.208.34:40000/play/a0rp/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png" group-title="Nuevo",Discovery Science SD (MP2)
+http://200.59.191.177:8000/play/a0qk/index.m3u8?hls
+#EXTINF:-1 group-title="Nuevo",ESPN 2 SD (MP2)
+http://179.1.146.22:8000/play/a0dc/index.m3u8
+#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/3716tvZCgzpIt-X1giV8jKwCdC8zwOI4eMUfO_ETWzNX6eGKIi2RiUK9a_fr6BCzjw" group-title="Nuevo",EWTN Latino SD (MP2)
+http://38.250.174.39:8199/play/a02y/index.m3u8
+#EXTINF:-1 group-title="Nuevo",Food Network SD (MP2)
+http://200.37.62.107:8000/play/a027/index.m3u8
+#EXTINF:-1 tvg-logo="http://186.33.1.71:8000/playlist/tvg-logo/a06q.png" group-title="Nuevo",Nick Music SD (MP2)
+http://199.188.103.176:8000/play/a0bi/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/1OWvMP4.png" group-title="Nuevo",RTU Ecuador SD (MP2)
+http://186.5.77.99:8000/play/a0aa/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/28XmS1J.png" group-title="Nuevo",Telecafé SD (MP2) (inestable)
+http://181.78.5.14:8000/play/a00i/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Nuevo",TLC SD (MP2)
+http://190.119.168.226:4000/play/a0cl/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BzQphbw.png" group-title="Nuevo",UCL Uruguay SD (MP2)
+http://38.199.5.160:8000/play/a0ep/index.m3u8
+#EXTINF:-1 tvg-logo="https://viaxesports.com/wp-content/themes/ViaxExports/img/viaxesports.png" group-title="Nuevo",Via X Esports SD (MP2) (inestable)
+http://181.224.255.210:8001/play/a0qs/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6q0Gp9R.png" group-title="Nuevo",Zaracay TV SD (MP2)
+http://190.83.15.112:8000/play/a0j4/index.m3u8
+#EXTINF:-1 group-title="Nuevo",Canal N SD (MP2)
+http://200.62.232.50:3542/play/a0hf/index.m3u8
+#EXTINF:-1 tvg-logo="http://186.33.7.209:8010/playlist/tvg-logo/a064.png" group-title="Nuevo",ZooMoo SD (MP2)
+http://38.3.176.165:15002/play/a0as/index.m3u8
+#EXTINF:-1 group-title="Nuevo",REC TV Chile SD (MP2)
+http://45.185.163.75:8000/play/a0gw/index.m3u8
+#EXTINF:-1 group-title="Nuevo",Unicanal HD (MP2) (inestable)
+http://190.108.83.69:8000/play/a0f7/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/G1pJZkC.png" group-title="Nuevo",Tele Antillas SD (MP2)
+http://200.59.191.177:8000/play/a0mi/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PML8cJA.png" group-title="Nuevo",RTS Ecuador SD (MP2)
+http://45.188.229.33:8000/play/a1iu/index.m3u8
+#EXTINF:-1 group-title="Nuevo",FFAA TV SD (MP2)
+http://45.166.93.156:9999/play/a0ej/index.m3u8
+#EXTINF:-1 tvg-logo="http://186.33.24.149:8000/playlist/tvg-logo/a0fi.png" group-title="Nuevo",Canal 24 Horas SD (MP2)
+http://38.3.176.165:15002/play/a00v/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsi-NGZhblCE0Ll0cwiUyR6XY5SadlILuEEOtxG3EVdg&s=10" group-title="Nuevo",MTV Latino HD (MP2) (inestable)
+http://201.240.104.137:8000/play/mtvm/index.m3u8
+#EXTINF:-1 group-title="Nuevo",Star Channel Chile HD (MP2)
+http://45.5.57.58:8000/play/a07b/index.m3u8
+#EXTINF:-1 group-title="Nuevo",Concierto TV HD (MP2) (inestable)
+http://38.3.162.3:18009/play/a0a8/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="Nuevo",History Channel SD (MP2)
+http://177.53.152.117:8000/play/a04m/index.m3u8
+#EXTINF:-1 tvg-logo="http://45.5.117.57:8200/playlist/tvg-logo/a01b.png" group-title="Nuevo",France 24 Español SD (MP2)
+http://177.53.152.117:8000/play/a06c/index.m3u8
+#EXTINF:-1 tvg-logo="http://45.5.117.57:8200/playlist/tvg-logo/a02p.png" group-title="Nuevo",TeleMicro RD SD (MP2)
+http://187.245.231.227:8000/play/a0sq/index.m3u8
+#EXTINF:-1 group-title="Nuevo",M Deportes SD (MP2)
+http://38.52.200.209:8000/play/a08q/index.m3u8
+#EXTINF:-1 group-title="Nuevo",Plus TV Life SD (MP2)
+http://38.52.200.209:8000/play/a0be/index.m3u8
+#EXTINF:-1 group-title="Nuevo",Movistar Informa SD (MP2)
+http://177.53.152.117:8000/play/a04i/index.m3u8
+#EXTINF:-1 group-title="Nuevo",TV Perú SD (MP2)
+http://191.52.214.129:8000/play/a0ab/index.m3u8
+#EXTINF:-1 group-title="Nuevo",HEI HD (MP2)
+http://199.188.103.176:8000/play/a0ea/index.m3u8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/02aa7b1a311bf3dde1883ea9b1fc9ee5/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1783652270212_Info_Hud_260x147_efefef.png" group-title="Nuevo",Real America's Voice en Español
+https://jmp2.uk/rok-02aa7b1a311bf3dde1883ea9b1fc9ee5.m3u8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/31d5929928835b90af7bee669e6dd217/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1702918419829_ElReyRebel_Logo_Center_Alligned_260x147.png" group-title="Nuevo",El Rey Rebel
+https://jmp2.uk/rok-31d5929928835b90af7bee669e6dd217.m3u8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b3eb95a883bfcd7b458d9ec965cedb35/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1793740749944_Barca24h_260x147_HUD.png" group-title="Nuevo",Barça 24H
+https://jmp2.uk/rok-b3eb95a883bfcd7b458d9ec965cedb35.m3u8
