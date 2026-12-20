@@ -8,11 +8,11 @@ app_size=3241632
 app_sha256=0eb70dcc5d0f10bd6d177da41d7ba96f90e832a9f42f297a9640193d7fc06804
 
 # --- Lista de canales ---
-channels_version=2026.12.20.3
+channels_version=2026.12.20.4
 channels_url=https://raw.githubusercontent.com/cesarimm3331/WiiTV/main/channels.m3u
-channels_size=351080
-channels_sha256=34a1abce76df621937f5334f45a3f45bdba5b2aa9eca233163500c7e64fd911c
+channels_size=356731
+channels_sha256=306e161c1763be48db5e9ccac8ba0d67b2378951760dc035f622183d44fdaa05
 
 # --- Notas de la version ---
-notes_es=1532 canales: 51 Roku y MP2 en Nuevo
-notes_en=1532 channels: 51 Roku and MP2 in New
+notes_es=1568 canales: 36 en espanol en Nuevo
+notes_en=1568 channels: 36 Spanish in New
