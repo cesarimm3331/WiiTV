@@ -2,7 +2,7 @@
 
 **TV en vivo para Wii U** (homebrew, Aroma). WiiTV reproduce canales de TV en vivo por internet (HLS): el video va en la TV y la lista de canales con los controles en el GamePad. También funciona con Pro Controller y Wiimote.
 
-Versión actual: **1.20** · **1.415 canales** en 27 grupos.
+Versión actual: **1.24** · **1.772 canales**.
 
 ## Descarga
 
@@ -29,6 +29,9 @@ Actualiza desde la app en **Ajustes → Buscar actualizaciones**: los canales y 
 ## Funciones
 
 - Menú principal de **carpetas por categoría con iconos**: entra a Series, Películas, Deportes y más sin buscar con L/R
+- Audio **MP2/MP3** con desentrelazado: muchos canales latinos que antes no sonaban ahora funcionan
+- Canales cifrados **AES-128**, como la parrilla de Roku (FILMEX, Crunchyroll, Sonic, ALF y más)
+- Audio aparte (**EXT-X-MEDIA**) con elección de idioma y video **fMP4/CMAF**
 - Guía de programación Ahora/Sigue en más de 200 canales, regenerada a diario
 - Favoritos y canales recientes por perfil, con tu Mii
 - Búsqueda de canales y barra de desplazamiento táctil
@@ -48,7 +51,7 @@ Actualiza desde la app en **Ajustes → Buscar actualizaciones**: los canales y 
 
 ## Canales
 
-1.415 canales en 27 grupos: España, Deportes, Películas, Música, Brasil, Series, Animación, Documentales, Entretenimiento, México, Guatemala, Perú, Paraguay, Anime, Chile, Argentina, República Dominicana, Bolivia, Venezuela, Colombia, Honduras, Ecuador, Costa Rica, Noticias, Telenovelas, Nicaragua y El Salvador.
+1.772 canales en grupos como España, Deportes, Películas, Música, Brasil, Series, Animación, Documentales, Entretenimiento, México, Guatemala, Perú, Paraguay, Anime, Chile, Argentina, República Dominicana, Bolivia, Venezuela, Colombia, Honduras, Ecuador, Costa Rica, Noticias, Telenovelas, Nicaragua y El Salvador, con tandas nuevas de Roku, MP2, fMP4 y canales FAST en español (A&E, AMC, MTV, History, NatGeo, Sony, Universal, Canela, Runtime, Pokémon LATAM, Cartoon Cartoons y más).
 
 La lista se actualiza desde la app; no necesitas descargar nada a mano.
 
@@ -58,7 +61,7 @@ Abre un issue o manda el archivo `live_log.txt` de `SD:/wiiTV/` junto con el nom
 
 ## ¿Quieres sugerir un canal?
 
-Manda nombre, país y el enlace `.m3u8` si lo tienes. Para que funcione en WiiTV debe ser TV en vivo en **H.264 + AAC**, sin DRM, sin token de sesión y de unos **3 Mbps o menos**.
+Manda nombre, país y el enlace `.m3u8` si lo tienes. Para que funcione en WiiTV debe ser TV en vivo en **H.264** con audio **AAC, MP2 o MP3** (también canales AES-128 y fMP4), sin DRM, sin token de sesión y de unos **3 Mbps o menos**.
 
 ## Contacto
 
