@@ -3560,27 +3560,13 @@ http://181.224.255.210:8001/play/a0py/index.m3u8?hls
 http://181.224.255.210:8001/play/a0pv/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png" group-title="Nuevo",Disney Jr. SD (MP2)
 http://181.224.255.210:8001/play/a0ny/index.m3u8?hls
-#EXTINF:-1 group-title="Nuevo",Nickelodeon HD (MP2)
-http://181.66.249.246:8000/play/a0fh/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/RVYgh7h9/ETC-Logo.png" group-title="Nuevo",ETC TV Chile (MP2)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/RVYgh7h9/ETC-Logo.png" group-title="Nuevo",ETC TV Chile (MP2) (inestable)
 http://186.5.77.99:8000/play/a0qs/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/YF0dppZ2/plimplim.png" group-title="Nuevo",Plim Plim TV (MP2)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/YF0dppZ2/plimplim.png" group-title="Nuevo",Plim Plim TV (MP2) (inestable)
 http://205.235.6.29:8000/play/a0xo/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="Nuevo",Baby TV (MP2)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="Nuevo",Baby TV (MP2) (inestable)
 http://181.224.255.210:8001/play/a0pz/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Nuevo",Disney Channel HD (MP2)
-http://205.235.6.29:8000/play/a0zp/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Nuevo",Comedy Central HD (MP2)
-http://205.235.6.29:8000/play/a0y7/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Nuevo",TNT HD (MP2)
-http://181.78.73.153:8000/play/a0at/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Nuevo",HBO HD (MP2)
-http://190.60.60.114:8000/play/a04d/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png" group-title="Nuevo",HBO Signature SD (MP2)
-http://181.224.255.210:8001/play/a0re/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" group-title="Nuevo",Cinecanal HD (MP2) (inestable)
-http://190.108.83.69:8000/play/a048/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/aksM8pa.png" group-title="Nuevo",De Película SD (MP2)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aksM8pa.png" group-title="Nuevo",De Película SD (MP2) (inestable)
 http://209.14.98.42:8000/play/a0x0/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png" group-title="Nuevo",Distrito Comedia SD (MP2)
 http://205.235.6.29:8000/play/a0z5/index.m3u8?hls
