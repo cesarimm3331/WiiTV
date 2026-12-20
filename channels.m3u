@@ -3675,3 +3675,33 @@ https://jmp2.uk/rok-bdb3cb29453a137748dfaeadae2f9d2b.m3u8
 #WiiTV-MAX:1672000
 #EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/cdfd1ee39343a406984976d2687e894d/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1765921837825_DealOrNoDealUSA-LATAM_HUD_logo_260x147.png" group-title="Nuevo",Vas O No Vas USA
 https://jmp2.uk/rok-cdfd1ee39343a406984976d2687e894d.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Logo_Antena_3_2025_%28Naranja%29.svg" group-title="Nuevo",Antena 3 SD (MP2)
+http://181.224.255.210:8001/play/a0rc/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png" group-title="Nuevo",Discovery Home & Health SD (MP2)
+http://205.235.6.29:8000/play/a0y6/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Nuevo",ESPN 7 SD (MP2)
+http://205.235.6.29:8000/play/a0zv/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SlSbcp3.png" group-title="Nuevo",Golden Edge SD (MP2)
+http://181.66.249.246:8000/play/a0ib/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/960px-HBO_Mundi.svg.png" group-title="Nuevo",HBO Mundi SD (MP2)
+http://38.224.48.4:8000/play/a0mi/index.m3u8
+#EXTINF:-1 tvg-logo="http://190.60.48.151:8010/playlist/tvg-logo/a0d1.png" group-title="Nuevo",HGTV SD (MP2)
+http://190.60.60.114:8000/play/a057/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yGQGDoi.png" group-title="Nuevo",Movistar Deportes SD (MP2)
+http://190.108.83.69:8000/play/a07o/index.m3u8
+#EXTINF:-1 group-title="Nuevo",NTN24 SD (MP2)
+http://190.108.83.69:8000/play/a00r/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oBz3CgE.png" group-title="Nuevo",RPP TV SD (MP2)
+http://181.224.255.210:8001/play/a0r8/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" group-title="Nuevo",Sony Movies SD (MP2)
+http://181.66.249.246:8000/play/a0l6/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/okK02EN.png" group-title="Nuevo",TC Televisión SD (MP2)
+http://205.235.6.29:8000/play/a0yg/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="Nuevo",Telefe Internacional SD (MP2)
+http://190.108.83.69:8000/play/a08l/index.m3u8
+#EXTINF:-1 group-title="Nuevo",Tooncast SD (MP2)
+http://181.224.255.210:8001/play/a0ou/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e7/TVE.svg" group-title="Nuevo",TVE SD (MP2)
+http://181.224.255.210:8001/play/a0q9/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2023/06/USA-Network-Logo.png" group-title="Nuevo",USA Network SD (MP2)
+http://200.59.191.177:8000/play/a0qd/index.m3u8?hls
