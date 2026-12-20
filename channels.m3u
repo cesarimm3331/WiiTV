@@ -10,6 +10,8 @@
 
 # Grupo Nuevo organizado en categorias 2026-12-19 (65 canales repartidos; Nuevo vacio para nueva tanda)
 
+# Grupo Nuevo organizado en categorias 2026-12-20 (36 canales repartidos; Nuevo vacio para nueva tanda)
+
 # ---- Deportes ----
 #WiiTV-MAX:2433860
 #EXTINF:-1 tvg-logo="https://i.imgur.com/V6Kaqha.png" group-title="Deportes",ACC Digital Network
@@ -361,7 +363,6 @@ https://linear-916.frequency.stream/dist/vizio/916/hls/master/playlist.m3u8
 #WiiTV-MAX:2035016
 #EXTINF:-1 tvg-logo="http://img.platform.wurl.dev/channel/590/lg/643d04/LG-400x225_v2.png" group-title="Deportes",Xtreme Outdoor Presented by HISTORY
 https://aenetworks.global.transmit.live/hls/68b77e2b2119c010f1166488/v1/aenetworks_skills_thrills_1/lg_us/latest/main/hls/playlist.m3u8
-
 # ---- México ----
 #WiiTV-MAX:1623600
 #EXTINF:-1 tvg-id="ADN40.mx" tvg-logo="https://i.imgur.com/Og17U9N.png" group-title="México",ADN 40
@@ -466,7 +467,6 @@ https://capomo01-enitv.eninetworks.com/locales_vbmedia_publico/index.m3u8
 https://5ca9af4645e15.streamlock.net/vibetv/videovibetv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LbZkdca.png" group-title="México",XHUNES Señal España HD (Durango)
 https://tv91.hostingnuclear.com:19360/xhunestv/xhunestv.m3u8
-
 # ---- Noticias ----
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4hDCB1M.png" group-title="Noticias",24/7 Canal de Noticias (Neuquén)
 https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
@@ -488,19 +488,31 @@ https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 #WiiTV-MAX:1478400
 #EXTINF:-1 tvg-id="EstrellaNews.us" tvg-logo="https://i.imgur.com/HRrkhLq.png" group-title="Noticias",Estrella News
 https://estrella-news-oando.amagi.tv/playlist.m3u8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8acb4f9b8a255216966db355daaa1749/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1678136277077_euronews_espanol_260x147.png" group-title="Noticias",Euronews Español
+https://jmp2.uk/rok-8acb4f9b8a255216966db355daaa1749.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/TmJaXrO.jpg" group-title="Noticias",Informe TV HD
 https://edge.essastream.com/informetv/playlist.m3u8
 #WiiTV-MAX:1021541
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1a/Logo-latina-noticias.png" group-title="Noticias",Latina Noticias 24/7 (inestable)
 https://dai.google.com/linear/hls/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/97db4de8d8568332f9743c3999e67b3e/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1783644927570_LogoHUDLatinus260x147.png" group-title="Noticias",Latinus
+https://jmp2.uk/rok-97db4de8d8568332f9743c3999e67b3e.m3u8
 #WiiTV-MAX:1355200
 #EXTINF:-1 tvg-id="Milenio.xx" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d4/Milenio_Television.png" group-title="Noticias",Milenio
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=6403
 #WiiTV-MAX:921600
 #EXTINF:-1 tvg-logo="https://i.imgur.com/GvqbLZB.png" group-title="Noticias",Moconomy Economía y Finanzas (Nacional)
 https://05121b0bfc74401283b3f3848ab06336.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/LG-es_MoconomyEconomiayFinanzas/playlist.m3u8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/5a28fbf15c135b51b3638e8bd02d6577/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1772737218229_NMasUnivision247_RokuHUD_260x147_White.png" group-title="Noticias",N+ Univision 24/7
+https://jmp2.uk/rok-5a28fbf15c135b51b3638e8bd02d6577.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/2MNzXN7/Channels4-profile-9.jpg" group-title="Noticias",Norte Informativo TV (Costa Rica - San Carlos)
 https://videohd.live:19360/8076/8076.m3u8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/e6f5a623c45d5757a50e602eb0591f62/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1718135290274_noticias-telemundo-ahora-fclogo-72-dpi-260-x-147-260-147-roku-hud-logo-center-align-efefef-w-trans-bkgd-1.png" group-title="Noticias",Noticias Telemundo AHORA
+https://jmp2.uk/rok-e6f5a623c45d5757a50e602eb0591f62.m3u8
 #WiiTV-MAX:1601600
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/960px-Russia-today-logo.svg.png" group-title="Noticias",RT Español
 https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8
@@ -523,8 +535,10 @@ https://mblesmain01.telesur.ultrabase.net/mbliveMain/480p/playlist.m3u8
 #WiiTV-MAX:1660000
 #EXTINF:-1 tvg-logo="https://venevision.vod.immergo.tv/venevision/uploaded/6b2f0053-d5f4-43ac-bd88-542b79fbfba6.png" group-title="Noticias",Venevision Noticias (Venezuela)
 https://dai.google.com/linear/hls/event/q2LqrJ2ZRP6UuyzA6X0VsA/master.m3u8
-
 # ---- Entretenimiento ----
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/ec0039d409733d4b5c562980a3e1a21e/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1792623999740_123GO_Espanol_InfoHUD_Mono_260x147.png" group-title="Entretenimiento",123GO! Español
+https://jmp2.uk/rok-ec0039d409733d4b5c562980a3e1a21e.m3u8
 #WiiTV-MAX:2281784
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KvMuTzN.png" group-title="Entretenimiento",13 Humor
 https://origin.dpsgo.com/ssai/event/cKWySXKgSK-SzlJmESkOWw/master.m3u8
@@ -550,6 +564,9 @@ http://190.61.101.11:7050/play/a04w/index.m3u8?hls
 https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://new.opencaster.com/uploads/logos/logo_306_1756336707.png" group-title="Entretenimiento",Canal Pulpo TV
 https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/e3823bb513585861904499a21a736c4f/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1743194357309_CanalViX_HUD_ChannelLogo_260x147px.png" group-title="Entretenimiento",Canal ViX
+https://jmp2.uk/rok-e3823bb513585861904499a21a736c4f.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/T2vgUvN.png" group-title="Entretenimiento",Canal+ Uruguay (Uruguay)
 https://tv.canalmasuruguay.com/hls/canalmas.m3u8
 #WiiTV-MAX:2081040
@@ -557,6 +574,9 @@ https://tv.canalmasuruguay.com/hls/canalmas.m3u8
 https://amg00658-amg00658c108-canelatv-international-7664.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="Entretenimiento",Caracol Internacional
 http://186.33.1.71:8000/play/a05w/index.m3u8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/0de9839c79b758589c580dcdd4b40a8a/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1747831065584_CASO_CERRADO_260x147_2x1_logo_center_align_EFEFEF_transparent_bkgd_roku.png" group-title="Entretenimiento",Caso Cerrado
+https://jmp2.uk/rok-0de9839c79b758589c580dcdd4b40a8a.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/G7B4wSM.png" group-title="Entretenimiento",CBN Español (Internacional)
 https://teleon.tv/stream/cG5wODQ4NzY5MXBucDg0.m3u8
 #WiiTV-MAX:1821204
@@ -572,6 +592,9 @@ http://200.50.155.180:8010/play/a0h26/index.m3u8
 #WiiTV-MAX:2185686
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Comet_logo.svg/960px-Comet_logo.svg.png" group-title="Entretenimiento",Comet
 https://fast-channels.sinclairstoryline.com/COMET/index.m3u8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/5b18fd4082c85d698f6f71702d82be28/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1694471259398_COPSenESPANOL_Image_HUD_2_Meela_Hice.png" group-title="Entretenimiento",COPS en Español
+https://jmp2.uk/rok-5b18fd4082c85d698f6f71702d82be28.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nsttoEa.png" group-title="Entretenimiento",DHE
 http://45.182.22.53:8000/play/a091/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Entretenimiento",Discovery Channel Latinoamérica
@@ -593,6 +616,9 @@ https://livecdnusa.enlace.plus/ejtv/master.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/0Rsy8QbM/El-Mago-TV-2.png" group-title="Entretenimiento",El Mago TV 2
 https://183.giatvcdn.com/ssh101/ssh101/elmagotv2/playlist.m3u8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/770c7e1794505869b1ce94c84905ecea/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1764947814081_LOGO_EA3TV-HUD-HORIZONTAL.png" group-title="Entretenimiento",EMOCIÓN ATRES TV
+https://jmp2.uk/rok-770c7e1794505869b1ce94c84905ecea.m3u8
 #WiiTV-MAX:2500000
 #EXTINF:-1 tvg-logo="https://i.ibb.co/fYdrxbD2/Ingles-Tv.png" group-title="Entretenimiento",English TV (USA / Internacional)
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/a5e9aebd-1df4-4e56-be4f-33a891756f9b/manifest.m3u8
@@ -611,6 +637,9 @@ http://186.33.1.71:8000/play/a00u/index.m3u8
 https://5790d294af2dc.streamlock.net/femeninatv/femeninatv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ukdmEKD.png" group-title="Entretenimiento",Film & Arts HD (inestable)
 http://181.119.177.253:8000/play/a0de/index.m3u8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/5f6683cf9d615b5cb8b8545307bb86fb/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1781534217853_Roku_4_efefef_260x147.png" group-title="Entretenimiento",Fluffy TV
+https://jmp2.uk/rok-5f6683cf9d615b5cb8b8545307bb86fb.m3u8
 #WiiTV-MAX:2035016
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Uuc5h1s.png" group-title="Entretenimiento",Game Show Central
 https://d56be438.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fR2FtZVNob3dDZW50cmFsX0hMUw/playlist.m3u8
@@ -629,6 +658,9 @@ https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
 http://181.78.211.244:8005/play/a06w/index.m3u8
 #EXTINF:-1 tvg-logo="https://interconnecttheweb.com/wp-content/uploads/2025/08/LOGO-Y-TEXTO-INTERCONNECT-SIN-FONDO-300x187.png" group-title="Entretenimiento",InterConnect
 https://183.giatvcdn.com/ssh101/ssh101/conecttv/playlist.m3u8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/37ac7c2cc65f7fff8199119c422f7744/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1787161944895_iron_chef_en_espanol_logo_hud.png" group-title="Entretenimiento",Iron Chef en español
+https://jmp2.uk/rok-37ac7c2cc65f7fff8199119c422f7744.m3u8
 #EXTINF:-1 group-title="Entretenimiento",LA TELE HD
 http://181.66.249.246:8000/play/a04q/index.m3u8
 #WiiTV-MAX:1821204
@@ -694,6 +726,9 @@ https://the-pet-collective-international-es.samsung.wurl.tv/playlist.m3u8
 http://181.119.177.253:8000/play/a0d3/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/T9vWjeB.png" group-title="Entretenimiento",Tiva TV (Puerto Rico)
 https://link.frontlayer.com/services/hls2/fl496518/index.m3u8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/85d65e049faebe10370660d3e1cab548/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1790371430420_Todo_Familia_HUD_Logo_260_147px.png" group-title="Entretenimiento",Todo Familia
+https://jmp2.uk/rok-85d65e049faebe10370660d3e1cab548.m3u8
 #WiiTV-MAX:2048000
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zsGt5iH.png" group-title="Entretenimiento",TravelXP Español
 https://fa20e8a40a8149a2b7e14b7ed1bd4432.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-es_TravelXP-1/playlist.m3u8
@@ -709,9 +744,11 @@ http://190.61.101.11:7050/play/a05k/index.m3u8?hls
 #WiiTV-MAX:2715431
 #EXTINF:-1 tvg-logo="https://i.ibb.co/dJ6rVNCz/Vida-al-Maximo-TV.png" group-title="Entretenimiento",Vida al Maximo TV
 https://183.giatvcdn.com/ssh101/ssh101/vidaalmaximo11/playlist.m3u8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/c51c18ade0bd5b68b5e9bfa83410e372/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1678481111596_JAJAJA_HUD_Logo_260x147.png" group-title="Entretenimiento",ViX Jajaja
+https://jmp2.uk/rok-c51c18ade0bd5b68b5e9bfa83410e372.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/7LHJJ9X0/3.png" group-title="Entretenimiento",XtremaTV
 https://stmv6.voxtvhd.com.br/canal1/canal1/playlist.m3u8
-
 # ---- Películas ----
 #WiiTV-MAX:2400000
 #EXTINF:-1 tvg-id="24HourFreeMovies.us" tvg-name="24 Hour Free Movies" tvg-logo="https://i.imgur.com/iSVnzR1.png" group-title="Películas",24 Hour Free Movies
@@ -826,6 +863,8 @@ http://45.171.64.30:6060/play/a039/index.m3u8
 https://stmv1.srvif.com/classique/classique/playlist.m3u8
 #EXTINF:-1 tvg-id="DePeliculaLatinAmerica.mx" tvg-name="De Pelicula Latin America" tvg-logo="https://i.imgur.com/aksM8pa.png" group-title="Películas",De Pelicula Latin America
 http://38.19.41.46:8081/DEPELICULA/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aksM8pa.png" group-title="Películas",De Película SD (MP2) (inestable)
+http://209.14.98.42:8000/play/a0x0/index.m3u8
 #WiiTV-MAX:1821600
 #EXTINF:-1 tvg-id="EmotionL.fr" tvg-name="Emotion L" tvg-logo="https://i.imgur.com/MP34aaj.png" group-title="Películas",Emotion L
 https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8
@@ -1010,6 +1049,9 @@ https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-644c446d7472
 https://183.giatvcdn.com/giatvplayout7/giatv-212242/playlist.m3u8
 #EXTINF:-1 tvg-id="UniversalCinema.us" tvg-name="Universal Cinema HD" tvg-logo="https://i.imgur.com/XxfET68.png" group-title="Películas",Universal Cinema HD (inestable)
 http://38.210.105.10:8000/play/a0hv/index.m3u8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/017397f76bae510a8a9800c4b94eaa40/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1704751574192_CineClub_RokuHub_260x147_White.png" group-title="Películas",ViX Cine Club
+https://jmp2.uk/rok-017397f76bae510a8a9800c4b94eaa40.m3u8
 #EXTINF:-1 tvg-id="WarnerChannel.us" tvg-name="Warner Channel Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" group-title="Películas",Warner Channel Colombia
 http://38.134.250.110:8000/play/a029/index.m3u8
 #WiiTV-MAX:1686360
@@ -1025,7 +1067,6 @@ https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8
 https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8
 #EXTINF:-1 tvg-name="Xtrema Terror" tvg-logo="https://i.imgur.com/FcaTUym.png" group-title="Películas",Xtrema Terror
 https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8
-
 # ---- Anime ----
 #EXTINF:-1 tvg-name="Anime TV" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/06/23/1793981903574/a81c20e9ef21_480_270.jpeg" group-title="Anime",Anime TV
 https://live-evg13.tv360.bitel.com.pe/bitel/animetv/playlist.m3u8
@@ -1072,7 +1113,6 @@ https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION2/TALTALTVANIMACION2/playl
 #WiiTV-MAX:1686360
 #EXTINF:-1 tvg-id="YuGiOh.us" tvg-name="Yu-Gi-Oh!" tvg-logo="https://www.pngkit.com/png/full/71-713310_yugioh-logo-yu-gi-oh-png.png" group-title="Anime",Yu-Gi-Oh!
 https://amg01796-amg01796c18-rakuten-es-7491.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugiohees-rakutenes/playlist.m3u8
-
 # ---- Argentina ----
 #EXTINF:-1 tvg-name="5TV Corrientes" tvg-logo="https://i.imgur.com/mSn7ACs.png" group-title="Argentina",5TV Corrientes
 http://www.coninfo.net:1935/tvcinco/live1/playlist.m3u8
@@ -1146,7 +1186,6 @@ https://stmvideo1.livecastv.com/tele5trelew/tele5trelew/playlist.m3u8
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
 #EXTINF:-1 tvg-name="Uniteve Villa Maria (Córdoba)" tvg-logo="https://pbs.twimg.com/profile_images/720276300888453120/a_SDOmBc_400x400.jpg" group-title="Argentina",Uniteve Villa Maria (Córdoba)
 https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8
-
 # ---- Chile ----
 #WiiTV-MAX:2320276
 #EXTINF:-1 tvg-name="13 GO" tvg-logo="https://play-lh.googleusercontent.com/IQV0g8fKimSFNmcRBOrvnOUKGt8LN27CxAekNEOpLUw2SOyoQ22ucYKkx7lCfCJRS-Y" group-title="Chile",13 GO
@@ -1187,6 +1226,8 @@ https://vdochile.com:3922/live/egm20live.m3u8
 #WiiTV-MAX:1556157
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ohXs2NV.png" group-title="Chile",El Pingüino TV (Punta Arenas - Magallanes)
 https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/pinguinotv/pinguinotv.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/RVYgh7h9/ETC-Logo.png" group-title="Chile",ETC TV Chile (MP2) (inestable)
+http://186.5.77.99:8000/play/a0qs/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/XnX1pw2/logo-fantasia-tv-dos-1024x1024.png" group-title="Chile",Fantasia TV (Chile)
 https://v2.tustreaming.cl/fantasiatv/index.m3u8
 #EXTINF:-1 tvg-name="Girovisual TV (El Quisco / San Antonio - Valparaíso)" tvg-logo="https://i.imgur.com/BYBMuhf.png" group-title="Chile",Girovisual TV (El Quisco / San Antonio - Valparaíso)
@@ -1234,7 +1275,6 @@ https://pantera1-100gb-cl-movistar.dps.live/campustv/campustv.smil/playlist.m3u8
 https://v2.tustreaming.cl/utv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0bFVvKj.png" group-title="Chile",VTV Valle Televisión HD (San Felipe / Los Andes - Valparaíso)
 https://unlimited1-us.dps.live/vtv/vtv.smil/playlist.m3u8
-
 # ---- Ecuador ----
 #EXTINF:-1 tvg-name="Antena Uno RadioVideo (Azuay)" tvg-logo="https://i.imgur.com/PCN6iZJ.png" group-title="Ecuador",Antena Uno RadioVideo (Azuay)
 https://tvdatta.com:3578/live/antenaunolive.m3u8
@@ -1280,7 +1320,6 @@ https://live.obslivestream.com/sonoondatv/index.m3u8
 http://157.100.248.242:8080/TeleamazonasHD/index.m3u8
 #EXTINF:-1 tvg-name="TV Color Canal 36 (El Oro)" tvg-logo="https://i.imgur.com/QJW6khK.jpg" group-title="Ecuador",TV Color Canal 36 (El Oro)
 https://video.compuwebecuador.com:3067/live/tvcolorlive.m3u8
-
 # ---- Guatemala ----
 #EXTINF:-1 tvg-name="Aurora MF" tvg-logo="https://i.postimg.cc/zv3CmB3D/aurora-media-films.png" group-title="Guatemala",Aurora MF
 https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
@@ -1362,7 +1401,6 @@ https://tvstream.alojawebgt.net:3960/live/verapaztvlive.m3u8
 https://cdn.streamhispanatv.net:3076/live/visiontvlive.m3u8
 #EXTINF:-1 tvg-name="World TV" tvg-logo="https://gia.tv/streams/logo/212071.jpg?1788401700" group-title="Guatemala",World TV
 https://183.giatvcdn.com/giatv/giatv-worldtvgt/worldtvgt/playlist.m3u8
-
 # ---- Nicaragua ----
 #EXTINF:-1 tvg-id="Canal10.ni" tvg-name="Canal 10 (Nicaragua)" tvg-logo="https://i.imgur.com/ztp781b.png" group-title="Nicaragua",Canal 10 (Nicaragua)
 https://ddycmnicl95kp.cloudfront.net/live/ja5k3h31wv9r/master.m3u8
@@ -1374,7 +1412,6 @@ http://190.61.101.11:7050/play/a0af/index.m3u8?hls
 https://183.giatvcdn.com/giatv/giatv-managuatv/managuatv/playlist.m3u8
 #EXTINF:-1 tvg-name="Olam Metro TV" tvg-logo="https://i.imgur.com/dDZnyUA.jpeg" group-title="Nicaragua",Olam Metro TV
 https://netzerstreaming.com:4433/hls/olammetro/index.m3u8
-
 # ---- Perú ----
 #EXTINF:-1 tvg-name="A1 TV" tvg-logo="https://i.imgur.com/JZ1oTM2.png" group-title="Perú",A1 TV
 https://vivatv.juanjuiserver.com:3251/live/a1televisionlive.m3u8
@@ -1460,7 +1497,6 @@ https://videoserver.tmcreativos.com:19360/cablerasvia/cablerasvia.m3u8
 https://soportedvb.click:3891/live/visionndvlive.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/TOnknEW.png" group-title="Perú",VNP (Lima)
 https://videoserver.tmcreativos.com:19360/visionnoticias/visionnoticias.m3u8
-
 # ---- República Dominicana ----
 #EXTINF:-1 tvg-logo="https://i.ibb.co/C3fdPYGs/Alcarrizo.jpg" group-title="República Dominicana",Alcarrizos TV HD
 https://5790d294af2dc.streamlock.net/alcarrizostv/alcarrizostv/playlist.m3u8
@@ -1580,7 +1616,6 @@ http://177.53.153.21:8000/play/a18i/index.m3u8
 https://stmv6.voxtvhd.com.br/vallenuevotv/vallenuevotv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/LdGZ8hkg/xtra-tv.png" group-title="República Dominicana",Xtra TV (Rep. Dominicana)
 https://edge.essastream.com/xtratv/index.m3u8
-
 # ---- Venezuela ----
 #EXTINF:-1 tvg-name="Anzoategui TV" tvg-logo="telecolor.com/wp-content/uploads/2023/10/LOGO-TELECOLOR_Mesa-de-trabajo-1-copia-909x1024.png" group-title="Venezuela",Anzoategui TV
 https://vcp2.myplaytv.com/anzoateguitv/anzoateguitv/playlist.m3u8
@@ -1608,7 +1643,6 @@ https://scl.edge.grupoz.cl/torococotv/live/playlist.m3u8
 https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8
 #EXTINF:-1 tvg-name="Vepaco Television" tvg-logo="https://www.coolstreaming.us/img/ch/image24630260840.webp" group-title="Venezuela",Vepaco Television
 https://cloud.fastchannel.es/manifiest/hls/prog9/vepacotv.m3u8
-
 # ---- España ----
 #EXTINF:-1 tvg-name="1Muz Bielorrusia" tvg-logo="https://graph.facebook.com/onemusicchannel/picture?width=200&height=200" group-title="España",1Muz Bielorrusia
 http://hz1.teleport.cc/HLS/SD.m3u8
@@ -2213,7 +2247,6 @@ https://wdrfsww247.akamaized.net/hls/live/2009628/wdr_msl4_fs247ww/master.m3u8
 #WiiTV-MAX:512000
 #EXTINF:-1 tvg-id="WeatherNation.us" tvg-name="WeatherNation USA" tvg-logo="https://graph.facebook.com/WeatherNation/picture?width=200&height=200" group-title="España",WeatherNation USA
 https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8
-
 # ---- Bolivia ----
 #WiiTV-MAX:1450479
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ljKb0UX.png" group-title="Bolivia",CTV (La Paz)
@@ -2267,7 +2300,6 @@ https://mdstrm.com/live-stream-playlist/691f2aeb5ac95d286c49af8d.m3u8
 https://mdstrm.com/live-stream-playlist/6928b14aaa768aad947bf65d.m3u8
 #EXTINF:-1 tvg-logo="https://tvadmin.upea.bo/storage/imagenes_institucion/imagen_institucion_66cd025754fcb.png" group-title="Bolivia",UPEA TV (El Alto)
 https://tvstream.upea.bo/hls/oSs0jSWumTFIIVY97559.m3u8
-
 # ---- Brasil ----
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dWA9y2J.png" group-title="Brasil",1001 Noites (inestable)
 https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
@@ -2449,7 +2481,6 @@ https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8
 #WiiTV-MAX:1927200
 #EXTINF:-1 tvg-logo="https://i.imgur.com/n0pxHo4.png" group-title="Brasil",VEJA+ TV
 https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
-
 # ---- Colombia ----
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2312Luq.png" group-title="Colombia",Cali TV (Cali - Colombia)
 https://5ab772334c39c.streamlock.net/live-calitv/_definst_/calitv1/playlist.m3u8
@@ -2497,7 +2528,6 @@ https://183.giatvcdn.com/ssh101/ssh101/telesangil/playlist.m3u8
 https://streaming5.globalhostla.com/rtplive/unamirad/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/7ZCht70h/2695-294x165-FFFFFF.png" group-title="Colombia",Visión Dorada TV (Colombia - La Dorada - Caldas )
 https://movil.ejeserver.com/live/visiondorada.m3u8
-
 # ---- Costa Rica ----
 #EXTINF:-1 tvg-logo="https://i.imgur.com/EBtgnxR.png" group-title="Costa Rica",360 RFTV (Costa Rica - San José)
 https://acceso.mediosdecostarica.com:3638/live/360rftvcrlive.m3u8
@@ -2552,7 +2582,6 @@ https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8
 https://k20.usastreams.com:8081/tvsur/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/XvktUBB.jpg" group-title="Costa Rica",Zurquí TV HD (Pococí - Limón)
 https://videoserver.tmcreativos.com:19360/gesfnvpamn/gesfnvpamn.m3u8
-
 # ---- El Salvador ----
 #EXTINF:-1 tvg-logo="https://i.ibb.co/ccx6tKDg/Canal-2-El-Salvador-2005.png" group-title="El Salvador",Canal 2 TCS SD
 http://181.119.177.253:8000/play/a06f/index.m3u8
@@ -2577,7 +2606,6 @@ http://186.33.0.57:8000/play/a02q/index.m3u8
 https://serversv.com:8080/hls/tvgetsemani.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/9m7Ny9gk/tv-leon-de-juda.png" group-title="El Salvador",TV León de Judá (El Salvador)
 https://6110f70ea8d0e.streamlock.net/1838/1838/playlist.m3u8
-
 # ---- Honduras ----
 #EXTINF:-1 tvg-logo="https://i.imgur.com/SbuD1UW.png" group-title="Honduras",Alsacias Televisión HD (Ahuas / Gracias a Dios)
 https://s.emisoras.tv:8081/atv/index.m3u8
@@ -2622,7 +2650,6 @@ https://s.emisoras.tv:8081/tvcopan/index.m3u8
 #WiiTV-MAX:474704
 #EXTINF:-1 tvg-id="VTV.hn" tvg-logo="https://i.imgur.com/CsPkwD5.png" group-title="Honduras",VTV SD (Nacional)
 https://ddycmnicl95kp.cloudfront.net/live/tzjntcuz6gj2/master.m3u8
-
 # ---- Paraguay ----
 #WiiTV-MAX:2027319
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tg6EjTU.png" group-title="Paraguay",AGR FM TV (inestable)
@@ -2685,7 +2712,6 @@ https://video.hostingcaaguazu.com:19360/uniradiotv/uniradiotv.m3u8
 #WiiTV-MAX:2265477
 #EXTINF:-1 tvg-logo="https://i.imgur.com/XwmUbfp.png" group-title="Paraguay",Venus Media (inestable)
 https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8
-
 # ---- Series ----
 #WiiTV-MAX:2199524
 #EXTINF:-1 tvg-id="48Hours.us" tvg-name="48 Hours" tvg-logo="https://images.pluto.tv/channels/6176f39e709f160007ec61c3/colorLogoPNG.png" group-title="Series",48 Hours
@@ -2718,6 +2744,9 @@ https://jmp2.uk/stvp-US2500008CV
 #WiiTV-MAX:1315600
 #EXTINF:-1 tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=225&url=https://images.frequency.com/video/7521038024800433752/solid/rectangle/w1920_h1080/1w1yd3qkguwuu1mnzedgg7lm9g.jpg" group-title="Series",BritBox Mysteries
 https://linear-796.frequency.stream/dist/lg-us/796/hls/master/playlist.m3u8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b602b0edb0cd58a5a5be2b7554166c07/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1661549850767_FR_AutopistaAlCielo_HUD_CenterAligned.png" group-title="Series",Camino al Cielo
+https://jmp2.uk/rok-b602b0edb0cd58a5a5be2b7554166c07.m3u8
 #WiiTV-MAX:2081040
 #EXTINF:-1 tvg-logo="https://image-resizer-cloud-cdn.cms.api.canela.tv/image/3052A289-026D-43E2-A4E5-577140AAA877/0-16x9.jpg?width=160&updatedTime=0&dt=Web" group-title="Series",Canela Pasión Latina
 https://amg00658-amg00658c99-canelatv-international-7218.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-pasionlatina-canelatvinternational/playlist.m3u8
@@ -2751,9 +2780,14 @@ https://jmp2.uk/stvp-ES400002P5
 #WiiTV-MAX:1686360
 #EXTINF:-1 tvg-id="DealorNoDeal.us" tvg-name="Deal or No Deal" tvg-logo="https://i.imgur.com/lZvNXA1.png" group-title="Series",Deal or No Deal
 https://amg00627-banijaygroup-dealornodeal-samsungau-si7xg.amagi.tv/playlist/amg00627-banijaygroup-dealornodeal-samsungau/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png" group-title="Series",Distrito Comedia SD (MP2)
+http://205.235.6.29:8000/play/a0z5/index.m3u8?hls
 #WiiTV-MAX:1686360
 #EXTINF:-1 tvg-name="Dog the Bounty Hunter UK" tvg-logo="https://i.imgur.com/lMICupK.png" group-title="Series",Dog the Bounty Hunter UK
 https://amg00276-amg00276c11-rakuten-uk-3446.playouts.now.amagi.tv/playlist/amg00276-aetelevisionnetworksfast-dogthebountyhunterall-rakutenuk/playlist.m3u8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/5ae9fb0c6e015b0d951063f6a6b39ee5/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1784640523428_TLSER10GFX0043_ESDLC_S10_260x147_2x1_channel_logo_center_align_EFEFEF_transparent_bkgd_roku.png" group-title="Series",El Señor de los Cielos
+https://jmp2.uk/rok-5ae9fb0c6e015b0d951063f6a6b39ee5.m3u8
 #WiiTV-MAX:1686360
 #EXTINF:-1 tvg-id="FearFactor.us" tvg-name="Fear Factor" tvg-logo="https://i.imgur.com/CIYnLWz.png" group-title="Series",Fear Factor
 https://amg00627-banijaygroup-fearfactor-samsungau-9vdod.amagi.tv/playlist/amg00627-banijaygroup-fearfactor-samsungau/playlist.m3u8
@@ -2792,6 +2826,9 @@ https://a-cdn.klowdtv.com/live3/law_720p/playlist.m3u8
 #WiiTV-MAX:2500000
 #EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1600006S8_20260721T035558SQUARE.png" group-title="Series",LOL España
 https://jmp2.uk/stvp-ES1600006S8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b1c18b035b9f77a0cfeb169a61a8cc82/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1787718509537_LosasesinatosdeMidsomer_HUDlogo_centered_260x147.png" group-title="Series",Los asesinatos de Midsomer
+https://jmp2.uk/rok-b1c18b035b9f77a0cfeb169a61a8cc82.m3u8
 #WiiTV-MAX:2471040
 #EXTINF:-1 tvg-name="Maraya" tvg-logo="https://shahid.mbc.net/mediaObject/d089a559-4f41-4def-a786-f98fcfbf0464?height=auto&width=288&croppingPoint=&version=1&type=png" group-title="Series",Maraya
 https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
@@ -2936,7 +2973,9 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u
 #WiiTV-MAX:2500000
 #EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB24000118Y_20260929T041715SQUARE.png" group-title="Series",Wild at Heart
 https://jmp2.uk/stvp-GB24000118Y
-
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/f99fa811e587e924c1aeebfe3d7f575f/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1736192889275_ZNation_HUDlogo_centered_260x147.png" group-title="Series",Z Nation
+https://jmp2.uk/rok-f99fa811e587e924c1aeebfe3d7f575f.m3u8
 # ---- Animación ----
 #WiiTV-MAX:1686360
 #EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/abcau/Lglogos/ABC-Kids-Logo-400x200px.png" group-title="Animación",ABC Kids Australia
@@ -2948,6 +2987,8 @@ https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 http://45.188.229.33:8000/play/a1dp/index.m3u8?hls
 #EXTINF:-1 tvg-name="Anime Presente" tvg-logo="https://serenotv.com/wp-content/uploads/2025/05/anime-presente-150x150.jpg" group-title="Animación",Anime Presente
 https://183.giatvcdn.com/giatvplayout7/giatv-209624/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="Animación",Baby TV (MP2) (inestable)
+http://181.224.255.210:8001/play/a0pz/index.m3u8?hls
 #EXTINF:-1 tvg-name="Bitme HD (México)" tvg-logo="https://i.imgur.com/79hrcx8.png" group-title="Animación",Bitme HD (México)
 http://181.78.8.199:8000/play/a0ga/index.m3u8
 #WiiTV-MAX:2500000
@@ -2961,6 +3002,8 @@ https://183.giatvcdn.com/giatvplayout7/giatv-210075/playlist.m3u8
 http://45.185.163.75:8000/play/a0e0/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Animación",Cartoon Network Latino HD (inestable)
 http://190.7.19.197:9000/play/a05s/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Animación",Cartoon Network SD (MP2)
+http://181.224.255.210:8001/play/a0py/index.m3u8?hls
 #WiiTV-MAX:2616415
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="Animación",Cartoonito Asia
 http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
@@ -2981,6 +3024,10 @@ https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=cocobi&c
 #WiiTV-MAX:2416025
 #EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4400005EJ_20251209T004308SQUARE.png" group-title="Animación",Cry Babies
 https://jmp2.uk/stvp-ES4400005EJ
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2JPtmZR.png" group-title="Animación",Discovery Kids SD (MP2)
+http://181.224.255.210:8001/play/a0pv/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png" group-title="Animación",Disney Jr. SD (MP2)
+http://181.224.255.210:8001/play/a0ny/index.m3u8?hls
 #EXTINF:-1 tvg-name="Dodo Tv 24/7" tvg-logo="https://www.chiletvapp.com/admin/uploads/mobile_69d30a4bb93e8.jpg" group-title="Animación",Dodo Tv 24/7 (inestable)
 https://cloud5.streaminglivehd.com:3651/hybrid/play.m3u8?ChileTv
 #WiiTV-MAX:1880000
@@ -3002,6 +3049,9 @@ https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
 http://181.78.21.171:8000/play/a09a/index.m3u8
 #EXTINF:-1 tvg-name="Fox Kids Brasil" tvg-logo="https://i.ibb.co/XxmHswJQ/FOX-Kids-logo-svg.png" group-title="Animación",Fox Kids Brasil (inestable)
 https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/c389cec44375fbb8881a2657daedf637/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1782328840085_ottera_garfield_logo_hud.png" group-title="Animación",Garfield
+https://jmp2.uk/rok-c389cec44375fbb8881a2657daedf637.m3u8
 #EXTINF:-1 tvg-logo="https://1000logos.net/wp-content/uploads/2020/08/Jetix-Logo.jpg" group-title="Animación",Jetix Latino (inestable)
 https://183.giatvcdn.com/giatv/giatv-MYJETIXRETRO/MYJETIXRETRO/playlist.m3u8
 #WiiTV-MAX:1249600
@@ -3066,6 +3116,8 @@ https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg0
 #WiiTV-MAX:1927200
 #EXTINF:-1 tvg-logo="https://lge-static.ottera.tv/prod/imps/linear_channel/anamorphic-logo/400x200/pitufo_tv_400x200px.png" group-title="Animación",Pitufo TV
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=17317
+#EXTINF:-1 tvg-logo="https://i.ibb.co/YF0dppZ2/plimplim.png" group-title="Animación",Plim Plim TV (MP2) (inestable)
+http://205.235.6.29:8000/play/a0xo/index.m3u8?hls
 #WiiTV-MAX:2425049
 #EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC3900004ED_20261208T061019SQUARE.png" group-title="Animación",Pocoyó
 https://jmp2.uk/stvp-ESBC3900004ED
@@ -3131,7 +3183,6 @@ https://amg27847-amg27847c1-amgplt0025.playout.now3.amagi.tv/ts-us-w2-n1/playlis
 https://183.giatvcdn.com/giatvplayout7/giatv-210703/playlist.m3u8
 #EXTINF:-1 tvg-name="Xtrema Cartoons" tvg-logo="https://i.imgur.com/X2d8y4e.png" group-title="Animación",Xtrema Cartoons
 https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
-
 # ---- Telenovelas ----
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9wxdWNQ.png" group-title="Telenovelas",RCN Novelas SD
 http://181.119.177.253:8000/play/a037/index.m3u8
@@ -3143,7 +3194,24 @@ https://8d4a17fe54c04f04bb010a8d291c7d41.mediatailor.us-east-1.amazonaws.com/v1/
 https://xumo-drct-ch836-57aiq.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="TNTNovelas.us" tvg-name="TNT Novelas HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Telenovelas",TNT Novelas HD
 http://186.148.175.138:8000/playlist.m3u8
-
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/db95a237643ea0eea113c6c024515df2/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1728506237013_LOGO_TODO_NOVELAS_HUD_260x147SusyGomez.png" group-title="Telenovelas",Todo Novelas Más Pasiones
+https://jmp2.uk/rok-db95a237643ea0eea113c6c024515df2.m3u8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/09430bcd30bf5b30a96ca22ecb87e3e1/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1678481080081_GrandesParejas_HUD_Logo_260x147.png" group-title="Telenovelas",ViX Grandes Parejas
+https://jmp2.uk/rok-09430bcd30bf5b30a96ca22ecb87e3e1.m3u8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/ab6cd6569bf6557a8c5d9798cfce202b/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1704751782970_NovelasdeOro_RokuHub_260x147_White.png" group-title="Telenovelas",ViX Novelas de oro
+https://jmp2.uk/rok-ab6cd6569bf6557a8c5d9798cfce202b.m3u8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/396f57d10b5d5ec98648f810dcbe1f11/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1704751803812_NovelasDeRomance_RokuHub_260x147_White.png" group-title="Telenovelas",ViX Novelas de romance
+https://jmp2.uk/rok-396f57d10b5d5ec98648f810dcbe1f11.m3u8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/1d889b474b205fe385a2c552aa909b94/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1704751831441_NovelasEnFamilia_RokuHub_260x147_White.png" group-title="Telenovelas",ViX Novelas en familia
+https://jmp2.uk/rok-1d889b474b205fe385a2c552aa909b94.m3u8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/7b5699f58b2b54be9da4d23fe354fb59/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1678481229409_VillanosDeNovela_HUD_Logo_260x147.png" group-title="Telenovelas",ViX Villanos de Novela
+https://jmp2.uk/rok-7b5699f58b2b54be9da4d23fe354fb59.m3u8
 # ---- Música ----
 #EXTINF:-1 tvg-name="4 Music" tvg-logo="" group-title="Música",4 Music
 https://musichls.persiana.live/hls/stream.m3u8
@@ -3395,7 +3463,6 @@ https://streamyes.alsolnet.com/vorterixvillademerlo/live/playlist.m3u8
 #WiiTV-MAX:1686360
 #EXTINF:-1 tvg-name="XITE Rock x Metal" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB2300004KV_20240716T002654SQUARE.png" group-title="Música",XITE Rock x Metal
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-aymdlk6wg6qsy.m3u8
-
 # ---- Documentales ----
 #EXTINF:-1 tvg-name="Animal Planet (Brazil) HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Documentales",Animal Planet (Brazil) HD (inestable)
 https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8
@@ -3420,9 +3487,15 @@ https://media.cdnvid.com/public/1tgsjc7hs1kv.m3u8
 https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8
 #EXTINF:-1 tvg-name="CineAR" tvg-logo="https://i.imgur.com/Iozv4tT.png" group-title="Documentales",CineAR
 http://200.50.155.180:8010/play/a0h12/index.m3u8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/c7fa77b283b35873aa6f08cf73d75b5f/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1766158130627_RokuChannel_FilmRiseCrimenesVerdaderos_HUD_Logo_260x147.png" group-title="Documentales",Crímenes verdaderos
+https://jmp2.uk/rok-c7fa77b283b35873aa6f08cf73d75b5f.m3u8
 #WiiTV-MAX:1686360
 #EXTINF:-1 tvg-name="Curiosity Explora" tvg-logo="https://d1fof7sw6713j3.cloudfront.net/Curiosity_Explora_MX-logo.png" group-title="Documentales",Curiosity Explora
 https://amg00567-amg00567c10-lg-mx-9145.playouts.now.amagi.tv/playlist/amg00567-estrellamediafast-curiosityexplorainternational-lgmx/playlist.m3u8
+#WiiTV-MAX:1672000
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/447d63b6da208bb796b69f0383c474a1/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1728505178821_dangertv_hud.png" group-title="Documentales",Danger TV
+https://jmp2.uk/rok-447d63b6da208bb796b69f0383c474a1.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="Documentales",Discovery ID HD
 http://181.78.197.59:8000/play/a08a/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Science Latin America Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png" group-title="Documentales",Discovery Science Latin America Brazil (inestable)
@@ -3554,103 +3627,6 @@ https://stmv2.voxtvhd.com.br/xphereone/xphereone/playlist.m3u8
 https://stmv2.voxtvhd.com.br/xpherescience/xpherescience/playlist.m3u8
 #EXTINF:-1 tvg-name="Xphere Wild" tvg-logo="https://visualargentina.com.ar/wp-content/uploads/2026/04/12.jpg" group-title="Documentales",Xphere Wild
 https://stmv2.voxtvhd.com.br/xpherewild/xpherewild/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Nuevo",Cartoon Network SD (MP2)
-http://181.224.255.210:8001/play/a0py/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2JPtmZR.png" group-title="Nuevo",Discovery Kids SD (MP2)
-http://181.224.255.210:8001/play/a0pv/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png" group-title="Nuevo",Disney Jr. SD (MP2)
-http://181.224.255.210:8001/play/a0ny/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/RVYgh7h9/ETC-Logo.png" group-title="Nuevo",ETC TV Chile (MP2) (inestable)
-http://186.5.77.99:8000/play/a0qs/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/YF0dppZ2/plimplim.png" group-title="Nuevo",Plim Plim TV (MP2) (inestable)
-http://205.235.6.29:8000/play/a0xo/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="Nuevo",Baby TV (MP2) (inestable)
-http://181.224.255.210:8001/play/a0pz/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://i.imgur.com/aksM8pa.png" group-title="Nuevo",De Película SD (MP2) (inestable)
-http://209.14.98.42:8000/play/a0x0/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png" group-title="Nuevo",Distrito Comedia SD (MP2)
-http://205.235.6.29:8000/play/a0z5/index.m3u8?hls
 #WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/c389cec44375fbb8881a2657daedf637/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1782328840085_ottera_garfield_logo_hud.png" group-title="Nuevo",Garfield
-https://jmp2.uk/rok-c389cec44375fbb8881a2657daedf637.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/017397f76bae510a8a9800c4b94eaa40/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1704751574192_CineClub_RokuHub_260x147_White.png" group-title="Nuevo",ViX Cine Club
-https://jmp2.uk/rok-017397f76bae510a8a9800c4b94eaa40.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8acb4f9b8a255216966db355daaa1749/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1678136277077_euronews_espanol_260x147.png" group-title="Nuevo",Euronews Español
-https://jmp2.uk/rok-8acb4f9b8a255216966db355daaa1749.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/e6f5a623c45d5757a50e602eb0591f62/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1718135290274_noticias-telemundo-ahora-fclogo-72-dpi-260-x-147-260-147-roku-hud-logo-center-align-efefef-w-trans-bkgd-1.png" group-title="Nuevo",Noticias Telemundo AHORA
-https://jmp2.uk/rok-e6f5a623c45d5757a50e602eb0591f62.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/0de9839c79b758589c580dcdd4b40a8a/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1747831065584_CASO_CERRADO_260x147_2x1_logo_center_align_EFEFEF_transparent_bkgd_roku.png" group-title="Nuevo",Caso Cerrado
-https://jmp2.uk/rok-0de9839c79b758589c580dcdd4b40a8a.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/5ae9fb0c6e015b0d951063f6a6b39ee5/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1784640523428_TLSER10GFX0043_ESDLC_S10_260x147_2x1_channel_logo_center_align_EFEFEF_transparent_bkgd_roku.png" group-title="Nuevo",El Señor de los Cielos
-https://jmp2.uk/rok-5ae9fb0c6e015b0d951063f6a6b39ee5.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/c51c18ade0bd5b68b5e9bfa83410e372/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1678481111596_JAJAJA_HUD_Logo_260x147.png" group-title="Nuevo",ViX Jajaja
-https://jmp2.uk/rok-c51c18ade0bd5b68b5e9bfa83410e372.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/6c1c4deca59efc32a30d32244eafffac/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1790373300922_ZI_monochromatic_HUD-260x147.png" group-title="Nuevo",Zona Investigación
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/6c1c4deca59efc32a30d32244eafffac/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1790373300922_ZI_monochromatic_HUD-260x147.png" group-title="Documentales",Zona Investigación
 https://jmp2.uk/rok-6c1c4deca59efc32a30d32244eafffac.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/ec0039d409733d4b5c562980a3e1a21e/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1792623999740_123GO_Espanol_InfoHUD_Mono_260x147.png" group-title="Nuevo",123GO! Español
-https://jmp2.uk/rok-ec0039d409733d4b5c562980a3e1a21e.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/e3823bb513585861904499a21a736c4f/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1743194357309_CanalViX_HUD_ChannelLogo_260x147px.png" group-title="Nuevo",Canal ViX
-https://jmp2.uk/rok-e3823bb513585861904499a21a736c4f.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/f99fa811e587e924c1aeebfe3d7f575f/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1736192889275_ZNation_HUDlogo_centered_260x147.png" group-title="Nuevo",Z Nation
-https://jmp2.uk/rok-f99fa811e587e924c1aeebfe3d7f575f.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/5f6683cf9d615b5cb8b8545307bb86fb/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1781534217853_Roku_4_efefef_260x147.png" group-title="Nuevo",Fluffy TV
-https://jmp2.uk/rok-5f6683cf9d615b5cb8b8545307bb86fb.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/447d63b6da208bb796b69f0383c474a1/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1728505178821_dangertv_hud.png" group-title="Nuevo",Danger TV
-https://jmp2.uk/rok-447d63b6da208bb796b69f0383c474a1.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/37ac7c2cc65f7fff8199119c422f7744/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1787161944895_iron_chef_en_espanol_logo_hud.png" group-title="Nuevo",Iron Chef en español
-https://jmp2.uk/rok-37ac7c2cc65f7fff8199119c422f7744.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/c7fa77b283b35873aa6f08cf73d75b5f/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1766158130627_RokuChannel_FilmRiseCrimenesVerdaderos_HUD_Logo_260x147.png" group-title="Nuevo",Crímenes verdaderos
-https://jmp2.uk/rok-c7fa77b283b35873aa6f08cf73d75b5f.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b1c18b035b9f77a0cfeb169a61a8cc82/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1787718509537_LosasesinatosdeMidsomer_HUDlogo_centered_260x147.png" group-title="Nuevo",Los asesinatos de Midsomer
-https://jmp2.uk/rok-b1c18b035b9f77a0cfeb169a61a8cc82.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/5a28fbf15c135b51b3638e8bd02d6577/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1772737218229_NMasUnivision247_RokuHUD_260x147_White.png" group-title="Nuevo",N+ Univision 24/7
-https://jmp2.uk/rok-5a28fbf15c135b51b3638e8bd02d6577.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b602b0edb0cd58a5a5be2b7554166c07/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1661549850767_FR_AutopistaAlCielo_HUD_CenterAligned.png" group-title="Nuevo",Camino al Cielo
-https://jmp2.uk/rok-b602b0edb0cd58a5a5be2b7554166c07.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/770c7e1794505869b1ce94c84905ecea/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1764947814081_LOGO_EA3TV-HUD-HORIZONTAL.png" group-title="Nuevo",EMOCIÓN ATRES TV
-https://jmp2.uk/rok-770c7e1794505869b1ce94c84905ecea.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/97db4de8d8568332f9743c3999e67b3e/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1783644927570_LogoHUDLatinus260x147.png" group-title="Nuevo",Latinus
-https://jmp2.uk/rok-97db4de8d8568332f9743c3999e67b3e.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/85d65e049faebe10370660d3e1cab548/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1790371430420_Todo_Familia_HUD_Logo_260_147px.png" group-title="Nuevo",Todo Familia
-https://jmp2.uk/rok-85d65e049faebe10370660d3e1cab548.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/ab6cd6569bf6557a8c5d9798cfce202b/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1704751782970_NovelasdeOro_RokuHub_260x147_White.png" group-title="Nuevo",ViX Novelas de oro
-https://jmp2.uk/rok-ab6cd6569bf6557a8c5d9798cfce202b.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/7b5699f58b2b54be9da4d23fe354fb59/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1678481229409_VillanosDeNovela_HUD_Logo_260x147.png" group-title="Nuevo",ViX Villanos de Novela
-https://jmp2.uk/rok-7b5699f58b2b54be9da4d23fe354fb59.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/5b18fd4082c85d698f6f71702d82be28/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1694471259398_COPSenESPANOL_Image_HUD_2_Meela_Hice.png" group-title="Nuevo",COPS en Español
-https://jmp2.uk/rok-5b18fd4082c85d698f6f71702d82be28.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/396f57d10b5d5ec98648f810dcbe1f11/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1704751803812_NovelasDeRomance_RokuHub_260x147_White.png" group-title="Nuevo",ViX Novelas de romance
-https://jmp2.uk/rok-396f57d10b5d5ec98648f810dcbe1f11.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/db95a237643ea0eea113c6c024515df2/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1728506237013_LOGO_TODO_NOVELAS_HUD_260x147SusyGomez.png" group-title="Nuevo",Todo Novelas Más Pasiones
-https://jmp2.uk/rok-db95a237643ea0eea113c6c024515df2.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/09430bcd30bf5b30a96ca22ecb87e3e1/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1678481080081_GrandesParejas_HUD_Logo_260x147.png" group-title="Nuevo",ViX Grandes Parejas
-https://jmp2.uk/rok-09430bcd30bf5b30a96ca22ecb87e3e1.m3u8
-#WiiTV-MAX:1672000
-#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/1d889b474b205fe385a2c552aa909b94/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1704751831441_NovelasEnFamilia_RokuHub_260x147_White.png" group-title="Nuevo",ViX Novelas en familia
-https://jmp2.uk/rok-1d889b474b205fe385a2c552aa909b94.m3u8
