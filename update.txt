@@ -8,11 +8,11 @@ app_size=3241632
 app_sha256=0eb70dcc5d0f10bd6d177da41d7ba96f90e832a9f42f297a9640193d7fc06804
 
 # --- Lista de canales ---
-channels_version=2026.12.19.8
+channels_version=2026.12.19.9
 channels_url=https://raw.githubusercontent.com/cesarimm3331/WiiTV/main/channels.m3u
-channels_size=321384
-channels_sha256=36296dcc38591d23590b8ac2316d63ac90151c18378caf1b5530820c3f5977ba
+channels_size=320058
+channels_sha256=0bf435157e8fdcd888c276ba66639f88b3d2627d2ed22ba136448d0e4a6cd083
 
 # --- Notas de la version ---
-notes_es=1430 canales: 15 con audio MP2 en Nuevo (suenan con la 1.21)
-notes_en=1430 channels: 15 MP2 audio in New (sound with 1.21)
+notes_es=1423 canales: MP2 en Nuevo, fuera los HD pesados
+notes_en=1423 channels: MP2 in New, heavy HD removed
