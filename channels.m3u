@@ -4400,3 +4400,31 @@ http://199.188.103.176:8000/play/a03z/index.m3u8
 http://38.199.4.105:9999/play/a0vx/index.m3u8
 #EXTINF:-1 group-title="Nuevo",PX Sport TV (Astra)
 http://38.188.186.47:4000/play/a01g/index.m3u8
+#EXTINF:-1 group-title="Nuevo",Antena 3 (TS crudo)
+http://181.78.50.191:7225/play/a0aj
+#EXTINF:-1 group-title="Nuevo",Canal 7 Guatemala (TS crudo)
+http://181.78.50.191:7225/play/a07c
+#EXTINF:-1 group-title="Nuevo",Canal Antigua (TS crudo)
+http://181.78.50.191:7225/play/a07a
+#EXTINF:-1 group-title="Nuevo",Semillitas (TS crudo)
+http://181.78.50.191:7225/play/a01p
+#EXTINF:-1 group-title="Nuevo",Discovery Science (TS crudo)
+http://181.78.50.191:7225/play/a00e
+#EXTINF:-1 group-title="Nuevo",HCH (TS crudo)
+http://181.78.50.191:7225/play/a09g
+#EXTINF:-1 group-title="Nuevo",Canal 11 Guatemala (TS crudo)
+http://181.78.50.191:7225/play/a09h
+#EXTINF:-1 group-title="Nuevo",Exitosa (TS crudo)
+http://38.137.192.250:8000/play/exitosaip
+#EXTINF:-1 group-title="Nuevo",France 24 Español (TS crudo)
+http://38.137.192.250:8000/play/a027
+#EXTINF:-1 group-title="Nuevo",CNN Español (TS crudo)
+http://38.137.192.250:8000/play/a0b2
+#EXTINF:-1 group-title="Nuevo",NTN24 (TS crudo)
+http://38.137.192.250:8000/play/a01v
+#EXTINF:-1 group-title="Nuevo",Telesur (TS crudo)
+http://38.137.192.250:8000/play/a0ed
+#EXTINF:-1 group-title="Nuevo",DW Español (TS crudo)
+http://38.137.192.250:8000/play/a01s
+#EXTINF:-1 group-title="Nuevo",Gracia TV (TS crudo)
+http://45.230.48.105:28000/play/1029o
